@@ -1,0 +1,666 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to ReEDS’s documentation! &mdash; ReEDS  documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="_static/customtheme.css?v=299ffeb9" />
+
+  
+    <link rel="shortcut icon" href="_static/reeds-icon.png"/>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Getting Started" href="setup.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="#">
+            
+              <img src="_static/reeds-logo-white.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="setup.html">Getting Started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="developer_best_practices.html">Developer Resources</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model_documentation.html">Model Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="user_guide.html">User guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sources.html">Sources Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="postprocessing_tools.html">Analysis tools and helper scripts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="publications.html">ReEDS publications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="#">ReEDS</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Welcome to ReEDS’s documentation!</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/index.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section class="tex2jax_ignore mathjax_ignore" id="welcome-to-reeds-s-documentation">
+<h1>Welcome to ReEDS’s documentation!<a class="headerlink" href="#welcome-to-reeds-s-documentation" title="Link to this heading"></a></h1>
+</section>
+<section class="tex2jax_ignore mathjax_ignore" id="nuclear-learning-target-analysis-fork-of-reeds">
+<h1>Nuclear-learning target analysis fork of ReEDS<a class="headerlink" href="#nuclear-learning-target-analysis-fork-of-reeds" title="Link to this heading"></a></h1>
+<p>This repository is a fork of ReEDS 2.0, the Regional Energy Deployment System model of the National Laboratory of the Rockies (NLR, formerly NREL).
+The fork adds two things to ReEDS.
+First, it adds an endogenous nuclear cost-learning engine: nuclear capital costs fall as the model itself builds reactors.
+Second, it adds a nuclear capacity-mandate constraint: the model must keep national nuclear capacity at or above a chosen deployment trajectory.
+The author used the fork for the paper <em>[paper title — to be added on publication]</em>.
+The <code class="docutils literal notranslate"><span class="pre">analysis/</span></code> folder reproduces the paper’s figures and tables from the ReEDS outputs.</p>
+<p>The upstream ReEDS README is kept unchanged in <a class="reference internal" href="#README_ReEDS.md"><span class="xref myst"><code class="docutils literal notranslate"><span class="pre">README_ReEDS.md</span></code></span></a>.
+Read it for the model description, the installation steps and the upstream contact details.</p>
+<p><strong>Upstream base.</strong> The fork starts from upstream commit <code class="docutils literal notranslate"><span class="pre">1515f8a</span></code>.
+That commit is ReEDS release 2026.04.15 plus upstream <code class="docutils literal notranslate"><span class="pre">main</span></code> through pull request #148 (2026-07-28).
+The Git history of this repository keeps the upstream history below the fork commits.</p>
+<section id="contents">
+<h2>Contents<a class="headerlink" href="#contents" title="Link to this heading"></a></h2>
+<ol class="arabic simple">
+<li><p><a class="reference internal" href="#the-learning-engine-and-the-capacity-mandate"><span class="xref myst">The learning engine and the capacity mandate</span></a></p></li>
+<li><p><a class="reference internal" href="#switches-the-fork-adds"><span class="xref myst">Switches the fork adds</span></a></p></li>
+<li><p><a class="reference internal" href="#input-files-the-fork-adds"><span class="xref myst">Input files the fork adds</span></a></p></li>
+<li><p><a class="reference internal" href="#how-to-run-the-papers-cases"><span class="xref myst">How to run the paper’s cases</span></a></p></li>
+<li><p><a class="reference internal" href="#reeds-outputs-used-in-the-paper"><span class="xref myst">ReEDS outputs used in the paper</span></a></p></li>
+<li><p><a class="reference internal" href="#analysis"><span class="xref myst">Analysis</span></a></p></li>
+<li><p><a class="reference internal" href="#license-citation-and-author"><span class="xref myst">License, citation and author</span></a></p></li>
+</ol>
+</section>
+<section id="the-learning-engine-and-the-capacity-mandate">
+<h2>The learning engine and the capacity mandate<a class="headerlink" href="#the-learning-engine-and-the-capacity-mandate" title="Link to this heading"></a></h2>
+<section id="where-the-engine-runs">
+<h3>Where the engine runs<a class="headerlink" href="#where-the-engine-runs" title="Link to this heading"></a></h3>
+<p>ReEDS solves one model year at a time when <code class="docutils literal notranslate"><span class="pre">timetype=seq</span></code> (sequential mode).
+The fork inserts a Python step, <code class="docutils literal notranslate"><span class="pre">reeds/core/solve/nuclear_learning.py</span></code>, between those yearly solves.
+<code class="docutils literal notranslate"><span class="pre">runreeds.py</span></code> schedules the step for every solve year, after <code class="docutils literal notranslate"><span class="pre">1_tc_phaseout.py</span></code> and before the GAMS solve.
+The step reads the nuclear investment that ReEDS chose in earlier years.
+The step then computes a learned overnight capital cost (OCC, the cost of a plant as if it were built overnight, without financing) and a learned construction duration.
+The step writes both values to <code class="docutils literal notranslate"><span class="pre">outputs/nuclear_learning_data/nuclear_learning_&lt;year&gt;.gdx</span></code>.
+<code class="docutils literal notranslate"><span class="pre">reeds/core/solve/3_solve_oneyear.gms</span></code> loads that file before <code class="docutils literal notranslate"><span class="pre">2_financials.gms</span></code> runs.
+GAMS then replaces <code class="docutils literal notranslate"><span class="pre">plant_char0</span></code> and <code class="docutils literal notranslate"><span class="pre">cost_cap</span></code> (the OCC channel) and <code class="docutils literal notranslate"><span class="pre">ccmult</span></code> (the construction-financing multiplier, the duration channel) for <code class="docutils literal notranslate"><span class="pre">nuclear</span></code> and <code class="docutils literal notranslate"><span class="pre">nuclear-smr</span></code>.
+After each solve, <code class="docutils literal notranslate"><span class="pre">reeds/core/solve/6_data_dump.gms</span></code> writes <code class="docutils literal notranslate"><span class="pre">cumulative_inv_&lt;year&gt;.gdx</span></code>.
+That file holds the cumulative post-anchor nuclear investment and the cost values that GAMS actually applied.
+The engine step of the next solve year reads that file.
+The learning is therefore endogenous: the cost in year <em>t</em> depends on the builds that the model chose before year <em>t</em>.
+The engine applies no learning before the anchor year (<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_AnchorYear</span></code>, default 2030).</p>
+<p>The engine covers two technologies: large light-water reactors (<code class="docutils literal notranslate"><span class="pre">nuclear</span></code>) and small modular reactors (<code class="docutils literal notranslate"><span class="pre">nuclear-smr</span></code>, SMRs).
+<code class="docutils literal notranslate"><span class="pre">runreeds.py</span></code> stops with an error if learning is on and <code class="docutils literal notranslate"><span class="pre">timetype</span></code> is not <code class="docutils literal notranslate"><span class="pre">seq</span></code>.
+The engine also stops with an error if <code class="docutils literal notranslate"><span class="pre">GSw_WaterMain=1</span></code>.</p>
+</section>
+<section id="the-cost-learning-model">
+<h3>The cost-learning model<a class="headerlink" href="#the-cost-learning-model" title="Link to this heading"></a></h3>
+<p>The engine implements the market-split learning model of Abou-Jaoude et al. (INL, their eq. 12) with a constant-elasticity-of-substitution (CES) generalization.
+Each technology has <em>m</em> vendors with equal market shares (<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Vendors</span></code>).
+A vendor learns from its own units at the firm learning rate LR, the fractional cost reduction per doubling of experience (<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_LR_large</span></code>, <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_LR_smr</span></code>).
+A vendor also learns from other firms’ units at the reduced rate Ω·LR, where Ω is the cross-firm learning fraction (<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Omega</span></code>).
+The engine converts built megawatts to units with a representative unit size (<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_UnitSize_large</span></code>, <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_UnitSize_smr</span></code>).
+With <em>N</em> post-anchor domestic units of a technology, the engine computes the OCC relative to the anchor cost as</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>OCC(t) / OCC_anchor = (o / o0)^b1 · (a / a0)^b2,    b1 = log2(1 − LR),  b2 = log2(1 − Ω·LR)
+o = o0 + N/m                                    own-vendor experience index
+a = a0 + (m − 1)/m · N + s · S_KV + x · N_other   cross-firm experience stock
+</pre></div>
+</div>
+<p>The anchor cost is the ATB cost at the anchor year, or a user override (<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_BOAK_large</span></code>, <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_BOAK_smr</span></code>).
+“BOAK” in the switch names denotes the anchor unit.
+The anchor convention counts one completed first-of-a-kind unit plus the anchor unit itself (<code class="docutils literal notranslate"><span class="pre">N_BOAK_UNITS</span> <span class="pre">=</span> <span class="pre">2</span></code> in the engine).
+<code class="docutils literal notranslate"><span class="pre">S_KV</span></code> is a precomputed foreign experience stock.
+Each foreign unit carries a cross-border friction weight θ derived from Kim &amp; Verdolini, and <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Spillover</span></code> (<em>s</em>) scales the whole stock.
+The foreign stock enters the cross-firm channel only.
+The engine lags the foreign stock by one year, so a unit teaches only after it exists.
+<code class="docutils literal notranslate"><span class="pre">N_other</span></code> is the other technology’s domestic unit count.
+<code class="docutils literal notranslate"><span class="pre">N_other</span></code> enters only when <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CrossTech=1</span></code>, and the fraction <em>x</em> scales it.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Convention</span></code> chooses the experience base: a small base at the anchor (0) or the full historical stock (1).
+The historical US stock counts toward large reactors only.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CES_rho</span></code> sets how the own and cross-firm channels combine: 0 gives the Cobb-Douglas product above, 1 pools the channels additively, and negative values treat the channels as complements.</p>
+</section>
+<section id="the-construction-duration-model">
+<h3>The construction-duration model<a class="headerlink" href="#the-construction-duration-model" title="Link to this heading"></a></h3>
+<p>The engine also shortens construction as vendors gain experience.
+The engine uses the INL series-reduction curves (INL Fig. 18, stored in <code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/inl_duration_curves.csv</span></code>).
+A series is one two-unit plant.
+The next build at zero post-anchor experience is series 2.
+The series advances by one for every two own units per vendor, up to series 10.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Dur_Lambda</span></code> interpolates between the optimistic curve (0) and the moderate curve (1).
+The SMR duration is the large-reactor duration times <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Dur_SMR_Ratio</span></code>, with a floor of <code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Dur_SMR_Floor</span></code> months.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_DurAnchorMode=ratio</span></code> instead keeps each technology’s ReEDS default duration at zero experience and applies only the INL reduction ratio.
+The engine converts the learned duration into <code class="docutils literal notranslate"><span class="pre">ccmult</span></code>, the interest-during-construction multiplier.
+The conversion follows the ReEDS convention: the engine stretches the canonical spending schedule to the learned number of years and compounds it at the nominal construction interest rate.</p>
+</section>
+<section id="verification-built-into-the-engine">
+<h3>Verification built into the engine<a class="headerlink" href="#verification-built-into-the-engine" title="Link to this heading"></a></h3>
+<p>The engine runs a self-test on every call.
+The self-test checks the learning formula against analytic cases and worked examples.
+<code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">reeds/core/solve/nuclear_learning.py</span> <span class="pre">check</span> <span class="pre">&lt;run</span> <span class="pre">folder&gt;</span></code> verifies a finished run.
+The check confirms four things: the recorded experience matches the GAMS investment dump, GAMS applied the learned values, the cost multiplier never rises while experience grows, and prescribed demonstration builds appear as experience.
+<code class="docutils literal notranslate"><span class="pre">runreeds.py</span></code> calls the check at the end of every learning-enabled run.</p>
+</section>
+<section id="the-nuclear-capacity-mandate">
+<h3>The nuclear capacity mandate<a class="headerlink" href="#the-nuclear-capacity-mandate" title="Link to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandate</span></code> adds the constraint <code class="docutils literal notranslate"><span class="pre">eq_nuclear_cap_mandate(t)</span></code> in <code class="docutils literal notranslate"><span class="pre">reeds/core/setup/c_model.gms</span></code>.
+The constraint requires the summed capacity of a chosen technology set to be at least a national trajectory in every model year.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandateScen</span></code> selects the trajectory file <code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/nuclear_cap_trajectory_&lt;scen&gt;.csv</span></code>.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandateTechScen</span></code> selects the technology set: the whole nuclear group, SMRs only, or large reactors only.
+The trajectory basis must match the technology set.
+An SMR-only set pairs with the <code class="docutils literal notranslate"><span class="pre">_smr</span></code> trajectories, which count cumulative post-2030 additions.
+A large-only set pairs with the <code class="docutils literal notranslate"><span class="pre">_large</span></code> trajectories, which include the existing fleet, because the constraint counts all vintages.
+<code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandate=2</span></code> also adds an upper bound, <code class="docutils literal notranslate"><span class="pre">eq_nuclear_cap_mandate_ub(t)</span></code>, so capacity follows the trajectory exactly.
+ReEDS does not apply the constraint before the first year in which new nuclear can be built.
+ReEDS also skips the constraint in production-cost mode.</p>
+<p>The six trajectories are US deployment schedules from projections and policy targets: EIA AEO high, Abou-Jaoude, IAEA high, McKinsey, the COP28 tripling pledge, and the 2025 Executive Order (400 GW by 2050).
+<code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/US_SCHEDULES.csv</span></code> holds the schedules.
+<code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/_generate_cap_trajectories.py</span></code> converts the schedules to trajectory files in MW.</p>
+<p>ReEDS reports the shadow price of the constraint in <code class="docutils literal notranslate"><span class="pre">outputs.h5</span></code>.
+A shadow price is the change in the model objective when a constraint is tightened by one unit.
+Here the shadow price is the extra annual payment per MW that the mandated nuclear capacity needs beyond its market revenue.
+<code class="docutils literal notranslate"><span class="pre">reeds/core/terminus/report.gms</span></code> writes four parameters:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Output key</p></th>
+<th class="head"><p>Unit</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nuclear_cap_price</span></code></p></td>
+<td><p>$/MW-yr</p></td>
+<td><p>converted shadow price of the mandate floor</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nuclear_cap_price_raw</span></code></p></td>
+<td><p>objective $/MW</p></td>
+<td><p>raw marginal of the floor, for audit</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nuclear_cap_price_ub</span></code></p></td>
+<td><p>$/MW-yr</p></td>
+<td><p>converted shadow price of the equality-mode ceiling</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nuclear_cap_price_ub_raw</span></code></p></td>
+<td><p>objective $/MW</p></td>
+<td><p>raw marginal of the ceiling, for audit</p></td>
+</tr>
+</tbody>
+</table>
+<p>The converted prices use the rental basis: <code class="docutils literal notranslate"><span class="pre">(1/cost_scale)</span> <span class="pre">·</span> <span class="pre">(1/pvf_onm(t))</span> <span class="pre">·</span> <span class="pre">marginal</span></code>.
+The paper’s runs use <code class="docutils literal notranslate"><span class="pre">incentives_suffix=obbba_nonuclearitc</span></code>.
+That incentive file is the OBBBA (One Big Beautiful Bill Act) policy set with the nuclear investment tax credit (ITC) set to zero.
+Under that baseline, the shadow price of the mandate reads directly as the total support that new nuclear requires.</p>
+</section>
+<section id="other-model-changes">
+<h3>Other model changes<a class="headerlink" href="#other-model-changes" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/core/solve/1_tc_phaseout.py</span></code>: <code class="docutils literal notranslate"><span class="pre">GSw_TCPhaseout_NuclearExempt=1</span></code> exempts nuclear technologies from the tax-credit phaseout.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/input_processing/calc_financial_inputs.py</span></code>: for nuclear technologies with a uniform ITC, the script writes explicit energy-community rows. GAMS then applies the Section 50(c)(3) half-basis reduction, under which the depreciation basis falls by half the credit.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/input_processing/recf.py</span></code>: the script returns an empty offshore-wind table when <code class="docutils literal notranslate"><span class="pre">GSw_OfsWind=0</span></code> (a general bug fix).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/input_processing/runfiles.csv</span></code>: five rows copy the fork’s input files into each run’s <code class="docutils literal notranslate"><span class="pre">inputs_case/</span></code> folder.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/inputs.py</span></code>: passes four learning switches to GAMS as compile-time macros.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">runreeds.py</span></code>: schedules the engine, creates <code class="docutils literal notranslate"><span class="pre">outputs/nuclear_learning_data/</span></code>, runs the final <code class="docutils literal notranslate"><span class="pre">check</span></code>, and enforces <code class="docutils literal notranslate"><span class="pre">timetype=seq</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/core/setup/b_inputs.gms</span></code>: reads the trajectory, the mandate technology set and the learning override parameters.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reeds/core/terminus/report_params.csv</span></code>: registers the four shadow-price outputs.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cases.csv</span></code>: adds the switches below and accepts the fork’s file suffixes (<code class="docutils literal notranslate"><span class="pre">mc_*</span></code> for plant characteristics, construction schedules, construction times and technology financials; <code class="docutils literal notranslate"><span class="pre">obbba_nonuclearitc</span></code> and its prefix variants for incentives).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inputs/plant_characteristics/years_until_endogenous.csv</span></code>: the values for <code class="docutils literal notranslate"><span class="pre">Nuclear</span></code> and <code class="docutils literal notranslate"><span class="pre">Nuclear-SMR</span></code> change from 8 to 6.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inputs/userinput/futurefiles.csv</span></code>: nine rows let the <code class="docutils literal notranslate"><span class="pre">hz_*_ext</span></code> cases run to 2055.</p></li>
+</ul>
+</section>
+</section>
+<section id="switches-the-fork-adds">
+<h2>Switches the fork adds<a class="headerlink" href="#switches-the-fork-adds" title="Link to this heading"></a></h2>
+<p>The table lists all 29 switches that the fork adds to <code class="docutils literal notranslate"><span class="pre">cases.csv</span></code>, with the descriptions copied verbatim.
+ReEDS validates choices with an unanchored regular-expression match, so longer suffixes such as <code class="docutils literal notranslate"><span class="pre">obbba_rd_*</span></code> or <code class="docutils literal notranslate"><span class="pre">&lt;scen&gt;_smr_ext</span></code> pass as prefix matches.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Switch</p></th>
+<th class="head"><p>Description (from <code class="docutils literal notranslate"><span class="pre">cases.csv</span></code>)</p></th>
+<th class="head"><p>Choices</p></th>
+<th class="head"><p>Default</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_TCPhaseout_NuclearExempt</span></code></p></td>
+<td><p>Exempt nuclear technologies (Nuclear, Nuclear-SMR) from the tax-credit phaseout (0=no; 1=yes). When 1, 1_tc_phaseout.py forces tc_phaseout_mult=1.0 for nuclear rows only, after the covered-year averaging; every other technology phases out exactly as before. Added for the ITC feed-back runs (cases_nuclearlearning_itcfb.csv): with safe_harbor=0 incentives rows, the stock phaseout scales a nuclear credit x0.75 at online 2034 and x0 from 2036, erasing the fed-back schedules where the mandate duals are largest.</p></td>
+<td><p>0; 1</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning</span></code></p></td>
+<td><p>Turn on/off endogenous nuclear learning. When on, a between-years python script (reeds/core/solve/nuclear_learning.py) applies learned overnight capital cost and construction duration to nuclear/nuclear-smr. Sequential (seq) timetype only.</p></td>
+<td><p>0; 1</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_OCC</span></code></p></td>
+<td><p>Turn on/off the overnight capital cost (OCC) channel of nuclear learning (only has an effect when GSw_NuclearLearning=1)</p></td>
+<td><p>0; 1</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Duration</span></code></p></td>
+<td><p>Turn on/off the construction-duration (interest-during-construction) channel of nuclear learning (only has an effect when GSw_NuclearLearning=1)</p></td>
+<td><p>0; 1</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_LR_large</span></code></p></td>
+<td><p>Firm-level learning rate for large nuclear (fractional OCC reduction per doubling of own-vendor experience)</p></td>
+<td><p>float</p></td>
+<td><p>0.08</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_LR_smr</span></code></p></td>
+<td><p>Firm-level learning rate for nuclear-smr</p></td>
+<td><p>float</p></td>
+<td><p>0.095</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Omega</span></code></p></td>
+<td><p>Cross-firm learning fraction; other firms’ units deliver learning at Omega*LR (Irwin &amp; Klenow)</p></td>
+<td><p>float</p></td>
+<td><p>0.3333</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Vendors</span></code></p></td>
+<td><p>Number of equal-share vendors per nuclear technology (market split m; counted per technology)</p></td>
+<td><p>int</p></td>
+<td><p>5</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CrossTech</span></code></p></td>
+<td><p>If 1, each nuclear technology’s builds enter the OTHER technology’s cross-firm experience channel at the Omega rate (large&lt;-&gt;smr domestic spillover): the other tech’s own unit count scaled by CrossTech_x (2026-08-06 MC convention). If 0 the two technologies’ domestic builds do not cross-teach.</p></td>
+<td><p>0; 1</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CrossTech_x</span></code></p></td>
+<td><p>Cross-technology spillover fraction x: scales the other technology’s domestic post-anchor builds (CrossTech=1) entering the cross-firm channel. Foreign units of both technologies are already inside the unsplit theta-weighted foreign stock, so x scales no foreign term. The MC notebooks draw x~U(0,0.30); 0.15 is the mean.</p></td>
+<td><p>float</p></td>
+<td><p>0.15</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CrossTech_x_ls</span></code></p></td>
+<td><p>Directional cross-technology spillover fraction x_ls: scales LARGE domestic post-anchor builds entering the SMR cross-firm channel (CrossTech=1). The MC draws are asymmetric (mc notebooks: X_IN_COL smr=x_ls, large=x_sl). Negative (the default) = inherit the symmetric GSw_NuclearLearning_CrossTech_x, so existing cases are unchanged.</p></td>
+<td><p>float</p></td>
+<td><p>-1</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CrossTech_x_sl</span></code></p></td>
+<td><p>Directional cross-technology spillover fraction x_sl: scales SMR domestic post-anchor builds entering the LARGE cross-firm channel (CrossTech=1). Negative (the default) = inherit the symmetric GSw_NuclearLearning_CrossTech_x, so existing cases are unchanged.</p></td>
+<td><p>float</p></td>
+<td><p>-1</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Spillover</span></code></p></td>
+<td><p>International knowledge-friction scale s applied to the precomputed theta-weighted foreign experience stock in the cross-firm channel (0=autarky; 1=the Kim &amp; Verdolini ceilings). Theta*s is a structured prior on cross-border friction, not a spillover estimate: K&amp;V normalize citation flows to the domestic inter-firm baseline, so theta prices only the extra national border on top of the firm wall (Omega).</p></td>
+<td><p>float</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Convention</span></code></p></td>
+<td><p>Experience-base convention (0=tiny base per Abou-Jaoude 2OAK anchor; 1=full historical stock)</p></td>
+<td><p>0; 1</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_CES_rho</span></code></p></td>
+<td><p>CES channel-substitution order for the outer own/cross aggregation (0=Cobb-Douglas status quo; 1=additive pooled; negative=complements). The MC sweep set is the symmetric {-1; 0; 1} since 2026-08-06. Has no effect at Spillover=0 with CrossTech=0 (autarky-flat).</p></td>
+<td><p>float</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_AnchorYear</span></code></p></td>
+<td><p>Anchor year at which learned OCC equals the BOAK cost and after which post-anchor experience accumulates. No OCC learning is applied before this year.</p></td>
+<td><p>N/A</p></td>
+<td><p>2030</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_BOAK_large</span></code></p></td>
+<td><p>BOAK anchor OCC override for large nuclear in 2022$/kW (0=use the ATB cost_cap at the anchor year)</p></td>
+<td><p>float</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_BOAK_smr</span></code></p></td>
+<td><p>BOAK anchor OCC override for nuclear-smr in 2022$/kW (0=use the ATB cost_cap at the anchor year)</p></td>
+<td><p>float</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_UnitSize_large</span></code></p></td>
+<td><p>Representative unit size for large nuclear in MW (used to convert built MW to units of experience)</p></td>
+<td><p>float</p></td>
+<td><p>1000</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_UnitSize_smr</span></code></p></td>
+<td><p>Representative unit size for nuclear-smr in MW</p></td>
+<td><p>float</p></td>
+<td><p>300</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Dur_SMR_Ratio</span></code></p></td>
+<td><p>SMR construction duration as a fraction of the large-reactor duration at the same series position (Abou-Jaoude moderate 55/82 months). Applied in DurAnchorMode=absolute only.</p></td>
+<td><p>float</p></td>
+<td><p>0.6707</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Dur_SMR_Floor</span></code></p></td>
+<td><p>Minimum (NOAK) SMR construction duration in months (Abou-Jaoude advanced SMR). Applied in DurAnchorMode=absolute only; the large-reactor NOAK comes from the INL curves (36-50 months depending on Dur_Lambda).</p></td>
+<td><p>float</p></td>
+<td><p>43</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_Dur_Lambda</span></code></p></td>
+<td><p>Duration scenario position in [0-1] interpolating the INL Fig. 18 optimistic (0: NOAK 36 months) and moderate (1: NOAK 50 months) LEVEL curves; affects both the transient and the long-run duration.</p></td>
+<td><p>float</p></td>
+<td><p>0.5</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_DurAnchorMode</span></code></p></td>
+<td><p>How learned duration maps to financing. ‘absolute’=INL Fig. 18 month levels (series 2 = next build = 70-88 months; NOTE this raises nuclear IDC above the ReEDS default until the series advances); ‘ratio’=anchor the zero-experience duration at each tech’s ReEDS default (no level shift) and apply the INL series-reduction ratio.</p></td>
+<td><p>absolute; ratio</p></td>
+<td><p>absolute</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearLearning_ForeignScen</span></code></p></td>
+<td><p>Precomputed theta-weighted foreign experience trajectory (selects inputs/nuclear_learning/foreign_experience_{scen}.csv). The fb_* entries are the per-draw exact-u files for the ITC feed-back runs (generated by _generate_foreign_experience.py –u)</p></td>
+<td><p>low; mid; high; fb_eia_p50; fb_aj_p50; fb_iaea_p50; fb_mck_p50; fb_cop28_p50; fb_eo_p50; rd_(eia|aj|iaea|mck|cop28|eo)_d\d+</p></td>
+<td><p>mid</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandate</span></code></p></td>
+<td><p>Nuclear CAPACITY mandate: force total nuclear capacity (standalone nuclear gen-side) to follow a national deployment trajectory. 0=off; 1=floor (capacity &gt;= trajectory); 2=equality (also capped at the trajectory — can be infeasible if prescribed/existing capacity exceeds the scaled trajectory). Distinct from GSw_GenMandate, which constrains generation share. Not applied before new nuclear can be built (firstyear).</p></td>
+<td><p>0; 1; 2</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandateScen</span></code></p></td>
+<td><p>US nuclear deployment trajectory (selects inputs/nuclear_learning/nuclear_cap_trajectory_{scen}.csv; regenerated from inputs/nuclear_learning/US_SCHEDULES.csv - the single source of truth exported by analysis/notebooks/01_monte_carlo_cost_engine.ipynb - read as literal GW targets, minus a flat 3 GW to undo the base-year rounding of the 97 GW 2024 fleet to 100). 2050 national totals: eia_aeo_high 114.3 GW; abou_jaoude 131; iaea_high 169.3; mckinsey 197; cop28 297 (the tripling pledge launched at COP28, Dubai 2023; named cop29 in older runs); eo2025 397. ut_* are Utah shakedown diagnostics. {scen}_smr variants are the same schedules on an SMR-only ADDITIONS basis (cumulative post-2030 builds incl. license-based retirement backfill; existing fleet excluded) - pair them with GSw_NuclearCapMandateTechScen=smr. {scen}_large variants are large-only and FLEET-INCLUSIVE (the existing fleet’s 80-yr-license path plus the same cumulative additions; the mandate counts all vintages, so an additions basis would be absorbed by the existing large fleet) - pair them with GSw_NuclearCapMandateTechScen=large.</p></td>
+<td><p>abou_jaoude; iaea_high; cop28; eo2025; eia_aeo_high; mckinsey; ut_shakedown; ut_slack; ut_learn; abou_jaoude_smr; iaea_high_smr; cop28_smr; eo2025_smr; eia_aeo_high_smr; mckinsey_smr; abou_jaoude_large; iaea_high_large; cop28_large; eo2025_large; eia_aeo_high_large; mckinsey_large</p></td>
+<td><p>abou_jaoude</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandate_Scale</span></code></p></td>
+<td><p>Fraction of the national trajectory applied to the modeled region (the trajectories are national; set &lt;1 for sub-national runs, e.g. ~0.01-0.05 for a single state).</p></td>
+<td><p>float</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">GSw_NuclearCapMandateTechScen</span></code></p></td>
+<td><p>Which technologies’ capacity counts toward the nuclear capacity mandate (selects inputs/nuclear_learning/nuclear_cap_mandate_techs_{scen}.csv). nuclear = the whole nuclear group (large + SMR; pair with the total-capacity trajectories - the original behavior); smr = nuclear-smr only (pair with the {scen}_smr additions-basis trajectories; pairing the smr set with a total-capacity trajectory would demand the existing large fleet’s capacity from SMRs); large = large nuclear only (pair with the {scen}_large fleet-inclusive trajectories - existing 80-yr fleet path + post-2030 additions; the mandate counts all vintages, so an additions-basis trajectory would be absorbed by the existing fleet).</p></td>
+<td><p>nuclear; smr; large</p></td>
+<td><p>nuclear</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="input-files-the-fork-adds">
+<h2>Input files the fork adds<a class="headerlink" href="#input-files-the-fork-adds" title="Link to this heading"></a></h2>
+<p>The fork adds 1,052 input files (about 24 MB).
+The per-world input files use the suffix <code class="docutils literal notranslate"><span class="pre">mc_&lt;family&gt;_&lt;schedule&gt;_&lt;draw&gt;</span></code>.
+<code class="docutils literal notranslate"><span class="pre">&lt;schedule&gt;</span></code> is one of <code class="docutils literal notranslate"><span class="pre">eia</span></code> (EIA AEO high), <code class="docutils literal notranslate"><span class="pre">aj</span></code> (Abou-Jaoude), <code class="docutils literal notranslate"><span class="pre">iaea</span></code> (IAEA high), <code class="docutils literal notranslate"><span class="pre">mck</span></code> (McKinsey), <code class="docutils literal notranslate"><span class="pre">cop28</span></code> (COP28 tripling) or <code class="docutils literal notranslate"><span class="pre">eo</span></code> (2025 Executive Order).
+<code class="docutils literal notranslate"><span class="pre">&lt;draw&gt;</span></code> is either a percentile (<code class="docutils literal notranslate"><span class="pre">p05</span></code> to <code class="docutils literal notranslate"><span class="pre">p95</span></code>) or a Monte Carlo draw index (<code class="docutils literal notranslate"><span class="pre">d&lt;N&gt;</span></code>).
+Each world has four files with the same suffix:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">inputs/plant_characteristics/nuclear_mc_&lt;...&gt;.csv</span></code> and <code class="docutils literal notranslate"><span class="pre">nuclear-smr_mc_&lt;...&gt;.csv</span></code> hold the OCC, FOM and VOM trajectories in 2022 dollars; <code class="docutils literal notranslate"><span class="pre">dollaryear.csv</span></code> registers each file.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inputs/financials/financials_tech_mc_&lt;...&gt;.csv</span></code> holds the technology financial parameters.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inputs/financials/construction_times_mc_&lt;...&gt;.csv</span></code> holds the construction durations; all worlds share <code class="docutils literal notranslate"><span class="pre">inputs/financials/construction_schedules_mc.csv</span></code>.</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Suffix family</p></th>
+<th class="head"><p>Worlds</p></th>
+<th class="head"><p>Meaning</p></th>
+<th class="head"><p>Used by casefiles</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mc_smr100_&lt;sched&gt;_p{05,25,50,75,95}</span></code></p></td>
+<td><p>30</p></td>
+<td><p>all-SMR program: joint Monte Carlo draws at five percentiles of program cost</p></td>
+<td><p>smr100, step4, itcfb, itcfbm, ratedesign, ratedesign2, batch3</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mc_large100_&lt;sched&gt;_p{05,50,95}</span></code></p></td>
+<td><p>18</p></td>
+<td><p>all-large-reactor comparators</p></td>
+<td><p>smr100 (p50), step4 (p05, p95)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mc_rd_&lt;sched&gt;_d&lt;N&gt;</span></code></p></td>
+<td><p>91</p></td>
+<td><p>rate-design worlds, run with learning on</p></td>
+<td><p>ratedesign, ratedesign2, batch2, batch3 (5 worlds unused)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mc_ma_&lt;sched&gt;_d&lt;N&gt;</span></code></p></td>
+<td><p>36</p></td>
+<td><p>requirement-map anchor worlds, run with learning off</p></td>
+<td><p>ratedesign2</p></td>
+</tr>
+</tbody>
+</table>
+<p>Other added inputs:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>File or family</p></th>
+<th class="head"><p>Count</p></th>
+<th class="head"><p>Purpose</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/US_SCHEDULES.csv</span></code></p></td>
+<td><p>1</p></td>
+<td><p>the six deployment schedules (the single source of the trajectories)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/nuclear_cap_trajectory_&lt;scen&gt;[_smr,</span> <span class="pre">_large,</span> <span class="pre">_smr_ext].csv</span></code></p></td>
+<td><p>27</p></td>
+<td><p>mandate trajectories on the total, SMR-additions and large fleet-inclusive bases, SMR trajectories extended to 2055, and the Utah test trajectories <code class="docutils literal notranslate"><span class="pre">ut_*</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/nuclear_cap_mandate_techs_{nuclear,smr,large}.csv</span></code></p></td>
+<td><p>3</p></td>
+<td><p>mandate technology sets</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/foreign_experience_{low,mid,high}.csv</span></code></p></td>
+<td><p>3</p></td>
+<td><p>θ-weighted foreign experience stocks</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/foreign_experience_fb_&lt;sched&gt;_p50.csv</span></code>, <code class="docutils literal notranslate"><span class="pre">foreign_experience_rd_&lt;sched&gt;_d&lt;N&gt;.csv</span></code></p></td>
+<td><p>6 + 91</p></td>
+<td><p>per-world foreign stocks for the credit-feedback and rate-design worlds</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/historical_stock.csv</span></code>, <code class="docutils literal notranslate"><span class="pre">inl_duration_curves.csv</span></code></p></td>
+<td><p>2</p></td>
+<td><p>historical US and foreign stocks; INL duration curves</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/nuclear_learning/_generate_cap_trajectories.py</span></code>, <code class="docutils literal notranslate"><span class="pre">_generate_foreign_experience.py</span></code></p></td>
+<td><p>2</p></td>
+<td><p>generators of the trajectory and foreign-stock files</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/financials/incentives_obbba_nonuclearitc.csv</span></code></p></td>
+<td><p>1</p></td>
+<td><p>OBBBA with the nuclear ITC set to zero (the baseline of every paper run)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/financials/incentives_obbba_{itcfb_*,</span> <span class="pre">itcflat*,</span> <span class="pre">itcfbm*}.csv</span></code></p></td>
+<td><p>20</p></td>
+<td><p>tax-credit schedules fed back into the model (credit-feedback runs)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/financials/incentives_obbba_rd_{fb,bd,hy,ax,bx,bm}_*.csv</span></code></p></td>
+<td><p>194</p></td>
+<td><p>credit designs tested in the rate-design runs</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">inputs/temporal/stressperiods_user_utshake.csv</span></code></p></td>
+<td><p>1</p></td>
+<td><p>stress periods for the Utah smoke test</p></td>
+</tr>
+</tbody>
+</table>
+<p>The author ran the two generators, and the Monte Carlo notebooks that wrote the per-world files, in a development tree.
+This repository ships their outputs as fixed inputs.
+<code class="docutils literal notranslate"><span class="pre">analysis/</span></code> records how each world was selected.</p>
+</section>
+<section id="how-to-run-the-paper-s-cases">
+<h2>How to run the paper’s cases<a class="headerlink" href="#how-to-run-the-paper-s-cases" title="Link to this heading"></a></h2>
+<p><strong>Environment.</strong> Install ReEDS as <a class="reference internal" href="#README_ReEDS.md"><span class="xref myst"><code class="docutils literal notranslate"><span class="pre">README_ReEDS.md</span></code></span></a> describes: GAMS with a CPLEX license, Julia 1.12.1, Git LFS, and the <code class="docutils literal notranslate"><span class="pre">reeds</span></code> conda environment from <code class="docutils literal notranslate"><span class="pre">environment.yml</span></code>.
+On Windows, activate the environment (<code class="docutils literal notranslate"><span class="pre">conda</span> <span class="pre">activate</span> <span class="pre">reeds</span></code>) before running.
+Calling the environment’s <code class="docutils literal notranslate"><span class="pre">python.exe</span></code> by path fails to load some libraries.</p>
+<p><strong>Smoke test.</strong> <code class="docutils literal notranslate"><span class="pre">cases_utshakedown.csv</span></code> holds five Utah-only cases.
+Run them first to confirm that the installation and the fork’s code work:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="n">runreeds</span><span class="o">.</span><span class="n">py</span> <span class="o">-</span><span class="n">b</span> <span class="n">utshake</span> <span class="o">-</span><span class="n">c</span> <span class="n">utshakedown</span>
+</pre></div>
+</div>
+<p><strong>Paper cases.</strong> Launch a casefile with</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="n">runreeds</span><span class="o">.</span><span class="n">py</span> <span class="o">-</span><span class="n">b</span> <span class="o">&lt;</span><span class="n">batch</span><span class="o">&gt;</span> <span class="o">-</span><span class="n">c</span> <span class="n">nuclearlearning_</span><span class="o">&lt;</span><span class="n">suffix</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p>For example, <code class="docutils literal notranslate"><span class="pre">-c</span> <span class="pre">nuclearlearning_smr100</span></code> reads <code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_smr100.csv</span></code>.
+<code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">runreeds.py</span> <span class="pre">-h</span></code> lists the other options, for example <code class="docutils literal notranslate"><span class="pre">-s</span></code> for a single case and <code class="docutils literal notranslate"><span class="pre">-r</span></code> for the number of simultaneous runs.
+Every learning-enabled case needs <code class="docutils literal notranslate"><span class="pre">timetype=seq</span></code>; the casefiles already set it.
+ReEDS writes each run to <code class="docutils literal notranslate"><span class="pre">runs/&lt;batch&gt;_&lt;case&gt;/</span></code>.
+The model outputs are in <code class="docutils literal notranslate"><span class="pre">runs/&lt;batch&gt;_&lt;case&gt;/outputs/outputs.h5</span></code>.
+The engine’s per-year files are in <code class="docutils literal notranslate"><span class="pre">runs/&lt;batch&gt;_&lt;case&gt;/outputs/nuclear_learning_data/</span></code>.</p>
+<p>NLR staff executed the production runs from these casefiles.
+They returned the outputs as archives, and the author renamed each output file to <code class="docutils literal notranslate"><span class="pre">&lt;prefix&gt;_&lt;case&gt;_outputs.h5</span></code>.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Casefile</p></th>
+<th class="head"><p>Cases</p></th>
+<th class="head"><p>What it tests</p></th>
+<th class="head"><p>Output prefix in the archive</p></th>
+<th class="head"><p>Files returned</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_smr100.csv</span></code></p></td>
+<td><p>25</p></td>
+<td><p>required support for an all-SMR program under six schedules × three cost percentiles; six all-large comparators; one equality-mode case</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">test1_</span></code></p></td>
+<td><p>28 (25 + 3 pilot runs <code class="docutils literal notranslate"><span class="pre">smr100_eia_{lo,mid,hi}</span></code>)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_step4.csv</span></code></p></td>
+<td><p>120</p></td>
+<td><p>market sensitivities (gas price, load, renewable cost, transmission) and large-reactor p05/p95 comparators</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">step4_</span></code></p></td>
+<td><p>120</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_itcfb.csv</span></code></p></td>
+<td><p>19</p></td>
+<td><p>tax-credit schedules fed back into the model, with learning on and off</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">itcfb_</span></code></p></td>
+<td><p>19</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_itcfbm.csv</span></code></p></td>
+<td><p>24</p></td>
+<td><p>the smallest delivering credit (credits just below the fed-back schedules)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">itcfbm_</span></code></p></td>
+<td><p>24</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_ratedesign.csv</span></code></p></td>
+<td><p>66</p></td>
+<td><p>credit designs over rate-design worlds with learning on; p25/p75 anchors; 2055-horizon cases</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">rate_design_</span></code></p></td>
+<td><p>66</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_ratedesign2.csv</span></code></p></td>
+<td><p>93</p></td>
+<td><p>requirement-map anchor worlds (learning off) and credit designs</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">ratedesign2_</span></code></p></td>
+<td><p>93</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_batch2.csv</span></code></p></td>
+<td><p>89</p></td>
+<td><p>flat and staged credit designs across worlds</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">batch2_</span></code></p></td>
+<td><p>89</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">cases_nuclearlearning_batch3.csv</span></code></p></td>
+<td><p>151</p></td>
+<td><p>paired p25/p75 anchors across market worlds, a CO2-cap world, and flat 50% credits</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">batch3_</span></code></p></td>
+<td><p>149</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cases_utshakedown.csv</span></code></p></td>
+<td><p>5</p></td>
+<td><p>installation smoke test (Utah only)</p></td>
+<td><p>—</p></td>
+<td><p>—</p></td>
+</tr>
+</tbody>
+</table>
+<p>Notes on the table:</p>
+<ul class="simple">
+<li><p>The batch3 casefile was launched as batch <code class="docutils literal notranslate"><span class="pre">sensitivity_analysis2</span></code> and delivered with the prefix <code class="docutils literal notranslate"><span class="pre">batch3_</span></code>.</p></li>
+<li><p>Two batch3 cases never returned: <code class="docutils literal notranslate"><span class="pre">smr100_eo_p75_demhi</span></code> and <code class="docutils literal notranslate"><span class="pre">smr100_iaea_p75_demhi</span></code>.</p></li>
+<li><p>One <code class="docutils literal notranslate"><span class="pre">batch2_</span></code> file (<code class="docutils literal notranslate"><span class="pre">bm_cop28_d9396_e2</span></code>) is a byte-identical copy of the batch3 re-run of that case.</p></li>
+</ul>
+</section>
+<section id="reeds-outputs-used-in-the-paper">
+<h2>ReEDS outputs used in the paper<a class="headerlink" href="#reeds-outputs-used-in-the-paper" title="Link to this heading"></a></h2>
+<p>The paper uses 588 ReEDS output files (38.8 GB).
+The files are too large for Git, so they are archived separately: <strong>[archive DOI — to be added]</strong>.
+The archive layout is <code class="docutils literal notranslate"><span class="pre">&lt;batch&gt;/&lt;prefix&gt;_&lt;case&gt;_outputs.h5</span></code>, with one folder per casefile.
+A manifest (<code class="docutils literal notranslate"><span class="pre">manifest.csv</span></code>) lists every file with its batch, casefile, case, size and SHA-256 hash.
+The analysis does not need the archive, because <code class="docutils literal notranslate"><span class="pre">analysis/</span></code> also ships reduced extracts of the outputs it reads.</p>
+</section>
+<section id="analysis">
+<h2>Analysis<a class="headerlink" href="#analysis" title="Link to this heading"></a></h2>
+<p><a class="reference internal" href="#analysis/README.md"><span class="xref myst"><code class="docutils literal notranslate"><span class="pre">analysis/README.md</span></code></span></a> describes how to reproduce the paper’s figures and tables.
+It covers the environment, the run order and the two data modes (full archive or committed extracts).</p>
+</section>
+<section id="license-citation-and-author">
+<h2>License, citation and author<a class="headerlink" href="#license-citation-and-author" title="Link to this heading"></a></h2>
+<p>This fork keeps the upstream BSD 3-Clause license in <a class="reference internal" href="#LICENSE"><span class="xref myst"><code class="docutils literal notranslate"><span class="pre">LICENSE</span></code></span></a>, including the copyright notice of the Alliance for Sustainable Energy, LLC.
+The fork’s own changes are released under the same license.
+Neither NLR (formerly NREL) nor the Alliance for Sustainable Energy endorses this fork or its results.</p>
+<p><a class="reference internal" href="#CITATION.cff"><span class="xref myst"><code class="docutils literal notranslate"><span class="pre">CITATION.cff</span></code></span></a> keeps the upstream ReEDS citation and adds an entry for this fork.
+Please cite both ReEDS and the paper; the paper citation will be added on publication.</p>
+<p><strong>Author:</strong> Ethan Gallup, [affiliation], ORCID [ORCID].</p>
+<div class="toctree-wrapper compound">
+</div>
+<!--
+note: to change the maxdepth of the toctree, you need to change 'navigation_depth' found in conf.py under 'html_theme_options'
+--></section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="setup.html" class="btn btn-neutral float-right" title="Getting Started" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2024, NREL.
+      <span class="lastupdated">Last updated on September 25, 2026.
+      </span></p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
