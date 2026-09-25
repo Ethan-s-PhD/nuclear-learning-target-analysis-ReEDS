@@ -1,0 +1,7 @@
+schedule,hz_case,anchor,rate2047_std,rate2050_std,rate2047_ext,rate2050_ext,uptick_std,uptick_ext,shed_fraction,verdict,max_abs_rate_diff_2031_2047,pvf_onm_2050_hz,pvf_onm_2050_anchor,status_2053,status_2055
+eia,hz_eia_p50_ext,smr100_eia_p50,0.503,0.557,0.503,0.557,0.054,0.054,0.0,persists: with-2050 basis,0.0,14.764506340026855,14.764506340026855,slack: required ITC is zero,slack: required ITC is zero
+aj,hz_aj_p50_ext,smr100_aj_p50,0.629,0.688,0.629,0.688,0.059,0.059,0.0,persists: with-2050 basis,0.0,14.764506340026855,14.764506340026855,slack: required ITC is zero,slack: required ITC is zero
+iaea,hz_iaea_p50_ext,smr100_iaea_p50,0.605,0.673,0.605,0.673,0.068,0.068,0.0,persists: with-2050 basis,0.0,14.764506340026855,14.764506340026855,slack: required ITC is zero,slack: required ITC is zero
+mck,hz_mck_p50_ext,smr100_mck_p50,0.639,0.672,0.639,0.672,0.033,0.033,0.0,persists: with-2050 basis,0.0,14.764506340026855,14.764506340026855,slack: required ITC is zero,slack: required ITC is zero
+cop28,hz_cop28_p50_ext,smr100_cop28_p50,0.739,0.818,0.739,0.818,0.079,0.079,0.0,persists: with-2050 basis,0.0,14.764506340026855,14.764506340026855,slack: required ITC is zero,slack: required ITC is zero
+eo,hz_eo_p50_ext,smr100_eo_p50,0.773,0.818,0.773,0.818,0.045,0.045,0.0,persists: with-2050 basis,0.0,14.764506340026855,14.764506340026855,slack: required ITC is zero,slack: required ITC is zero

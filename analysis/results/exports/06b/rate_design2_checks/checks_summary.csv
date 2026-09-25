@@ -1,0 +1,52 @@
+phase,check,status,detail
+A,one output file exists for each of the 93 cases,PASS,93 runs in the key inventory
+A,"the reference files are available (30 solved anchors, 1 key-vintage reference)",PASS,18 smr100 + 12 ratedesign anchors and the step4 reference present
+A,all 93 files have the same data keys (dual keys excluded),PASS,"key counts [207, 209]"
+A,the key set agrees with the Step 4 vintage (separate-delivery drift detector),PASS,"209 keys, no drift"
+A,the solver residuals are small in every file,PASS,worst |residual| 7.47e-04 at ax_eia_p75_u
+A,the objective value is a normal positive number in every file,PASS,range 1.3804e+12 to 1.9693e+12
+A,the model years are the standard 16-year set with end year 2050 in every file,PASS,every file on its registered year set
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 (max dev 9.5e-07); cost_scale==1; z_rep has one row per model year
+B,"the case matrix encodes the intended block design (36 map anchors: mandate ON, learning OFF, no-ITC baseline, own files; 43 fbB credit runs: the anchor's files, learning OFF; 14 fbC credit runs: rd_ world files, learning ON)",PASS,93 cases match the block rules and the naming conventions
+B,the fbC learning switches equal the drawn world parameters at the m02 draw index,PASS,14 runs x 11 switches match mc_perdraw.npz to 1e-5
+B,the 36 map anchors' m01 rows equal the drawn world parameters at their draw index,PASS,36 anchors x 13 parameters match to 1e-9
+B,the 57 fed incentives files equal the m04 credit paths at exactly the offered years (offer_rate at 3 decimals),PASS,57 files; Nuclear-SMR only; safe_harbor 0; online == start; penalty 0.1; bonuses 0; every rate below 1.0
+B,the offered paths carry the registered pair identities (control == capped run through 2035; capped rate never above the cap after 2035; flat-cap runs at 0.60 in every model year 2031-2050),PASS,"28 capped runs, 8 flat-cap runs, 21 controls"
+B,the recovered monetized rate equals 0.9 x the fed rate at exactly the offered years (57 credit runs; the construction multiplier cancels in the ratio),PASS,"525 fed case-years; worst |dm| 0.0001 at (ax_eo_p25_u, 2031)"
+B,the recovered rate is zero outside the offered years and for the large reactor in all 57 runs,PASS,843 points; max |m| 0.0000
+B,the recovered rate is uniform across regions,PASS,max spread over regions 0.00103
+B,the phaseout does not reduce the nuclear credit in any year (exemption held),PASS,285 credited case-years at t >= 2036; worst |dm| 0.0001
+B,the 36 map anchors carry no nuclear ITC (fin_mult == fin_mult_noITC for both nuclear technologies),PASS,max |fin_mult - fin_mult_noITC| 0.0e+00 over 36 runs
+B,the system cost data shows nuclear ITC payments wherever SMR builds occurred (credit runs),PASS,"payments present in every case with builds; cases with ~no builds (lock-in candidates, read in phase C): ['ax_eia_p95_c60']"
+B,the other technologies keep their ITC in all 93 runs,PASS,total ITC tax expenditure magnitude 123.6 to 1689.7 B$ per case
+B,the 79 learning-off runs use their plantchar cost path without change (map anchors: own mc_ma_ files; fbB credit runs: the anchor's smr100 files),PASS,"6478 (case, tech, year) points; max rel err 3.73e-07 at (ma_eo_d2354, nuclear-smr, 2048)"
+B,the 14 learning-on runs use the drawn cost path before the 2031 anchor,PASS,588 points; max rel err 1.05e-07
+B,"the learning-on runs write an in-run SMR cost path (max deviation from the drawn path, 2031-2050; context, read by GW5)",INFO,"median over runs 0.168; range 0.067-0.248; per run: {'ax_aj_p50_c60_lrn': 0.067, 'ax_aj_p50_u_lrn': 0.078, 'ax_aj_p95_c60': 0.155, 'ax_aj_p95_u': 0.183, 'ax_cop28_p75_c60': 0.182, 'ax_cop28_p75_u': 0.182, 'ax_eia_p95_c60': 0.181, 'ax_eia_p95_u': 0.248, 'ax_eo_p75_c60': 0.202, 'ax_eo_p75_u': 0.202, 'ax_iaea_p95_c60': 0.077, 'ax_iaea_p95_u': 0.077, 'ax_mck_p95_c60': 0.087, 'ax_mck_p95_u': 0.087}"
+B,the shipped SMR plantchar files reproduce the offline cost worlds on the drawn 2031-2050 map (credit runs: m04 occ_world_kW in 2024$; map anchors: the mc_perdraw.npz row of the m01 draw in native 2022$),PASS,57 credit runs' offered-year points and 36 anchors x 20 years within 1e-3
+B,before the 2031 anchor the plantchar files carry the pre-anchor path while the npz holds the flat BOAK value (outside the drawn map; context),INFO,36 anchors x 7 pre-2031 years; max rel difference 0.44
+B,a dual key exists in exactly the 36 map-anchor files and in none of the 57 credit files,PASS,"nuclear_cap_price present in the 36 map anchors, absent elsewhere"
+B,every run reads its schedule's standard mandate trajectory file (no _ext token),PASS,93 runs + 30 solved anchors on the six standard files
+C,"the delivery tiers and outcomes of the arm-B runs (a finding, not a pass condition)",INFO,"{('deliver', 'full-delivery'): 15, ('shortfall', 'delayed-start-recover'): 1, ('shortfall', 'full-delivery'): 3, ('shortfall', 'partial'): 1, ('shortfall', 'under-delivery'): 6}"
+C,"the delivery tiers and outcomes of the arm-C runs (a finding, not a pass condition)",INFO,"{('deliver', 'full-delivery'): 1, ('shortfall', 'delayed-start-recover'): 1, ('shortfall', 'full-delivery'): 2, ('shortfall', 'under-delivery'): 5}"
+C,"the delivery tiers and outcomes of the arm-D runs (a finding, not a pass condition)",INFO,"{('deliver', 'full-delivery'): 6, ('shortfall', 'full-delivery'): 1, ('shortfall', 'no-build-lock-in'): 1, ('shortfall', 'under-delivery'): 4}"
+C,"the delivery tiers and outcomes of the arm-E runs (a finding, not a pass condition)",INFO,"{('shortfall', 'delayed-start-recover'): 2, ('shortfall', 'under-delivery'): 6}"
+C,"the delivery tiers and outcomes of the arm-F runs (a finding, not a pass condition)",INFO,"{('deliver', 'full-delivery'): 1, ('shortfall', 'partial'): 1}"
+C,the pre-registered outcome classification of all 57 credit runs (prediction met?),INFO,"{('GC', True): 16, ('GC-lrn', True): 7, ('GW1', False): 3, ('GW1', True): 8, ('GW2', False): 2, ('GW2', True): 6, ('GW3', False): 1, ('GW3', True): 5, ('GW4', True): 8, ('GW5', True): 1}"
+C,"large-reactor substitution in the credit runs (a report, not a failure)",INFO,no new large builds after 2030 in any of the 57 runs
+C,the capacity satisfies the mandate floor in every mandate run (36 map anchors + 30 solved anchors),PASS,no violation larger than 5 MW in any mandated year
+C,the capacity equals the floor in each binding year (positive dual),PASS,every year with dual > $1/MW-yr has |slack| <= 5 MW
+C,a positive dual occurs only in the binding years,PASS,every year with slack > 100 MW has a zero dual
+C,the duals table reproduces the step3_checks rows of the 18 smr100 solved anchors,PASS,max |difference| 5.8e-11 over 288 rows
+C,the dual conversion is correct on each mandate run's own pvf_onm (raw = cost_scale x pvf_onm x converted),PASS,max rel err 1.29e-07 across 66 runs
+D,the exogenous load is identical in all 93 runs and equal to the Step 3 reference load,PASS,max rel difference 0.00e+00 vs smr100_eia_p50
+D,no data value is NaN or infinite in any file,PASS,all 209 keys x 93 files scanned (key inventory)
+D,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (storage charging and upgrades are legitimately negative elsewhere)"
+D,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 93 cases"
+D,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 93 cases within 1e-3"
+D,"each capped run reproduces its control on the years through 2035, where the two offered paths are identical (SMR capacity, system cost) -- disclosed either way",INFO,26 pairs; max |SMR capacity difference| 0.0 MW; max system-cost rel diff 0.00e+00
+D,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW
+E,every map anchor has at least one rate-status year and every rate row passed the dual-consistency assert inside the ported cell (S == dual x pvf_onm),PASS,"rate rows per anchor: min 5, max 10; ladder {'rate': 326, 'slack: required ITC is zero': 4}"
+E,"censored (itc_insufficient: rate >= 1.0, a lower bound) cells among the 36 map anchors",INFO,4 censored cells: ma_cop28_d8921 2050 (1.011); ma_eo_d9545 2050 (1.001); ma_eo_d243 2047 (1.029); ma_eo_d243 2050 (1.058)
+E,"GA1': the 36 map anchors are audited (C4 dual audit, C4b conversion, B13c fingerprint, B1 design echo); the port fidelity half (GP') is the equality of t09_required_itc_port_controls.csv with notebook 07's t09 rows",PASS,"{'C4 duals': ['PASS'], 'C4b conversion': ['PASS'], 'B13c fingerprint': ['PASS'], 'B1 design echo': ['PASS']}"
+X,no load is dropped after 2025 (the step3_checks E3 rule),PASS,93 runs; the historical 2010-2023 artifact 2.96 TWh (case spread 0.0 MWh)
+X,national curtailment in 2050 (context),INFO,1.8 to 33.8 TWh (median 20.1) over 93 runs

@@ -1,0 +1,49 @@
+phase,check,status,detail,port
+A,one output file exists for each of the 19 cases,PASS,19 runs returned (key_inventory: batch itcfb),adapted
+A,the six Step 3 base-case files are available for comparison,PASS,6 runs returned (key_inventory: batch smr100),adapted
+A,the folder census matches the consolidated delivery,INFO,19 itcfb runs in the key inventory; archive layout per batch replaces the consolidated delivery folder,adapted
+A,all 19 files have the same data keys (dual keys can be absent when zero),PASS,"key counts [207, 209]; runs without a shadow-price table: 17",adapted
+A,the key set agrees with the Step 4 vintage,PASS,"209 keys, no drift",adapted
+A,cases with no dual key (all-zero dual),INFO,"['fbA_eia_p50', 'fbA_eo_p50', 'fbB_aj_p50', 'fbB_cop28_p50', 'fbB_eia_p50', 'fbB_eo_p50', 'fbB_iaea_p50', 'fbB_mck_p50', 'fbC_aj_p50', 'fbC_cop28_p50', 'fbC_eia_p50', 'fbC_eo_p50', 'fbC_iaea_p50', 'fbC_mck_p50', 'fbR_itc30', 'fbR_itc50', 'fbR_none'] -- expected: the 15 no-mandate cases, plus fbA if the credit worked",ported
+A,the solver residuals are small in every file,PASS,worst |residual| 7.56e-04 at fbC_iaea_p50,ported
+A,the objective value is a normal positive number in every file,PASS,range 1.3854e+12 to 1.6378e+12,ported
+A,the model years are correct in every file (annual 2031-2035 block present),PASS,"expected [2010, 2015, 2020, 2023, 2026, 2029, 2031, 2032, 2033, 2034, 2035, 2038, 2041, 2044, 2047, 2050]",ported
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 at 14.7645 (max dev 9.5e-07); cost_scale==1; z_rep has 16 years in every file,ported
+B,"the case matrix encodes the intended mandate, ITC, and learning design",PASS,19 cases match the three-factor design and the naming rules,ported
+B,the fed incentives files follow the credit conventions at the rate years,PASS,6 files; Nuclear-SMR only; safe_harbor 0; online == start; penalty 0.1; bonuses 0,adapted
+B,the fed incentives files equal the headline rate schedule plus the bump at exactly the rate years,INFO,"moved to notebook 09: it needs t09_required_itc.csv from notebook 07 (itc_frac == round(i_model_headline + 0.01, 3))",moved
+B,the flat incentives files credit both nuclear technologies at 0.30 and 0.50 in all 12 solve years,PASS,"both files correct, 2026-2050",ported
+B,the recovered ITC rate equals the fed rate at exactly the rate years (fbA and fbB),PASS,"70 rate case-years; worst |dm| 0.0001 at (fbB_aj_p50, 2031)",ported
+B,the recovered ITC rate equals the fed rate in the learning runs (fbC),PASS,"55 rate case-years; worst |dm| 0.0001 at (fbC_aj_p50, 2031)",ported
+B,the recovered rate is zero outside the rate years and for the large reactor in the fed arms,PASS,211 points; max |m| 0.0000,ported
+B,the flat arms recover 0.27 and 0.45 for both nuclear technologies in every covered solve year,PASS,12 large + 10 SMR (from 2031) solve years per case,ported
+B,no ITC reaches nuclear technology in fbK and fbR_none (fin_mult == fin_mult_noITC),PASS,max |difference| 0.00e+00,ported
+B,the recovered rate is uniform across regions,PASS,max spread over regions 0.00090 (14 fed cases),ported
+B,the phaseout does not reduce the nuclear credit in any year (exemption held),PASS,90 credited case-years at t >= 2036; worst |dm| 0.0001,ported
+B,the phaseout exemption did not change the other technologies (non-nuclear ITC wedge identical to the base run),PASS,3 spot cases vs their base runs; wedge identical,ported
+B,the system cost data shows nuclear ITC payments only in the ITC arms,PASS,"payments present in the 16 ITC cases, absent in fbK and fbR_none",ported
+B,the other technologies keep their ITC in all 19 runs,PASS,total ITC tax expenditure magnitude 123.8 to 1227.3 B$ per case,ported
+B,the learning-off runs use the drawn cost path without change (11 cases),PASS,"902 (case, tech, year) points; max rel err 1.83e-07 at (fbB_iaea_p50, nuclear-smr, 2049)",ported
+B,the learning-on runs write an in-run cost path (deviation from the drawn path is expected),INFO,"{('fbC_aj_p50', 'nuclear'): 0.0001, ('fbC_aj_p50', 'nuclear-smr'): 0.1046, ('fbC_cop28_p50', 'nuclear'): 0.003, ('fbC_cop28_p50', 'nuclear-smr'): 0.2702, ('fbC_eia_p50', 'nuclear'): 0.0013, ('fbC_eia_p50', 'nuclear-smr'): 0.1882, ('fbC_eo_p50', 'nuclear'): 0.0482, ('fbC_eo_p50', 'nuclear-smr'): 0.0883, ('fbC_iaea_p50', 'nuclear'): 0.1734, ('fbC_iaea_p50', 'nuclear-smr'): 0.3501, ('fbC_mck_p50', 'nuclear'): 0.0053, ('fbC_mck_p50', 'nuclear-smr'): 0.2387, ('fbK_eia_p50', 'nuclear'): 0.0011, ('fbK_eia_p50', 'nuclear-smr'): 0.1882, ('fbK_eo_p50', 'nuclear'): 0.0187, ('fbK_eo_p50', 'nuclear-smr'): 0.0307}",ported
+B,the dual keys exist only where a mandate exists,PASS,"absent in all 15 no-mandate cases; fbA: [False, False]; fbK: [True, True]",ported
+B,the no-ITC finance multiplier and the capital cost are identical across the learning-off arms of one world,PASS,"max |difference| 0.00e+00 over ['eia', 'eo']",ported
+C,every previously binding floor dual collapses in the fbA runs,PASS,15 previously binding case-years; every fbA dual <= $1/MW-yr,ported
+C,the capacity satisfies the mandate floor in the fbA and fbK runs,PASS,no shortfall larger than 5 MW in any mandated year (4 cases),ported
+C,the fbA and fbK overbuild relative to the trajectory,INFO,"{'fbA_eia_p50': 3.731, 'fbA_eo_p50': 2.297, 'fbK_eia_p50': 1.0, 'fbK_eo_p50': 1.0}",ported
+C,the national SMR capacity reproduces the mandate trajectory in the fbB runs,PASS,"tiers: {'fbB_eia_p50': 'reproduces', 'fbB_aj_p50': 'reproduces', 'fbB_iaea_p50': 'reproduces', 'fbB_mck_p50': 'reproduces', 'fbB_cop28_p50': 'reproduces', 'fbB_eo_p50': 'reproduces'}; worst rate-year shortfall 0 MW",ported
+C,"the large-reactor substitution in the fbB runs (a report, not a failure)",INFO,"new large builds after 2030 (GW): {'fbB_eia_p50': 0.0, 'fbB_aj_p50': 0.0, 'fbB_iaea_p50': 0.0, 'fbB_mck_p50': 0.0, 'fbB_cop28_p50': 0.0, 'fbB_eo_p50': 0.0}",ported
+C,the fbC runs return complete data for the section-9 verdict,INFO,"tiers on the same convention: {'fbC_eia_p50': 'partial', 'fbC_aj_p50': 'reproduces', 'fbC_iaea_p50': 'reproduces', 'fbC_mck_p50': 'reproduces', 'fbC_cop28_p50': 'reproduces', 'fbC_eo_p50': 'reproduces'}; the verdict is read in notebook 09",ported
+C,the in-run learned cost path reproduces the drawn cost path under the engine's lagged-experience timing (fbK),PASS,"40 override points inside [drawn(t), drawn(tprev)]; 124 non-override points echo the drawn input",ported
+C,the myopia lag between the applied cost and the same-year drawn cost (context),INFO,"max same-year rel deviation by (case, tech): {('fbK_eia_p50', 'nuclear'): 0.0011, ('fbK_eia_p50', 'nuclear-smr'): 0.1882, ('fbK_eo_p50', 'nuclear'): 0.0187, ('fbK_eo_p50', 'nuclear-smr'): 0.0307}",ported
+C,"the fbK duals stay close to the base-run duals (a replay, degenerate-tie sensitive)",INFO,"{'fbK_eia_p50': '5/5 shared binding years, mean ratio 1.08', 'fbK_eo_p50': '10/10 shared binding years, mean ratio 1.01'}",ported
+C,the deployment increases with the flat credit rate in the fbR runs,PASS,"{'fbR_none': '94.1 GW nuclear in 2050', 'fbR_itc30': '94.1 GW nuclear in 2050', 'fbR_itc50': '103.9 GW nuclear in 2050'}",ported
+C,the fbR_none run is a clean no-subsidy baseline,PASS,no dual key; zero ITC wedge; drawn cost path unchanged,ported
+D,the exogenous load is identical in all 19 runs,PASS,max rel difference 0.00e+00 vs fbR_none,ported
+D,no data value is NaN or infinite in any file,PASS,all 209 keys x 19 files scanned (key_inventory.n_nonfinite),adapted
+D,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (key_inventory.min_*)",adapted
+D,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 19 cases (storage charging and upgrades make some non-nuclear rows negative; a normal convention)",ported
+D,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 19 cases within 1e-3",ported
+D,"the learning-off outputs match the Step 3 base-run outputs (11 cases, both keys)",PASS,max rel difference 0.00e+00,ported
+D,the dual conversion is correct (raw = cost_scale x pvf_onm x converted),PASS,max rel err 6.46e-08 across all cases with duals,ported
+D,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW,ported
+D,where the runs build large reactors (context),INFO,no new large builds after 2030 in any of the 19 runs,ported

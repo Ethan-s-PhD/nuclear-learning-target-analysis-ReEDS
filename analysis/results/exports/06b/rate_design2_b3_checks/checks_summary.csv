@@ -1,0 +1,56 @@
+phase,check,status,detail
+A,one output file exists for each of the 149 returned cases,PASS,"149 runs in the key inventory (file stem batch3_, not the registered sensitivity_analysis2_)"
+A,registered runs with no output file in the delivery (carried as 'not returned'; nothing is inferred),INFO,"['smr100_eo_p75_demhi', 'smr100_iaea_p75_demhi'] (2 of 151: the p75 anchors of eo and iaea in the high-demand world; the demhi world shift rests on 10 of 12 anchors)"
+A,"the source files are available (18 test1_ + 12 rate_design_ map anchors, the 24 batch-2 flat50 sources, the batch-2 re-run's own column, the Step 4 key-vintage reference)",PASS,55 distinct source runs present
+A,"all 149 files have the same data keys up to the dual keys (block A carries nuclear_cap_price, blocks B/R do not) and the cap key (co2_price exists exactly in the co2cap runs)",PASS,"key counts [207, 208, 209, 210]"
+A,the key set agrees with the Step 4 vintage (separate-delivery drift detector; dual and cap keys excluded),PASS,"209 keys, no drift"
+A,the solver residuals are small in every file,PASS,worst |residual| 6.00e-03 at smr100_aj_p50_co2cap
+A,the objective value is a normal positive number in every file,PASS,range 1.3268e+12 to 2.0775e+12
+A,the model years are the standard 16-year set with end year 2050 in every file,PASS,every file on its registered year set
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 (max dev 9.5e-07); cost_scale==1; z_rep has one row per model year
+B,each returned column's resolved switch set differs from its source column by exactly its world's override set (QA-R6: gas scenario / load profile / RE plant files + distpv / transmission / CO2 cap + cap scenario + distpv; the re-run by nothing),PASS,"149 columns; override rows ['GSw_AnnualCap', 'GSw_AnnualCapScen', 'GSw_LoadProfiles', 'GSw_TransInvMaxLongTerm', 'GSw_TransRestrict', 'distpvscen', 'geodiscov', 'ngscen', 'plantchar_battery', 'plantchar_csp', 'plantchar_geo', 'plantchar_hydro', 'plantchar_ofswind', 'plantchar_onswind', 'plantchar_upv']"
+B,"the block conventions hold (A: mandate ON, learning OFF, no nuclear ITC, the anchor's own cost files, the paired-anchor naming; B/R: fbC with the source run's incentives file, rd_ world files and foreign file, the phaseout exemption, the flat50 / map_plus form)",PASS,149 cases match the block rules and naming
+B,the block-B and block-R learning switches equal the drawn world parameters at the m50 draw index,PASS,49 runs x 11 switches match mc_perdraw.npz to 1e-5
+B,the 48 block-B fed incentives files equal the m51 flat50 paths (0.50 on the ten model years; the batch-2 file of the source run reused unchanged),PASS,48 files; Nuclear-SMR only; safe_harbor 0; online == start; penalty 0.1; bonuses 0; 0.50 x 10 years
+B,"the block-A anchors carry no nuclear credit (fin_mult == fin_mult_noITC for nuclear and nuclear-smr, all 100)",PASS,no nuclear ITC in any anchor (obbba_nonuclearitc)
+B,the recovered monetized rate equals 0.9 x 0.50 at exactly the ten model years (48 block-B runs; the construction multiplier cancels in the ratio),PASS,"480 fed case-years; worst |dm| 0.0001 at (bx_eia_p05_f50_gashi, 2033)"
+B,the recovered rate is zero outside the offered years and for the large reactor in all 48 block-B runs,PASS,672 points; max |m| 0.0000
+B,the recovered rate is uniform across regions,PASS,max spread over regions 0.00094
+B,the phaseout does not reduce the nuclear credit in any year (exemption held),PASS,240 credited case-years at t >= 2036; worst |dm| 0.0001
+B,the re-run bm_cop28_d9396_e2 carries its batch-2 map_plus_2e6 path (0.9 x the m51 offer at the offered years),PASS,worst |dm| 0.0001 over 10 offered years
+B,the system cost data shows nuclear ITC payments wherever SMR builds occurred (blocks B/R) and none in block A,PASS,"payments present in every credit run with builds; credit runs with ~no builds (lock-in candidates, read in phase C): ['bx_eia_p75_f50_co2cap', 'bx_aj_p75_f50_co2cap', 'bx_iaea_p50_f50_co2cap', 'bx_iaea_p75_f50_co2cap', 'bx_mck_p75_f50_co2cap', 'bx_cop28_p50_f50_co2cap', 'bx_cop28_p75_f50_co2cap', 'bx_eo_p75_f50_co2cap']; no nuclear ITC line in any anchor"
+B,the other technologies keep their ITC in all 149 runs,PASS,total ITC tax expenditure magnitude 110.0 to 1006.5 B$ per case
+B,the 100 block-A anchors use their world's cost path in every year (learning OFF; the anchor's own plantchar file),PASS,8200 points; max rel err 4.24e-07
+B,the 49 learning-on runs use the drawn cost path before the 2031 anchor,PASS,2058 points; max rel err 1.27e-07
+B,"the learning-on runs write an in-run SMR cost path (max deviation from the drawn path, 2031-2050; context, read by the block-B verdict notebook as the learning feedback)",INFO,"median over runs 0.441; range 0.056-2.040; by world: {'co2cap': 2.04, 'gashi': 1.39, 'rehi': 0.553}"
+B,each block-A anchor's SMR cost path equals its base-world source anchor's (the paired difference is the market world alone),PASS,100 anchors: cost_cap nuclear-smr identical to the source run
+B,every run reads its schedule's standard mandate trajectory file (no _ext token),PASS,149 runs on the six standard files
+W,the gas price sits below the source in gaslo and above it in gashi,PASS,"correct direction in >=90% of model years, 42 gas-world runs"
+W,the exogenous load sits above the source in every demhi case (mean ratio >= 1.01),PASS,10 demhi cases; mean load ratio 1.156
+W,the exogenous load is identical inside the demhi block,PASS,max rel difference 0.00e+00
+W,the renewable capital costs sit below the source in relo and above it in rehi (mean ratio <= 0.99 / >= 1.01),PASS,"correct direction in >=90% of (family, year) points, 30 RE-world runs"
+W,the new transmission build sits below the source in translim (national total <= 0.99 x source),PASS,"national new-transmission totals <= source, 12 translim cases (national totals only)"
+W,national process CO2 sits at or below the start2027_95pct2050 cap in every capped model year (54 co2cap runs),PASS,594 run-years within the cap (tolerance 0.1%)
+W,the CO2 price is positive exactly where the cap binds (emissions within 0.1% of the cap) and zero elsewhere,PASS,price and binding status agree in every run-year
+W,"the registered expectation of the cap world (methods v2.6: binding at 2031, slack in 2032-2035, binding at 2038 and after)",INFO,"share of co2cap runs binding by year: 2029 0.00, 2031 0.81, 2032 0.00, 2033 0.00, 2034 0.00, 2035 0.00, 2038 0.50, 2041 0.87, 2044 0.89, 2047 0.91, 2050 1.00; median CO2 price (2004 $/t) by year: 2031 0, 2038 1, 2041 19, 2044 39, 2047 68, 2050 139"
+W,the distributed-PV capacity sits above the source in every co2cap case (the Mid_Case_95by2050 distpv path; mean ratio >= 1.01),PASS,mean ratio 1.276 (range 1.276-1.276) over 2031-2050
+W,no market switch leaks into the other worlds (exogenous load and RE capital costs identical to the source outside their own worlds; the CO2-cap world changes neither),PASS,149 runs: load and RE costs identical to the source outside demhi / relo / rehi
+W,"endogenous gas-price response outside the gas worlds (context, not a leak)",INFO,"{'base': 'max 0.000', 'co2cap': 'max 0.223', 'demhi': 'max 0.185', 'rehi': 'max 0.140', 'relo': 'max 0.130', 'translim': 'max 0.047'}"
+C,the capacity satisfies the mandate floor in every mandate run (100 block-A anchors),PASS,no violation larger than 5 MW in any mandated year
+C,the capacity equals the floor in each binding year (positive dual),PASS,every year with dual > $1/MW-yr has |slack| <= 5 MW
+C,a positive dual occurs only in the binding years,PASS,every year with slack > 100 MW has a zero dual
+C,the dual conversion is correct on each anchor's own pvf_onm (raw = cost_scale x pvf_onm x converted),PASS,worst rel error 1.3e-07
+C,"GA-w (methods v2.6): each returned anchor yields a required-rate row set (>= 1 mandated model-year row in duals_by_year); anchors slack in every model year are reported as slack, not dropped",PASS,"rate-status model-year cells by world (of mandated cells): {'co2cap': '257/275', 'demhi': '90/90', 'gashi': '107/110', 'gaslo': '110/110', 'rehi': '110/110', 'relo': '110/110', 'translim': '110/110'}; anchors slack in every model year: none"
+C,"the delivery tiers and outcomes of the flat-50% runs in the high gas price (low supply) world (a finding, not a pass condition)",INFO,"{('p05', 'full-delivery'): 6, ('p25', 'delayed-start-recover'): 2, ('p25', 'full-delivery'): 3, ('p25', 'under-delivery'): 1, ('p50', 'delayed-start-recover'): 2, ('p50', 'full-delivery'): 1, ('p50', 'under-delivery'): 3}"
+C,"the delivery tiers and outcomes of the flat-50% runs in the 95%-by-2050 national CO2 cap world (a finding, not a pass condition)",INFO,"{('p05', 'delayed-start-recover'): 4, ('p05', 'full-delivery'): 2, ('p25', 'delayed-start-recover'): 4, ('p25', 'under-delivery'): 2, ('p50', 'no-build-lock-in'): 2, ('p50', 'under-delivery'): 4, ('p75', 'no-build-lock-in'): 6}"
+C,"the delivery tiers and outcomes of the flat-50% runs in the high RE and storage cost world (a finding, not a pass condition)",INFO,"{('p05', 'delayed-start-recover'): 2, ('p05', 'full-delivery'): 4}"
+C,the registered block-B predictions (b3_predictions.csv; 'from block A' cells resolved by the verdict notebook) against the classifier,INFO,"{('from block A', 'delayed-start-recover'): 10, ('from block A', 'full-delivery'): 5, ('from block A', 'no-build-lock-in'): 8, ('from block A', 'under-delivery'): 7, ('full delivery', 'delayed-start-recover'): 1, ('full delivery', 'full-delivery'): 8, ('fuzzy', 'full-delivery'): 1, ('late start, recovers', 'delayed-start-recover'): 2, ('late start, recovers', 'full-delivery'): 2, ('late start, recovers', 'under-delivery'): 1, ('shortfall', 'delayed-start-recover'): 1, ('shortfall', 'under-delivery'): 2}"
+C,"large-reactor substitution in the batch-3 runs (a report, not a failure)",INFO,no new large builds after 2030 in any of the 149 runs
+D,the exogenous load is identical to the Step 3 reference load in every run outside the demhi world (131 runs),PASS,max rel difference 0.00e+00 vs smr100_eia_p50
+D,no data value is NaN or infinite in any file,PASS,all 210 keys x 149 files scanned (key inventory)
+D,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (storage charging and upgrades are legitimately negative elsewhere)"
+D,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 149 cases"
+D,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 149 cases within 1e-3"
+D,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW
+X,no load is dropped after 2025 (the step3_checks E3 rule),PASS,149 runs; the historical 2010-2023 artifact 2.94 TWh (case spread 333022.5 MWh)
+X,national curtailment in 2050 (context),INFO,1.1 to 394.8 TWh (median 33.3) over 149 runs

@@ -1,0 +1,55 @@
+phase,check,status,detail,port
+A,one output file exists for each of the 25 cases,PASS,25 runs returned (key_inventory: batch smr100),adapted
+A,extra files in the folder are identified,INFO,"3 pilot runs in the smr100 extracts (key_inventory.pilot): ['smr100_eia_hi', 'smr100_eia_lo', 'smr100_eia_mid']",adapted
+A,the three extra files are copies of the old pilot files,INFO,dropped in the port: archive bookkeeping; data/reeds_outputs_manifest.csv holds every file's SHA-256,moved
+A,all 25 files have the same data keys (dual keys can be absent when zero),PASS,key counts [209]; runs without a shadow-price table: 0,adapted
+A,the solver residuals are small in every file,PASS,worst |residual| 7.36e-04 at smr100_eia_p05,ported
+A,the objective value is a normal positive number in every file,PASS,range 1.4470e+12 to 1.8856e+12,ported
+A,the model years are correct in every file (annual 2031-2035 block present),PASS,"expected [2010, 2015, 2020, 2023, 2026, 2029, 2031, 2032, 2033, 2034, 2035, 2038, 2041, 2044, 2047, 2050]",ported
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 at 14.7645 (max dev 9.5e-07); cost_scale==1; z_rep has 16 years in every file,ported
+B,the capital cost data agrees with the plant input files (all 25 cases),PASS,"2050 (case,tech,year) points; max rel err 4.24e-07 at (smr100_eo_p05, nuclear-smr, 2050)",ported
+B,the heat rate data agrees with the plant input files,PASS,"both techs, all cases (old vintages can differ a little)",ported
+B,the variable cost (VOM) data agrees with the plant input files,PASS,"modal VOM within 2%, all cases",ported
+B,the fixed cost (FOM) data agrees with the plant input files (smr100 cases),PASS,"implied FOM within 5% of plantchar, all smr100 cases",ported
+B,implied large-reactor FOM in the large100 cases (mixed fleet),INFO,"(implied, plantchar) $/kW-yr 2022$: {'large100_eia_p50': (228.1, 171.9), 'large100_aj_p50': (228.7, 178.3), 'large100_iaea_p50': (218.9, 182.0), 'large100_mck_p50': (218.4, 186.9), 'large100_cop28_p50': (194.2, 152.8), 'large100_eo_p50': (178.1, 142.9)}",ported
+B,the ccmult check value is correct (QA9 pin),PASS,1.268124,ported
+B,the finance multiplier has the correct regional structure,PASS,max ratio spread over years 7.66e-04 (all 25 cases),ported
+B,the finance multiplier agrees with our own calculation,PASS,worst |residual| 8.35e-04 (GAMS rounds to 3 decimals),ported
+B,the regional factors are inside the county data range,PASS,"implied range [0.9528, 1.2539] inside county range [0.9456, 1.2717]",ported
+B,the regional factors are the same in all 25 cases,PASS,max cross-case difference 5.11e-04,ported
+B,the model gives no ITC to nuclear technology (fin_mult == fin_mult_noITC),PASS,"max |difference| 0.00e+00 in every (tech, region, year) of every case",ported
+B,the system cost data shows no ITC payments for nuclear technology,PASS,max |nuclear ITC row| $0,ported
+B,the other technologies keep their ITC,PASS,total ITC tax expenditure magnitude 123.5 to 124.8 B$ per case (recorded as negative),ported
+B,the incentives input file has zero nuclear ITC (and obbba does not),PASS,"8 nuclear rows, itc columns all zero; obbba nuclear itc_frac max 0.30",ported
+B,the mandate technology input files are correct,PASS,smr -> ['nuclear-smr']; large -> ['nuclear'],ported
+C,the capacity satisfies the mandate floor in every case,PASS,no violation larger than 5 MW in any mandated year,ported
+C,the capacity equals the floor in each binding year (positive dual),PASS,every year with dual > $1/MW-yr has |slack| <= 5 MW,ported
+C,a positive dual occurs only in the binding years,PASS,every year with slack > 100 MW has a zero dual,ported
+C,the dual conversion is correct (raw = cost_scale x pvf_onm x converted),PASS,max rel err 1.29e-07 across all cases with duals,ported
+C,no large-reactor builds occur after 2030 in the smr100 cases,PASS,all 19 smr100 cases clean,ported
+C,no SMR builds occur in the large100 cases,PASS,all 6 large100 cases clean,ported
+C,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW,ported
+C,the technology names are correct (no stray SMR names),PASS,tech set clean; nuclear filters use the exact name nuclear-smr (SMR elsewhere = steam methane reforming),ported
+C,overbuild and binding years by case,INFO,"binding-year counts {'smr100_eia_p05': 4, 'smr100_eia_p50': 5, 'smr100_eia_p95': 5, 'smr100_aj_p05': 10, 'smr100_aj_p50': 10, 'smr100_aj_p95': 10, 'smr100_iaea_p05': 10, 'smr100_iaea_p50': 10, 'smr100_iaea_p95': 10, 'smr100_mck_p05': 10, 'smr100_mck_p50': 10, 'smr100_mck_p95': 10, 'smr100_cop28_p05': 10, 'smr100_cop28_p50': 10, 'smr100_cop28_p95': 10, 'smr100_eo_p05': 10, 'smr100_eo_p50': 10, 'smr100_eo_p95': 10, 'large100_eia_p50': 6, 'large100_aj_p50': 10, 'large100_iaea_p50': 10, 'large100_mck_p50': 10, 'large100_cop28_p50': 10, 'large100_eo_p50': 10, 'smr100_eia_p50_eq': 5}",ported
+D,the equality case gives the same objective value,PASS,rel difference 0.00e+00 (1.631947e+12 vs 1.631947e+12),ported
+D,the equality case gives the same national capacity and generation,INFO,"{'cap': '4.38e-04', 'gen_ann': '2.78e-02'}",ported
+D,the equality case gives the same floor dual values,PASS,"max rel difference 1.67e-05 over years [2038, 2041, 2044, 2047, 2050]",ported
+D,the ceiling dual is zero in the equality case,PASS,ceiling dual keys absent = all zero (zero-suppression rule),ported
+D,verdict: the constraint form causes no change in behavior,PASS,floor results stand,ported
+E,the exogenous load data is the same in all 25 cases,PASS,"load_rt, hours, load_cat[end_use], load_cat[dist_loss] vs smr100_eia_p50; max rel difference 0.00e+00 (load_rt, smr100_eia_p05)",ported
+E,the endogenous load parts differ only a little between cases,INFO,"max rel difference of national totals vs smr100_eia_p50: {'load_cat[stor_charge]': 0.0423, 'load_cat[h2_prod]': 0.7131, 'load_cat[trans_loss]': 0.0488, 'load_stress': 0.0107} (these parts move with each solution)",ported
+E,no load is dropped after 2025,PASS,"all 25 cases clean; historical 2010-2023 artifact 2.96 TWh, case spread 0.0 MWh",ported
+E,the demand input file is complete and correct,PASS,"48 states x years 2010-2050; multiplier range [0.763, 2.785]",ported
+E,the hourly load profiles are complete and correct,INFO,"dropped in the port: an integrity scan of the HDF5 input profiles (inputs/profiles_demand/*.h5), not of a run output; E1 and E6 test the load the runs actually used",moved
+E,the output load agrees with the old pilot runs on the shared years,PASS,"1170 shared (region, year) points; max rel difference 0.00e+00",ported
+E,the output load grows like the demand scenario,INFO,national load 2026->2050 x1.52; demand multiplier mean x1.39,ported
+E,generation covers the load in every model year,INFO,"generation / busbar load range [1.007, 1.008]",ported
+F,"the dual values do not cross between p05, p50, and p95 (all 6 schedules)",PASS,p95 >= p50 >= p05 in every year of every schedule,ported
+F,the objective values are in the correct order (p05 <= p50 <= p95),PASS,"a more expensive world always costs more, all 6 schedules",ported
+F,no data value is NaN or infinite in any file,PASS,all 209 keys x 25 files scanned (key_inventory.n_nonfinite),adapted
+F,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (key_inventory.min_*)",adapted
+F,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 25 cases (storage charging and upgrades make some non-nuclear rows negative; a normal convention)",ported
+F,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 25 cases within 1e-3",ported
+F,"dual decay shape by case (bridge hypothesis, first look)",INFO,"peak year + end/peak ratio: {'smr100_eia_p05': {'peak_year': 2038, 'end_over_peak': 0.03}, 'smr100_eia_p50': {'peak_year': 2038, 'end_over_peak': 0.76}, 'smr100_eia_p95': {'peak_year': 2038, 'end_over_peak': 0.84}, 'smr100_aj_p05': {'peak_year': 2031, 'end_over_peak': 0.19}, 'smr100_aj_p50': {'peak_year': 2033, 'end_over_peak': 0.83}, 'smr100_aj_p95': {'peak_year': 2033, 'end_over_peak': 0.83}, 'smr100_iaea_p05': {'peak_year': 2031, 'end_over_peak': 0.19}, 'smr100_iaea_p50': {'peak_year': 2031, 'end_over_peak': 0.31}, 'smr100_iaea_p95': {'peak_year': 2031, 'end_over_peak': 0.82}, 'smr100_mck_p05': {'peak_year': 2031, 'end_over_peak': 0.13}, 'smr100_mck_p50': {'peak_year': 2031, 'end_over_peak': 0.46}, 'smr100_mck_p95': {'peak_year': 2031, 'end_over_peak': 0.77}, 'smr100_cop28_p05': {'peak_year': 2031, 'end_over_peak': 0.1}, 'smr100_cop28_p50': {'peak_year': 2031, 'end_over_peak': 0.37}, 'smr100_cop28_p95': {'peak_year': 2031, 'end_over_peak': 0.66}, 'smr100_eo_p05': {'peak_year': 2031, 'end_over_peak': 0.16}, 'smr100_eo_p50': {'peak_year': 2031, 'end_over_peak': 0.73}, 'smr100_eo_p95': {'peak_year': 2031, 'end_over_peak': 0.67}, 'large100_eia_p50': {'peak_year': 2031, 'end_over_peak': 0.76}, 'large100_aj_p50': {'peak_year': 2033, 'end_over_peak': 0.68}, 'large100_iaea_p50': {'peak_year': 2031, 'end_over_peak': 0.53}, 'large100_mck_p50': {'peak_year': 2031, 'end_over_peak': 0.57}, 'large100_cop28_p50': {'peak_year': 2031, 'end_over_peak': 0.94}, 'large100_eo_p50': {'peak_year': 2031, 'end_over_peak': 0.93}, 'smr100_eia_p50_eq': {'peak_year': 2038, 'end_over_peak': 0.76}}",ported
+F,dual level by schedule ambition (p50 cases),INFO,"{'eia': {'n_binding': 5, 'mean_dual_2024': 334356}, 'aj': {'n_binding': 10, 'mean_dual_2024': 389702}, 'iaea': {'n_binding': 10, 'mean_dual_2024': 370822}, 'mck': {'n_binding': 10, 'mean_dual_2024': 362049}, 'cop28': {'n_binding': 10, 'mean_dual_2024': 347014}, 'eo': {'n_binding': 10, 'mean_dual_2024': 313625}}",ported
+F,large100 dual level over smr100 dual level (shared binding years),INFO,"mean ratio by schedule: {'eia': 1.25, 'aj': 1.29, 'iaea': 1.24, 'mck': 1.27, 'cop28': 1.23, 'eo': 1.36}",ported

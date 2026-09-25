@@ -1,0 +1,42 @@
+phase,check,status,detail
+A,one output file exists for each of the 89 returned cases,PASS,89 runs in the key inventory
+A,registered runs with no output file (carried as 'not returned'; nothing is inferred),INFO,none: bm_cop28_d9396_e2 was absent from the 2026-09-14 delivery and returned with batch 3 on 2026-09-18 (archived under the batch2_ stem)
+A,"the reference files are available (3 batch-6 learning-on controls, the Step 3 load reference, the Step 4 key-vintage reference)",PASS,"ratedesign2 ax_* x3, smr100_eia_p50, step4 reference present"
+A,all 89 files have the same data keys,PASS,key counts [207]
+A,the key set agrees with the Step 4 vintage (separate-delivery drift detector; dual keys excluded),PASS,"209 keys, no drift"
+A,the solver residuals are small in every file,PASS,worst |residual| 7.53e-04 at bx_aj_p75_g50
+A,the objective value is a normal positive number in every file,PASS,range 1.3178e+12 to 1.6380e+12
+A,the model years are the standard 16-year set with end year 2050 in every file,PASS,every file on its registered year set
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 (max dev 9.5e-07); cost_scale==1; z_rep has one row per model year
+B,"the case matrix encodes the intended block design (89 fbC runs: mandate OFF, learning ON with the three channels, per-run incentives file, rd_ world files + foreign file, phaseout exemption; block naming)",PASS,89 cases match the fbC rules and the block naming conventions
+B,the learning switches equal the drawn world parameters at the m50 draw index,PASS,89 runs x 11 switches match mc_perdraw.npz to 1e-5
+B,the 89 fed incentives files equal the m51 credit paths at exactly the offered years (offer_rate at 3 decimals),PASS,89 files; Nuclear-SMR only; safe_harbor 0; online == start; penalty 0.1; bonuses 0; every rate below 1.0
+B,"the offered paths carry the registered form rules and pair identities (flat50 = 0.50 on the ten model years; grants50 = the frozen exact rate = the control through 2038, then 0.50 = flat50; exact = the frozen t09 rate-status years; map_plus = m41b, <= 0.95, the two clipped 2031 cells at 0.950)",PASS,"24 flat50, 24 grants50, 21 exact controls, 20 map_plus runs (clipped: {'bm_cop28_d8291_e2': [2031], 'bm_eo_d2024_e2': [2031]})"
+B,the recovered monetized rate equals 0.9 x the fed rate at exactly the offered years (89 runs; the construction multiplier cancels in the ratio),PASS,"829 fed case-years; worst |dm| 0.0001 at (bx_eia_p05_f50, 2035)"
+B,the recovered rate is zero outside the offered years and for the large reactor in all 89 runs,PASS,1307 points; max |m| 0.0000
+B,the recovered rate is uniform across regions,PASS,max spread over regions 0.00123
+B,the phaseout does not reduce the nuclear credit in any year (exemption held),PASS,444 credited case-years at t >= 2036; worst |dm| 0.0001
+B,the system cost data shows nuclear ITC payments wherever SMR builds occurred,PASS,"payments present in every case with builds; cases with ~no builds (lock-in candidates, read in phase C): ['bx_iaea_p50_f50', 'bx_cop28_p50_f50', 'bx_eia_p75_f50', 'bx_aj_p75_f50', 'bx_iaea_p75_f50', 'bx_mck_p75_f50', 'bx_cop28_p75_f50', 'bx_eo_p75_f50']"
+B,the other technologies keep their ITC in all 89 runs,PASS,total ITC tax expenditure magnitude 124.8 to 1647.0 B$ per case
+B,the 89 learning-on runs use the drawn cost path before the 2031 anchor,PASS,3738 points; max rel err 1.39e-07
+B,"the learning-on runs write an in-run SMR cost path (max deviation from the drawn path, 2031-2050; context, read by the verdict notebook as the learning feedback)",INFO,"median over runs 0.304; range 0.077-1.989; by block: {'K': 0.491, 'R1': 0.477, 'S': 1.989}"
+B,"the shipped SMR plantchar files reproduce the offline cost worlds (all 89 runs: m51 occ_world_kW in 2024$ at the offered years; the 20 R1 runs: the mc_perdraw.npz row of the m50 draw in native 2022$, 2031-2050)",PASS,829 offered-year points and 10 fresh worlds x 20 years within 1e-3
+B,before the 2031 anchor the R1 plantchar files carry the pre-anchor path while the npz holds the flat BOAK value (outside the drawn map; context),INFO,10 fresh worlds x 7 pre-2031 years; max rel difference 0.38
+B,no batch-2 file carries a dual key (mandate OFF everywhere),PASS,nuclear_cap_price absent from all 89 files
+B,every run reads its schedule's standard mandate trajectory file (no _ext token),PASS,89 runs + 3 reference controls on the six standard files
+C,"the delivery tiers and outcomes of the block-S statute runs (a finding, not a pass condition)",INFO,"{('flat50', 'deliver', 'delayed-start-recover'): 5, ('flat50', 'deliver', 'full-delivery'): 2, ('flat50', 'deliver', 'under-delivery'): 3, ('flat50', 'shortfall', 'no-build-lock-in'): 8, ('flat50', 'shortfall', 'under-delivery'): 6, ('grants50', 'deliver', 'delayed-start-recover'): 2, ('grants50', 'deliver', 'full-delivery'): 8, ('grants50', 'shortfall', 'full-delivery'): 7, ('grants50', 'shortfall', 'partial'): 1, ('grants50', 'shortfall', 'under-delivery'): 6}"
+C,"the delivery tiers and outcomes of the block-K learning-on controls (a finding, not a pass condition)",INFO,"{('exact', 'deliver', 'delayed-start-recover'): 1, ('exact', 'deliver', 'full-delivery'): 18, ('exact', 'deliver', 'under-delivery'): 2}"
+C,"the delivery tiers and outcomes of the block-R1 map-margin runs (a finding, not a pass condition)",INFO,"{('map_plus_1e6', 'deliver', 'delayed-start-recover'): 1, ('map_plus_1e6', 'deliver', 'full-delivery'): 8, ('map_plus_1e6', 'deliver', 'under-delivery'): 1, ('map_plus_2e6', 'deliver', 'delayed-start-recover'): 1, ('map_plus_2e6', 'deliver', 'full-delivery'): 9}"
+C,"the delivery tiers and outcomes of the the three batch-6 controls, re-classified here as references (a finding, not a pass condition)",INFO,"{('exact', 'deliver', 'full-delivery'): 3}"
+C,"the three batch-6 controls classify to the same outcome as in rate_design2_checks (same code, the exact form's gate years are unchanged)",PASS,"{'ax_aj_p50_u_lrn': 'full-delivery', 'ax_cop28_p75_u': 'full-delivery', 'ax_eo_p75_u': 'full-delivery'}"
+C,the pre-registered outcome classification of all 89 returned runs (prediction met?),INFO,"{('GC-lrn2', False): 3, ('GC-lrn2', True): 18, ('GD1', False): 3, ('GD1', True): 17, ('GS1', False): 8, ('GS1', True): 16, ('GS2', False): 9, ('GS2', True): 15}"
+C,"large-reactor substitution in the batch-2 runs (a report, not a failure)",INFO,no new large builds after 2030 in any of the 89 runs
+D,the exogenous load is identical in all 89 runs and equal to the Step 3 reference load,PASS,max rel difference 0.00e+00 vs smr100_eia_p50
+D,no data value is NaN or infinite in any file,PASS,all 207 keys x 89 files scanned (key inventory)
+D,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (storage charging and upgrades are legitimately negative elsewhere)"
+D,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 89 cases"
+D,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 89 cases within 1e-3"
+D,"each grants50 run reproduces its learning-on control on the years through 2038, where the two offered paths are identical (SMR capacity, system cost) -- disclosed either way",INFO,24 pairs (3 controls from batch 6); max |SMR capacity difference| 0.0 MW; max system-cost rel diff 0.00e+00
+D,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW
+X,no load is dropped after 2025 (the step3_checks E3 rule),PASS,89 runs; the historical 2010-2023 artifact 2.96 TWh (case spread 0.0 MWh)
+X,national curtailment in 2050 (context),INFO,1.6 to 34.4 TWh (median 7.9) over 89 runs

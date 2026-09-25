@@ -1,0 +1,50 @@
+phase,check,status,detail
+A,one output file exists for each of the 66 cases,PASS,66 runs in the key inventory
+A,"the reference files are available (6 Step 3 p50 anchors, 1 key-vintage reference)",PASS,smr100 p50 and step4 reference runs present
+A,all 66 files have the same data keys (dual keys excluded),PASS,"key counts [207, 209]"
+A,the key set agrees with the Step 4 vintage (separate-delivery drift detector),PASS,"209 keys, no drift"
+A,the solver residuals are small in every file,PASS,worst |residual| 7.76e-04 at hy_mck_cb50
+A,the objective value is a normal positive number in every file,PASS,range 1.3463e+12 to 1.7448e+12
+A,the model years are correct in every file (16-year standard set; 18-year extended set with 2053 and 2055 in the six horizon runs),PASS,every file on its registered year set
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 (max dev 1.9e-06); cost_scale==1; z_rep has one row per model year
+B,"the case matrix encodes the intended block design (48 ITC-arm fbC-convention runs, 12 mandate anchors, 6 extended-horizon reruns)",PASS,66 cases match the block rules and the naming conventions
+B,the ITC-arm learning switches equal the drawn world parameters at the u80 draw index,PASS,48 runs x 11 switches match mc_perdraw.npz to 1e-5
+B,the 48 fed incentives files equal the u81 credit paths at exactly the build years (rate_on_world at 3 decimals),PASS,48 files; Nuclear-SMR only; safe_harbor 0; online == start; penalty 0.1; bonuses 0; every rate below 1.0
+B,the recovered monetized rate equals 0.9 x the fed rate at exactly the build years (48 learning-on runs; the learned construction multiplier cancels in the ratio),PASS,"450 fed case-years; worst |dm| 0.0001 at (fb_aj_m100_cw, 2031)"
+B,the recovered rate is zero outside the build years and for the large reactor in all 48 runs,PASS,702 points; max |m| 0.0000
+B,the recovered rate is uniform across regions,PASS,max spread over regions 0.00105
+B,the phaseout does not reduce the nuclear credit in any year (exemption held),PASS,240 credited case-years at t >= 2036; worst |dm| 0.0001
+B,the 12 anchors and 6 horizon runs carry no nuclear ITC (fin_mult == fin_mult_noITC for both nuclear technologies),PASS,max |fin_mult - fin_mult_noITC| 0.0e+00 over 18 runs
+B,the system cost data shows nuclear ITC payments wherever SMR builds occurred (ITC-arm runs),PASS,"payments present in every case with builds; cases with ~no builds (lock-in candidates, read in phase C): none"
+B,the other technologies keep their ITC in all 66 runs,PASS,total ITC tax expenditure magnitude 123.6 to 1140.3 B$ per case
+B,"the 18 learning-off runs use their plantchar cost path without change (anchors: own p25/p75 files; horizon: the p50 files, through 2055)",PASS,"1476 (case, tech, year) points; max rel err 2.64e-07 at (smr100_cop28_p25, nuclear-smr, 2046)"
+B,the 48 learning-on runs use the drawn cost path before the 2031 anchor,PASS,2016 points; max rel err 1.40e-07
+B,"the learning-on runs write an in-run SMR cost path (max deviation from the drawn path, 2031-2050; context)",INFO,median over runs 0.435; range 0.165-0.879
+B,the shipped SMR plantchar files reproduce the offline cost worlds on the drawn 2031-2050 map (ITC-arm: u81 occ_world_kW in 2024$; anchors: the mc_perdraw.npz row of the u82 draw in native 2022$),PASS,48 ITC-arm build-year points and 12 anchors x 20 years within 1e-3
+B,before the 2031 anchor the plantchar files carry the pre-anchor path while the npz holds the flat BOAK value (outside the drawn map; context),INFO,12 anchors x 7 pre-2031 years; max rel difference 0.40
+B,a dual key exists in exactly the 18 mandate files and in none of the 48 ITC-arm files,PASS,"nuclear_cap_price present in 12 anchors + 6 horizon runs, absent elsewhere"
+B,the horizon runs' extended mandate files equal the standard file through 2050 and stay flat at the 2050 level through 2055,PASS,6 files; 2051-2055 == 2050 MW; 2031-2050 == the standard trajectory
+C,"the delivery tiers and outcomes of the envelope runs (a finding, not a pass condition)",INFO,"{('deliver', 'delayed-start-recover'): 1, ('deliver', 'full-delivery'): 14, ('deliver', 'under-delivery'): 3, ('shortfall', 'full-delivery'): 6, ('shortfall', 'under-delivery'): 3}"
+C,"the delivery tiers and outcomes of the boundary runs (a finding, not a pass condition)",INFO,"{('shortfall', 'full-delivery'): 1, ('shortfall', 'under-delivery'): 6}"
+C,"the delivery tiers and outcomes of the hybrid runs (a finding, not a pass condition)",INFO,"{('deliver', 'delayed-start-recover'): 1, ('deliver', 'full-delivery'): 4, ('deliver', 'under-delivery'): 1, ('shortfall', 'full-delivery'): 4, ('shortfall', 'under-delivery'): 4}"
+C,the pre-registered outcome classification of all 48 ITC-arm runs,INFO,"{('GE1', 'delayed-start-recover'): 1, ('GE1', 'full-delivery'): 14, ('GE1', 'under-delivery'): 3, ('GE2', 'full-delivery'): 7, ('GE2', 'under-delivery'): 9, ('GH1', 'delayed-start-recover'): 1, ('GH1', 'full-delivery'): 4, ('GH1', 'under-delivery'): 1, ('GH2', 'full-delivery'): 4, ('GH2', 'under-delivery'): 4}"
+C,"large-reactor substitution in the ITC-arm runs (a report, not a failure)",INFO,no new large builds after 2030 in any of the 48 runs
+C,the capacity satisfies the mandate floor in every mandate run (12 anchors + 6 horizon),PASS,no violation larger than 5 MW in any mandated year
+C,the capacity equals the floor in each binding year (positive dual),PASS,every year with dual > $1/MW-yr has |slack| <= 5 MW
+C,a positive dual occurs only in the binding years,PASS,every year with slack > 100 MW has a zero dual
+C,the duals table reproduces the step3_checks rows of the six p50 controls,PASS,max |difference| 5.8e-11 over 96 rows
+C,the dual conversion is correct on each mandate run's own pvf_onm (raw = cost_scale x pvf_onm x converted),PASS,max rel err 1.29e-07 across 18 runs
+C,"the flat post-2050 mandate is slack in every horizon run (2053/2055: capacity above the floor, dual zero-suppressed)",PASS,12 rows; min slack 0 MW; max dual 0.0
+D,the exogenous load is identical in all 66 runs and equal to the Step 3 reference load on the shared years,PASS,max rel difference 1.18e-07 vs smr100_eia_p50
+D,no data value is NaN or infinite in any file,PASS,all 209 keys x 66 files scanned (key inventory)
+D,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (storage charging and upgrades are legitimately negative elsewhere)"
+D,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 66 cases"
+D,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 66 cases within 1e-3"
+D,"each horizon run reproduces its p50 anchor on the pre-terminal years 2031-2047 (shadow price, SMR capacity, system cost) -- disclosed under GX1 either way",INFO,"max rel diff 2031-2047: dual 4.41e-05, system cost 9.27e-05, SMR capacity 0.0 MW"
+D,the 2050 shadow price of each horizon run against its p50 anchor (the GX1 object; 2004$/MW-yr),INFO,"{'hz_eia_p50_ext': (186963, 186960, 0.0), 'hz_aj_p50_ext': (221874, 221874, -0.0), 'hz_iaea_p50_ext': (139186, 139187, -0.0), 'hz_mck_p50_ext': (161720, 161709, 0.0001), 'hz_cop28_p50_ext': (149888, 149888, 0.0), 'hz_eo_p50_ext': (189516, 189517, -0.0)}"
+D,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW
+X,no load is dropped after 2025 (the step3_checks E3 rule),PASS,66 runs; the historical 2010-2023 artifact 2.96 TWh (case spread 543.2 MWh)
+X,national curtailment in 2050 (context),INFO,1.8 to 33.6 TWh (median 7.9) over 66 runs
+E,the horizon runs' 2053/2055 rows classify as slack (zero dual) and no rate row lies past 2050 -- the natfin year ceiling never bites,PASS,12 post-2050 rows: ['slack: required ITC is zero']
+E,GX1 metric per schedule: the 2047->2050 uptick in the extended run vs the standard anchor (shed >= 0.5 = artifact; the verdict notebook adjudicates),INFO,"{'eia': (0.054, 0.054, 0.0), 'aj': (0.059, 0.059, 0.0), 'iaea': (0.068, 0.068, 0.0), 'mck': (0.033, 0.033, 0.0), 'cop28': (0.079, 0.079, 0.0), 'eo': (0.045, 0.045, 0.0)}"
+E,pre-terminal identity of the extended runs' rates (max |rate difference| 2031-2047),INFO,"{'eia': 0.0, 'aj': 0.0, 'iaea': 0.0, 'mck': 0.0, 'cop28': 0.0, 'eo': 0.0}"

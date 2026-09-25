@@ -1,0 +1,53 @@
+phase,check,status,detail,port
+A,one output file exists for each of the 120 cases,PASS,120 runs returned (key_inventory: batch step4),adapted
+A,the Step 3 base-case files are available for comparison,PASS,24 runs returned (key_inventory: batch smr100),adapted
+A,no unexpected files are in the folder,PASS,every step4 run in the archive is a casefile column (key_inventory),adapted
+A,the delivery archive was extracted and verified,INFO,dropped in the port: zip extraction and SHA verification; data/reeds_outputs_manifest.csv holds every file's SHA-256,moved
+A,all 120 files have the same data keys (dual keys can be absent when zero),PASS,key counts [209]; runs without a shadow-price table: 0,adapted
+A,the key set agrees with the Step 3 vintage,PASS,"209 keys, no drift",adapted
+A,"cases with no dual key (all-zero dual, possibly unbound)",INFO,every case has a dual key,ported
+A,the solver residuals are small in every file,PASS,worst |residual| 1.04e-03 at smr100_iaea_p05_gashi,ported
+A,the objective value is a normal positive number in every file,PASS,range 1.2971e+12 to 2.2344e+12,ported
+A,the model years are correct in every file (annual 2031-2035 block present),PASS,"expected [2010, 2015, 2020, 2023, 2026, 2029, 2031, 2032, 2033, 2034, 2035, 2038, 2041, 2044, 2047, 2050]",ported
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 at 14.7645 (max dev 9.5e-07); cost_scale==1; z_rep has 16 years in every file,ported
+B1,the nuclear capital cost is identical to the base-case output (108 cases),PASS,max rel difference 0.00e+00,ported
+B1,the nuclear finance multiplier is identical to the base-case output (108 cases),PASS,max rel difference 0.00e+00,ported
+B1,"the model gives no ITC to nuclear technology (fin_mult == fin_mult_noITC, all 120)",PASS,max |difference| 0.00e+00,ported
+B1,the system cost data shows no ITC payments for nuclear technology (all 120),PASS,max |nuclear ITC row| $0,ported
+B1,the other technologies keep their ITC (all 120),PASS,total ITC tax expenditure magnitude 109.8 to 146.4 B$ per case,ported
+B2,the gas price sits below the base in gaslo and above it in gashi,PASS,"correct direction in >=90% of model years, all 36 gas cases",ported
+B2,the exogenous load sits above the base case in every demhi case,PASS,18 demhi cases; mean load ratio 1.156,ported
+B2,the exogenous load is identical inside the demhi block,PASS,max rel difference 0.00e+00,ported
+B2,the renewable capital costs sit below the base in relo and above it in rehi,PASS,"correct direction in >=90% of (family, year) points, all 36 RE cases",ported
+B2,the new transmission build does not go above the base case in translim,PASS,"national new-transmission totals <= base, all 18 translim cases (national totals only)",ported
+B2,no market switch leaks into the other arms (exogenous inputs only),PASS,exogenous load and RE capital costs identical to base outside their arms,ported
+B2,endogenous gas-price response outside the gas arms,INFO,"{'demhi': 'max 0.187', 'rehi': 'max 0.147', 'relo': 'max 0.130', 'translim': 'max 0.050'}",ported
+B3,the capital cost data agrees with the plant input files (12 large100 cases),PASS,"984 (case,tech,year) points; max rel err 2.25e-07 at (large100_eo_p05, nuclear, 2046)",ported
+B3,the heat rate data agrees with the plant input files,PASS,"both techs, all 12 cases (old vintages can differ a little)",ported
+B3,the variable cost (VOM) data agrees with the plant input files,PASS,"modal VOM within 2%, all 12 cases",ported
+B3,the finance multiplier has the correct regional structure,PASS,max ratio spread over years 7.41e-04 (12 cases),ported
+B3,the finance multiplier agrees with our own calculation,PASS,worst |residual| 8.42e-04 (GAMS rounds to 3 decimals),ported
+B3,the regional factors are inside the county data range,PASS,"implied range [0.9529, 1.2539] inside county range [0.9456, 1.2717]",ported
+C,the capacity satisfies the mandate floor in every case,PASS,no violation larger than 5 MW in any mandated year,ported
+C,the capacity equals the floor in each binding year (positive dual),PASS,every year with dual > $1/MW-yr has |slack| <= 5 MW,ported
+C,a positive dual occurs only in the binding years,PASS,every year with slack > 100 MW has a zero dual,ported
+C,the dual conversion is correct (raw = cost_scale x pvf_onm x converted),PASS,max rel err 1.29e-07 across all cases with duals,ported
+C,no large-reactor builds occur after 2030 in the sensitivity cases,PASS,all 108 sensitivity cases clean,ported
+C,no SMR builds occur in the large100 percentile cases,PASS,all 12 large100 cases clean,ported
+C,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW,ported
+C,overbuild and binding years by case,INFO,every case has at least one binding year,ported
+D,the objective moves in the expected direction against the base case,PASS,gaslo/relo never above base; gashi/rehi/demhi never below base,ported
+D,translim objective shift (no pass condition: myopic path dependence),INFO,range -0.0103 to +0.0015 rel to base,ported
+D,mean objective shift by sensitivity arm,INFO,"{'gaslo': -0.1437, 'gashi': 0.1055, 'demhi': 0.2219, 'relo': -0.0833, 'rehi': 0.0876, 'translim': -0.0059}",ported
+D,the large100 percentile objectives bracket the Step 3 p50 objective,PASS,p05 <= p50 <= p95 for all 6 schedules,ported
+E,the exogenous load is identical to the base case outside the demhi arm,PASS,102 cases; max rel difference 0.00e+00,ported
+E,no load is dropped after 2025,PASS,"all 120 cases clean; historical 2010-2023 artifact 2.91 TWh, case spread 333022.5 MWh",ported
+E,the high-electrification profile file is complete and correct,INFO,"dropped in the port: an integrity scan of an HDF5 input profile, not of a run output; B2 tests the demhi load the runs used",moved
+F,"the dual values do not cross between p05, p50, and p95 (42 cells)",PASS,"p95 >= p50 >= p05 in every year of every (schedule, sensitivity) cell and every large100 schedule",ported
+F,the objective values are in the correct order (p05 <= p50 <= p95),PASS,"a more expensive world always costs more, all 36 cells",ported
+F,no data value is NaN or infinite in any file,PASS,all 209 keys x 120 files scanned (key_inventory.n_nonfinite),adapted
+F,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (key_inventory.min_*)",adapted
+F,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 120 cases (storage charging and upgrades make some non-nuclear rows negative; a normal convention)",ported
+F,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 120 cases within 1e-3",ported
+F,"dual end/peak ratio by case and sensitivity arm (bridge, first look)",INFO,"{'gaslo': {'eia_p05': 0.21, 'eia_p50': 0.75, 'eia_p95': 0.82, 'aj_p05': 0.26, 'aj_p50': 0.81, 'aj_p95': 0.8, 'iaea_p05': 0.31, 'iaea_p50': 0.35, 'iaea_p95': 0.83, 'mck_p05': 0.27, 'mck_p50': 0.52, 'mck_p95': 0.8, 'cop28_p05': 0.29, 'cop28_p50': 0.46, 'cop28_p95': 0.71, 'eo_p05': 0.37, 'eo_p50': 0.84, 'eo_p95': 0.72}, 'gashi': {'eia_p50': 0.7, 'eia_p95': 0.79, 'aj_p05': 0.09, 'aj_p50': 0.55, 'aj_p95': 0.67, 'iaea_p05': 0.13, 'iaea_p50': 0.13, 'iaea_p95': 0.72, 'mck_p05': 0.17, 'mck_p50': 0.25, 'mck_p95': 0.68, 'cop28_p05': 0.12, 'cop28_p50': 0.24, 'cop28_p95': 0.59, 'eo_p05': 0.11, 'eo_p50': 0.83, 'eo_p95': 0.69}, 'demhi': {'eia_p50': 0.69, 'eia_p95': 0.81, 'aj_p05': 0.09, 'aj_p50': 0.79, 'aj_p95': 0.8, 'iaea_p05': 0.1, 'iaea_p50': 0.27, 'iaea_p95': 0.78, 'mck_p05': 0.02, 'mck_p50': 0.41, 'mck_p95': 0.74, 'cop28_p05': 0.01, 'cop28_p50': 0.32, 'cop28_p95': 0.62, 'eo_p05': 0.01, 'eo_p50': 0.67, 'eo_p95': 0.64}, 'relo': {'eia_p05': 0.32, 'eia_p50': 0.85, 'eia_p95': 0.88, 'aj_p05': 0.25, 'aj_p50': 0.84, 'aj_p95': 0.83, 'iaea_p05': 0.3, 'iaea_p50': 0.35, 'iaea_p95': 0.85, 'mck_p05': 0.22, 'mck_p50': 0.51, 'mck_p95': 0.81, 'cop28_p05': 0.16, 'cop28_p50': 0.4, 'cop28_p95': 0.68, 'eo_p05': 0.23, 'eo_p50': 0.76, 'eo_p95': 0.68}, 'rehi': {'eia_p05': 0.12, 'eia_p50': 0.69, 'eia_p95': 0.82, 'aj_p05': 0.07, 'aj_p50': 0.77, 'aj_p95': 0.78, 'iaea_p05': 0.06, 'iaea_p50': 0.26, 'iaea_p95': 0.78, 'mck_p05': 0.0, 'mck_p50': 0.4, 'mck_p95': 0.73, 'cop28_p05': 0.02, 'cop28_p50': 0.33, 'cop28_p95': 0.62, 'eo_p05': 0.09, 'eo_p50': 0.71, 'eo_p95': 0.66}, 'translim': {'eia_p50': 0.66, 'eia_p95': 0.78, 'aj_p05': 0.07, 'aj_p50': 0.81, 'aj_p95': 0.8, 'iaea_p05': 0.14, 'iaea_p50': 0.29, 'iaea_p95': 0.8, 'mck_p05': 0.11, 'mck_p50': 0.45, 'mck_p95': 0.76, 'cop28_p05': 0.08, 'cop28_p50': 0.36, 'cop28_p95': 0.65, 'eo_p05': 0.16, 'eo_p50': 0.72, 'eo_p95': 0.66}}",ported
+F,"large100 dual level over smr100 dual level (shared binding years, p05/p95)",INFO,"mean ratio: {'eia_p05': 3.53, 'eia_p95': 1.02, 'aj_p05': 1.44, 'aj_p95': 0.95, 'iaea_p05': 2.22, 'iaea_p95': 0.99, 'mck_p05': 2.17, 'mck_p95': 0.98, 'cop28_p05': 2.23, 'cop28_p95': 0.97, 'eo_p05': 2.36, 'eo_p95': 1.0}",ported

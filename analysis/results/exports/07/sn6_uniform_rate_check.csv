@@ -1,0 +1,4 @@
+case,n_rate_years,fin_mult_min_build,fin_mult_max_build,regfac_min_build,regfac_max_build,overpay_cw_min_pts,overpay_cw_max_pts,overpay_max_pts,overpay_max_year,overpay_max_region,capex_overshoot,outlay_excess_pct,si_fin_mult_lo,si_fin_mult_hi,si_overpay_cw_lo_pts,si_overpay_cw_hi_pts,si_overpay_max_pts,si_outlay_excess_pct
+smr100_aj_p50,10,1.241,1.685,0.953,1.2539,0.0,7.01,15.86,2038,NY_NYC,1.1029,10.3,1.24,1.63,0.8,7.0,15.9,10
+smr100_mck_p50,10,1.281,1.735,0.953,1.2537,3.18,7.31,15.9,2038,NY_NYC,1.0881,8.8,1.24,1.63,3.2,7.3,15.9,9
+smr100_eo_p50,10,1.281,1.735,0.953,1.2537,3.2,6.44,19.61,2050,NY_NYC,1.076,7.6,1.24,1.63,3.2,6.4,19.6,8
