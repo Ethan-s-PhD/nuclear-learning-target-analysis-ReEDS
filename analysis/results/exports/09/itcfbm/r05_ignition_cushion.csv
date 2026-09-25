@@ -1,0 +1,16 @@
+world,rung,cut,frac_fbBm,frac_fbCm,cushion,first_build_fbBm,first_build_fbCm,outcome_fbBm,outcome_fbCm
+aj,m15,0.15,0.3562,0.0039,-0.3523,2031,2031,under-delivery,under-delivery
+aj,m10,0.1,0.6032,0.2009,-0.4023,2031,2031,under-delivery,under-delivery
+aj,m05,0.05,0.9173,0.7055,-0.2118,2031,2031,partial,under-delivery
+aj,m01,0.01,1.5661,1.3969,-0.1692,2031,2031,full-delivery,full-delivery
+aj,p01,-0.01,2.0931,2.7154,0.6223,2031,2031,full-delivery,full-delivery
+mck,m15,0.15,0.2679,0.0093,-0.2586,2031,2031,under-delivery,under-delivery
+mck,m10,0.1,0.4642,0.0164,-0.4478,2031,2031,under-delivery,under-delivery
+mck,m05,0.05,0.8522,0.3279,-0.5243,2031,2031,partial,under-delivery
+mck,m01,0.01,1.3462,1.851,0.5048,2031,2031,full-delivery,full-delivery
+mck,p01,-0.01,1.5666,2.2639,0.6973,2031,2031,full-delivery,full-delivery
+eo,m15,0.15,0.5532,0.3092,-0.244,2031,2031,under-delivery,under-delivery
+eo,m10,0.1,0.7299,0.5343,-0.1956,2031,2031,under-delivery,under-delivery
+eo,m05,0.05,0.9542,0.8884,-0.0658,2031,2031,delayed-start-recover,partial
+eo,m01,0.01,1.1478,1.1713,0.0235,2031,2031,full-delivery,full-delivery
+eo,p01,-0.01,1.219,1.2551,0.0361,2031,2031,full-delivery,full-delivery

@@ -1,0 +1,16 @@
+kind,case,world,m_monetized,smr_2050_GW,large_2050_GW,nuclear_2050_GW
+flat-anchor,fbR_none,eia,0.0,0.0,94.11,94.11
+flat-anchor,fbR_itc30,eia,0.27,0.0,94.11,94.11
+flat-anchor,fbR_itc50,eia,0.45,9.79,94.11,103.89
+schedule-fbB,fbB_eia_p50,eia,0.543,54.22,94.11,148.33
+schedule-fbB,fbB_aj_p50,aj,0.569,76.19,94.11,170.29
+schedule-fbB,fbB_iaea_p50,iaea,0.648,123.16,94.11,217.27
+schedule-fbB,fbB_mck_p50,mck,0.624,161.98,94.11,256.09
+schedule-fbB,fbB_cop28_p50,cop28,0.671,264.61,94.11,358.72
+schedule-fbB,fbB_eo_p50,eo,0.622,369.83,94.11,463.94
+schedule-fbC,fbC_eia_p50,eia,0.543,26.63,94.11,120.74
+schedule-fbC,fbC_aj_p50,aj,0.569,98.84,94.11,192.94
+schedule-fbC,fbC_iaea_p50,iaea,0.648,205.8,94.11,299.91
+schedule-fbC,fbC_mck_p50,mck,0.624,234.09,94.11,328.2
+schedule-fbC,fbC_cop28_p50,cop28,0.671,314.73,94.11,408.84
+schedule-fbC,fbC_eo_p50,eo,0.622,380.78,94.11,474.89

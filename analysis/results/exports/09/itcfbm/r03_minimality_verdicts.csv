@@ -1,0 +1,7 @@
+arm,world,deepest_delivering_rung,cut_points,cut_monetized,shallowest_failing_rung,failing_cut_points,failing_outcome,delivered_frac_at_fail,outcomes_down_ladder,frac_m15,frac_m10,frac_m05,frac_m01,frac_p01
+fbBm,aj,m01,0.01,0.009,m05,0.05,partial,0.9173,full-delivery > full-delivery > partial > under-delivery > under-delivery,0.3562,0.6032,0.9173,1.5661,2.0931
+fbBm,mck,m01,0.01,0.009,m05,0.05,partial,0.8522,full-delivery > full-delivery > partial > under-delivery > under-delivery,0.2679,0.4642,0.8522,1.3462,1.5666
+fbBm,eo,m01,0.01,0.009,m05,0.05,delayed-start-recover,0.9542,full-delivery > full-delivery > delayed-start-recover > under-delivery > under-delivery,0.5532,0.7299,0.9542,1.1478,1.219
+fbCm,aj,m01,0.01,0.009,m05,0.05,under-delivery,0.7055,full-delivery > full-delivery > under-delivery > under-delivery > under-delivery,0.0039,0.2009,0.7055,1.3969,2.7154
+fbCm,mck,m01,0.01,0.009,m05,0.05,under-delivery,0.3279,full-delivery > full-delivery > under-delivery > under-delivery > under-delivery,0.0093,0.0164,0.3279,1.851,2.2639
+fbCm,eo,m01,0.01,0.009,m05,0.05,partial,0.8884,full-delivery > full-delivery > partial > under-delivery > under-delivery,0.3092,0.5343,0.8884,1.1713,1.2551

@@ -1,0 +1,7 @@
+world,tier_fbB,tier_fbC,tier_fbC_substadj,delivered_frac_2050,delivered_frac_2050_substadj,controls_green,verdict
+eia,reproduces,partial,partial,1.287,1.287,True,"partial — early rate-year shortfall, recovers by 2050"
+aj,reproduces,reproduces,reproduces,2.715,2.715,True,reproduces — method validated for this world
+iaea,reproduces,reproduces,reproduces,2.719,2.719,True,reproduces — method validated for this world
+mck,reproduces,reproduces,reproduces,2.264,2.264,True,reproduces — method validated for this world
+cop28,reproduces,reproduces,reproduces,1.547,1.547,True,reproduces — method validated for this world
+eo,reproduces,reproduces,reproduces,1.255,1.255,True,reproduces — method validated for this world
