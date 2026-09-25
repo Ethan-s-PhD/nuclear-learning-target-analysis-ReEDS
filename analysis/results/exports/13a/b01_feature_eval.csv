@@ -1,0 +1,9 @@
+anchors,feature,spearman_vs_end_over_peak,threshold,errors_of_18,observable
+smr,occ2050,0.901,3996.1066452853574,1,True
+smr,fincapex2050,0.901,5290.88347318921,1,True
+smr,ratio_2050_2031,0.888,0.5813457252522314,0,True
+smr,neg_lr,0.799,-0.09641037962141238,1,False
+large,occ2050,0.845,3561.10853793774,1,True
+large,fincapex2050,0.804,4561.699084730204,2,True
+large,ratio_2050_2031,0.919,0.6383779552864187,1,True
+large,neg_lr,0.633,-0.10739986710674593,3,False
