@@ -63,3 +63,9 @@ slurm_parallel_runs/
 
 # documentation files 
 docs/build/*
+
+# Local assistant settings (never published); gamslice.txt is ignored above
+.claude/
+
+# Analysis intermediates too large for git (the per-draw Monte Carlo export ships in the output archive)
+analysis/results/exports/**/*.npz
