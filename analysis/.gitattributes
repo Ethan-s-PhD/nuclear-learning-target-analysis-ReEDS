@@ -3,3 +3,6 @@
 *.parquet -filter -diff -merge binary
 *.npz -filter -diff -merge binary
 *.csv text eol=lf
+*.gz -filter -diff -merge binary
+*.h5 -filter -diff -merge binary
+*.csv -filter -diff -merge text eol=lf
