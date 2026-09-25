@@ -4,7 +4,7 @@ This repository is a fork of ReEDS 2.0, the Regional Energy Deployment System mo
 The fork adds two things to ReEDS.
 First, it adds an endogenous nuclear cost-learning engine: nuclear capital costs fall as the model itself builds reactors.
 Second, it adds a nuclear capacity-mandate constraint: the model must keep national nuclear capacity at or above a chosen deployment trajectory.
-The author used the fork for the paper *[paper title — to be added on publication]*.
+The author used the fork for the paper *Current statutory support cannot deliver US nuclear policy targets* (working title).
 The `analysis/` folder reproduces the paper's figures and tables from the ReEDS outputs.
 
 The upstream ReEDS README is kept unchanged in [`README_ReEDS.md`](README_ReEDS.md).
@@ -269,9 +269,10 @@ Notes on the table:
 ## ReEDS outputs used in the paper
 
 The paper uses 588 ReEDS output files (38.8 GB).
-The files are too large for Git, so they are archived separately: **[archive DOI — to be added]**.
+The files are too large for Git, so they are archived on Zenodo: [doi:10.5281/zenodo.22968051](https://doi.org/10.5281/zenodo.22968051) (the record is uploaded and will be published with the paper; the DOI resolves once it is published).
 The archive layout is `<batch>/<prefix>_<case>_outputs.h5`, with one folder per casefile.
-A manifest (`manifest.csv`) lists every file with its batch, casefile, case, size and SHA-256 hash.
+A manifest (`manifest.csv`) lists every file with its batch, casefile, case, size and SHA-256 hash; the same manifest is committed as `analysis/data/reeds_outputs_manifest.csv`.
+The archive also carries `mc_perdraw.npz`, the Monte Carlo cost ensemble that notebook 01 regenerates, so a reader can skip that step.
 The analysis does not need the archive, because `analysis/` also ships reduced extracts of the outputs it reads.
 
 ## Analysis
@@ -288,4 +289,4 @@ Neither NLR (formerly NREL) nor the Alliance for Sustainable Energy endorses thi
 [`CITATION.cff`](CITATION.cff) keeps the upstream ReEDS citation and adds an entry for this fork.
 Please cite both ReEDS and the paper; the paper citation will be added on publication.
 
-**Author:** Ethan Gallup, [affiliation], ORCID [ORCID].
+**Author:** Ethan Gallup, [affiliation], ORCID [0000-0001-8734-7856](https://orcid.org/0000-0001-8734-7856).

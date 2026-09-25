@@ -84,6 +84,7 @@ references:
     authors:
       - given-names: Ethan
         family-names: Gallup
+        orcid: 'https://orcid.org/0000-0001-8734-7856'
     year: 2026
     repository-code: 'https://github.com/Ethan-s-PhD/nuclear-learning-target-analysis-ReEDS'
     license: BSD-3-Clause
@@ -92,3 +93,14 @@ references:
       endogenous nuclear cost-learning engine and a nuclear capacity-mandate
       constraint. The citation of the associated paper will be added on
       publication.
+  - type: data
+    title: 'ReEDS model outputs for: Current statutory support cannot deliver US nuclear policy targets'
+    authors:
+      - given-names: Ethan
+        family-names: Gallup
+        orcid: 'https://orcid.org/0000-0001-8734-7856'
+    year: 2026
+    doi: 10.5281/zenodo.22968051
+    repository: 'https://doi.org/10.5281/zenodo.22968051'
+    license: BSD-3-Clause
+    notes: The 588 ReEDS output files behind the paper, one zip per casefile batch, with a SHA-256 manifest.
