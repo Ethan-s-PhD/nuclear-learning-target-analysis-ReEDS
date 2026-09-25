@@ -270,7 +270,7 @@ Notes on the table:
 
 The paper uses 588 ReEDS output files (38.8 GB).
 The files are too large for Git, so they are archived on Zenodo: [doi:10.5281/zenodo.22968051](https://doi.org/10.5281/zenodo.22968051) (the record is uploaded and will be published with the paper; the DOI resolves once it is published).
-The archive layout is `<batch>/<prefix>_<case>_outputs.h5`, with one folder per casefile.
+The archive layout is `<batch>/<prefix>_<case>_outputs.h5`, with one folder per casefile; on Zenodo the batch folders are packaged as 77 zip files of about 530 MB (`<batch>_partNNofMM.zip`, eight run files each, stored uncompressed) that unzip into that layout, and `zip_contents.csv` says which run is in which zip.
 A manifest (`manifest.csv`) lists every file with its batch, casefile, case, size and SHA-256 hash; the same manifest is committed as `analysis/data/reeds_outputs_manifest.csv`.
 The archive also carries `mc_perdraw.npz`, the Monte Carlo cost ensemble that notebook 01 regenerates, so a reader can skip that step.
 The analysis does not need the archive, because `analysis/` also ships reduced extracts of the outputs it reads.
