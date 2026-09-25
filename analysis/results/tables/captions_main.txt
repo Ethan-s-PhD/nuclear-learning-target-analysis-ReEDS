@@ -1,0 +1,68 @@
+[Fig 1]
+The learning model compared against published nuclear cost projections for large reactors (a)
+and SMRs (b). The fans are the 50% and 90% intervals of the 2050 overnight capital cost across a
+uniform sample of literature parameter ranges. Experience counts domestic units built after
+2030, at 1.0 GW per large unit and 0.3 GW per SMR unit. Dashed lines: the model's lowest and
+highest achievable costs. Grey: published cost-deployment series (16 large-reactor, 33 SMR);
+dotted: published values with no deployment attached. The two IEA paths use global capacity, an
+outer bound on experience. The symmetric-log axis is linear within one unit, so fans start at
+zero experience. ATB 2030 values sit at that source's starting experience (per vendor: SMRs 0.83
+units, large reactors 0.5). Both panels share cost and experience ranges, in 2025 dollars.
+Sources: Supplementary Note 1 and Supplementary Figs. 1 and 2.
+
+[Fig 2]
+Target trajectories and the costs they imply. (a) The six target trajectories: new nuclear
+capacity built after 2030, in gigawatts. Each 2050 target (117 to 400 GW) counts reactors still
+operating in 2050, so the new capacity is smaller: 21 GW under EIA AEO High and 303 GW under the
+2025 EO. (b) Financed capital cost (2025 $/kW) under ATB Moderate and 2025 EO (columns) for 1
+GWe large light-water reactors and 300 MWe SMRs (rows, colors as in Fig. 1). Financed capital
+cost is the overnight capital cost times the construction-financing multiplier at the sample's
+own build duration; it carries no tax credit. Across the 10,000 cost samples: the 5th-95th
+(light) and 25th-75th (dark) percentile ribbons and the median (solid). All panels share one y
+axis and start in 2030. Fans are conditional on their target trajectory, not forecasts.
+
+[Fig 3]
+The support each target trajectory requires. For each target trajectory and online year: the
+predicted shadow price of the build mandate, the capitalized cost gap of that year's marginal
+new plant, including its operating and market-value terms, in 2025 $/kW of new capacity on the
+rate-setting region's financed basis. Across the 10,000 cost samples: the 5th-95th (light) and
+25th-75th (dark) percentile ribbons and the median (solid). Panel titles give the target
+trajectory and its 2050 total-fleet target (brackets). Panels share the online-year axis, so the
+EIA AEO High panel is blank before 2038. No display allowance or error margin applies. Sample-
+years no costlier than a solved sample whose mandate did not bind that year are set to zero (279
+of 550,000). The map fit is in Methods: Distribution estimation; the extrapolation shares are in
+Supplementary Table 13. Conditional on the target trajectory, not a projection.
+
+[Fig 4]
+The policy support each target trajectory requires, and what today's credit can pay. Every value
+is drawn 3 points of basis below the mapped requirement, a display allowance; the registered
+delivery cut is 1 point (Methods). (a) The equivalent investment tax credit: the statutory rate
+on each sample's build cost that covers its requirement, across the 10,000 cost samples (median
+solid; 25th-75th and 5th-95th percentile ribbons). Panel notes give the map's leave-one-out
+error in rate points, larger at the cheap edge (Supplementary Note 5). The dotted red line is
+the 50% stackable statutory maximum. Fans clip at 100% of basis; the red edge (2025 EO 2050)
+marks lower bounds. Panels and axes as in Fig. 3. (b) The share of samples at or below the 50%
+maximum from each online year on; the curves only rise. Right-edge labels: the share the credit
+alone ever reaches (11%-47%).
+
+[Fig 5]
+How market conditions move the required support. Each condition shifts the Fig. 4 requirement
+additively by online year, estimated on cost samples re-solved under that condition. Every value
+is drawn 3 points of basis below the mapped requirement, a display allowance; the registered
+delivery cut is 1 point (Methods). (a) The median equivalent investment tax credit across 10,000
+samples in the reference case and seven conditions, including a national CO2 cap (120.6 Mt in
+2050). The dotted red line is the 50% stackable statutory maximum. The high gas price
+restatement fails the registered transfer test (Methods: Sensitivity analysis). (b) The share of
+samples credit-feasible from each online year on at the 50% maximum. Panels and axes as in Fig.
+4. The share the credit alone ever reaches spans 5%-99% across target trajectories and
+conditions at the base band (reference case 11%-47%; Supplementary Table 4). SMR program
+throughout.
+
+[Table 1]
+The six deployment schedules. One schedule per provenance class; the paper prices the schedules
+and does not rank or weight them. The fleet target is the source's 2050 goal for the total US
+nuclear fleet. The SMR-program mandate enforces new capacity only (additions basis); the large-
+reactor comparator mandates are fleet-inclusive (the same mandated new capacity plus the
+existing fleet that survives to 2050 under 80-year licenses). Mandated years are ReEDS solve
+years that carry a mandate row. Sources: t01_case_inventory; the locked schedule set.
+

@@ -1,0 +1,43 @@
+Market condition,Cost percentile,Metric,"Ordering, cheapest to dearest",Kendall's tau against the reference case,Pairwise swaps against the reference case
+reference case,P5 sample,mean_binding_dual,eia eo cop28 iaea mck aj,1.0,
+reference case,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+reference case,P50 sample,mean_binding_dual,eo eia cop28 mck iaea aj,1.0,
+reference case,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+reference case,P95 sample,mean_binding_dual,eia eo iaea mck cop28 aj,1.0,
+reference case,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+low gas price,P5 sample,mean_binding_dual,eia cop28 eo iaea mck aj,0.867,cop28<->eo
+low gas price,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+low gas price,P50 sample,mean_binding_dual,eia eo cop28 mck iaea aj,0.867,eia<->eo
+low gas price,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+low gas price,P95 sample,mean_binding_dual,eia iaea eo mck cop28 aj,0.867,iaea<->eo
+low gas price,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high gas price,P5 sample,mean_binding_dual,eia iaea eo mck cop28 aj,0.6,iaea<->cop28; iaea<->eo; mck<->cop28
+high gas price,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high gas price,P50 sample,mean_binding_dual,eia eo cop28 mck iaea aj,0.867,eia<->eo
+high gas price,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high gas price,P95 sample,mean_binding_dual,eia iaea mck eo cop28 aj,0.733,iaea<->eo; mck<->eo
+high gas price,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high electricity demand,P5 sample,mean_binding_dual,iaea eo cop28 mck eia aj,0.2,eia<->iaea; eia<->mck; eia<->cop28; eia<->eo; iaea<->cop28; iaea<->eo
+high electricity demand,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high electricity demand,P50 sample,mean_binding_dual,eo eia cop28 mck iaea aj,1.0,
+high electricity demand,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high electricity demand,P95 sample,mean_binding_dual,eia eo iaea mck cop28 aj,1.0,
+high electricity demand,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+low-cost renewables,P5 sample,mean_binding_dual,eia eo cop28 iaea mck aj,1.0,
+low-cost renewables,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+low-cost renewables,P50 sample,mean_binding_dual,eo cop28 eia mck iaea aj,0.867,eia<->cop28
+low-cost renewables,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+low-cost renewables,P95 sample,mean_binding_dual,eia eo iaea mck cop28 aj,1.0,
+low-cost renewables,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high-cost renewables,P5 sample,mean_binding_dual,eia iaea eo mck cop28 aj,0.6,iaea<->cop28; iaea<->eo; mck<->cop28
+high-cost renewables,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high-cost renewables,P50 sample,mean_binding_dual,eia eo cop28 mck iaea aj,0.867,eia<->eo
+high-cost renewables,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+high-cost renewables,P95 sample,mean_binding_dual,eia iaea eo mck cop28 aj,0.867,iaea<->eo
+high-cost renewables,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+transmission-limited,P5 sample,mean_binding_dual,eo cop28 iaea mck eia aj,0.467,eia<->iaea; eia<->mck; eia<->cop28; eia<->eo
+transmission-limited,P5 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+transmission-limited,P50 sample,mean_binding_dual,eia eo cop28 mck iaea aj,0.867,eia<->eo
+transmission-limited,P50 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,
+transmission-limited,P95 sample,mean_binding_dual,eia eo iaea mck cop28 aj,1.0,
+transmission-limited,P95 sample,disc_program_bill,eia aj iaea mck cop28 eo,1.0,

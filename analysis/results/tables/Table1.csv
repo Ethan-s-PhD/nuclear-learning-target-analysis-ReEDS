@@ -1,0 +1,7 @@
+schedule,source,provenance_class,fleet_target_2050_GW,new_capacity_2050_GW,first_mandated_year,n_mandated_years,large_comparator_2050_GW
+eia,EIA 2026 AEO high,modeled projection,117.3,20.7,2038,5,114.3
+aj,Abou-Jaoude mod,study assumption,134.0,36.4,2031,10,130.0
+iaea,IAEA high,intergovernmental outlook,172.3,75.7,2031,10,169.3
+mck,McKinsey GEP 2025,consultancy outlook,200.0,103.4,2031,10,197.0
+cop28,COP28 tripling pledge,pledge,300.0,203.4,2031,10,297.0
+eo,2025 EO,policy aspiration,400.0,303.4,2031,10,397.0

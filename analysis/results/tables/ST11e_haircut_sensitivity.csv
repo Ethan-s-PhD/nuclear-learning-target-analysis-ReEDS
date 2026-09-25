@@ -1,0 +1,50 @@
+Case,"Peak required rate, 10% haircut","Peak required rate, 5% haircut"
+"SMR, EIA AEO High, P05",0.451,0.427
+"SMR, EIA AEO High, P50",0.704,0.667
+"SMR, EIA AEO High, P95",0.873,0.827
+"SMR, ATB Moderate, P05",0.572,0.542
+"SMR, ATB Moderate, P50",0.699,0.662
+"SMR, ATB Moderate, P95",0.9,0.853
+"SMR, IAEA High, P05",0.56,0.531
+"SMR, IAEA High, P50",0.844,0.8
+"SMR, IAEA High, P95",0.895,0.848
+"SMR, McKinsey, P05",0.577,0.547
+"SMR, McKinsey, P50",0.763,0.723
+"SMR, McKinsey, P95",0.923,0.874
+"SMR, COP28, P05",0.631,0.598
+"SMR, COP28, P50",0.838,0.794
+"SMR, COP28, P95",1.004,0.951
+"SMR, 2025 EO, P05",0.628,0.595
+"SMR, 2025 EO, P50",0.818,0.775
+"SMR, 2025 EO, P95",1.055,0.999
+"large reactor, EIA AEO High, P50",0.773,0.732
+"large reactor, ATB Moderate, P50",0.807,0.765
+"large reactor, IAEA High, P50",0.82,0.777
+"large reactor, McKinsey, P50",0.825,0.782
+"large reactor, COP28, P50",0.871,0.825
+"large reactor, 2025 EO, P50",0.902,0.855
+"SMR, EIA AEO High, P50 (eq)",0.704,0.667
+"large reactor, EIA AEO High, P05",0.601,0.569
+"large reactor, EIA AEO High, P95",0.87,0.824
+"large reactor, ATB Moderate, P05",0.596,0.565
+"large reactor, ATB Moderate, P95",0.899,0.852
+"large reactor, IAEA High, P05",0.632,0.599
+"large reactor, IAEA High, P95",0.896,0.849
+"large reactor, McKinsey, P05",0.641,0.607
+"large reactor, McKinsey, P95",0.937,0.888
+"large reactor, COP28, P05",0.648,0.614
+"large reactor, COP28, P95",1.0,0.947
+"large reactor, 2025 EO, P05",0.736,0.697
+"large reactor, 2025 EO, P95",1.034,0.98
+"SMR, EIA AEO High, P25",0.592,0.561
+"SMR, EIA AEO High, P75",0.787,0.746
+"SMR, ATB Moderate, P25",0.592,0.561
+"SMR, ATB Moderate, P75",0.841,0.797
+"SMR, IAEA High, P25",0.678,0.642
+"SMR, IAEA High, P75",0.8,0.758
+"SMR, McKinsey, P25",0.737,0.698
+"SMR, McKinsey, P75",0.816,0.773
+"SMR, COP28, P25",0.768,0.728
+"SMR, COP28, P75",0.914,0.866
+"SMR, 2025 EO, P25",0.67,0.635
+"SMR, 2025 EO, P75",0.998,0.945

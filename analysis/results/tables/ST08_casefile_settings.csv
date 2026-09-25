@@ -1,0 +1,16 @@
+Switch,Mid-case default,Target-trajectory cases,What it sets
+ignore,0,"default, the same in every case",whether the model skips the case
+timetype,seq,"default, the same in every case",solve mode: sequential
+yearset,2010_2015_2020_2023_2026_2029_2031_2032_2033_2034_2035_2038_2041_2044_2047_2050,"default, the same in every case",the solve years
+endyear,2050,"default, the same in every case",the last solve year
+GSw_NuclearCapMandate,1,2,the nuclear capacity mandate switch
+GSw_NuclearCapMandate_Scale,1,"default, the same in every case",the scale applied to the mandated path
+GSw_NuclearCapMandateTechScen,smr,"default, the same in every case",which reactor class the mandate applies to
+GSw_NuclearLearning,0,"default, the same in every case",the model's own endogenous learning (off; learning enters through the drawn cost inputs)
+incentives_suffix,obbba_nonuclearitc,"default, the same in every case","the incentive set; this one carries no nuclear investment tax credit, so the derived rate is the total required credit"
+construction_schedules_suffix,mc,"default, the same in every case",the construction spending profile
+GSw_NuclearCapMandateScen,,"one per case, e.g. eia_aeo_high_smr for case smr100_eia_p05",the mandated capacity path of this target trajectory
+plantchar_nuclear,,"one per case, e.g. nuclear_mc_smr100_eia_p05 for case smr100_eia_p05",the drawn large-reactor cost file for this case
+plantchar_nuclear_smr,,"one per case, e.g. nuclear-smr_mc_smr100_eia_p05 for case smr100_eia_p05",the drawn SMR cost file for this case
+financials_tech_suffix,,"one per case, e.g. mc_smr100_eia_p05 for case smr100_eia_p05",the drawn financing file for this case
+construction_times_suffix,,"one per case, e.g. mc_smr100_eia_p05 for case smr100_eia_p05",the drawn construction-duration file for this case

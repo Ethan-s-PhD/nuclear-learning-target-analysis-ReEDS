@@ -1,0 +1,7 @@
+{
+ "condition": "translim",
+ "inputs_sha256": "93040582419002ca444169d3f946c637d9bdf0882a0caa95631685d07a7bc85f",
+ "seed_stage2": 20260820,
+ "seed_stage3": 20260821,
+ "method_version": "13b-1"
+}

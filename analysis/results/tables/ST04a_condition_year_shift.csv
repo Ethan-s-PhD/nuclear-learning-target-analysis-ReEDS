@@ -1,0 +1,71 @@
+Market condition,Online year,Cells,Runs,Shift (rate points),Leave-one-out mean absolute error (rate points),Leave-one-out 90th percentile error (rate points),Band E7w by target trajectory (rate points),GT1,GT2
+low gas price,2031,10,10,9.424,2.2987,5.0032,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2032,10,10,17.1138,6.6337,16.3043,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2033,10,10,10.5178,2.2192,4.5293,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2034,10,10,9.6301,2.3204,3.7511,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2035,10,10,11.9594,2.7005,3.7296,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2038,12,12,12.1207,3.8685,6.6066,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2041,12,12,13.7644,4.6514,8.4361,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2044,12,12,20.0551,8.7884,18.3653,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2047,12,12,16.1342,8.7256,17.2646,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+low gas price,2050,12,12,16.8627,8.8117,14.8773,eia=13;aj=12;iaea=12;mck=12;cop28=12;eo=12,PASS,FAIL
+high gas price,2031,10,10,-11.1944,3.0239,5.3372,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2032,10,10,-15.1261,3.3994,6.3593,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2033,10,10,-9.5233,3.2413,6.6438,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2034,10,10,-13.1531,2.9694,5.5419,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2035,10,10,-16.3681,3.9555,6.0221,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2038,12,12,-23.4162,4.4541,5.9762,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2041,12,12,-22.5561,8.0112,14.1287,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2044,12,12,-27.7541,8.5016,14.0759,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2047,10,10,-24.0341,5.9912,14.6832,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high gas price,2050,11,11,-26.6039,11.0339,18.8964,eia=15;aj=15;iaea=14;mck=14;cop28=14;eo=14,PASS,FAIL
+high electricity demand,2031,8,8,0.6794,1.3525,2.3898,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2032,8,8,-2.417,1.791,5.0476,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2033,8,8,-5.6664,3.1489,5.442,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2034,8,8,-4.8008,2.3622,3.5768,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2035,8,8,-4.1332,2.8161,4.9592,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2038,10,10,-6.2286,2.9054,3.9949,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2041,10,10,-12.4371,4.5886,8.0225,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2044,10,10,-12.1708,4.1044,7.4638,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2047,10,10,-12.6773,3.6485,5.1945,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+high electricity demand,2050,10,10,-9.467,3.0577,5.9616,eia=9;aj=8;iaea=7;mck=7;cop28=7;eo=7,PASS,FAIL
+low-cost renewables,2031,10,10,4.096,2.3784,5.2757,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2032,10,10,5.5972,4.9805,12.0988,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2033,10,10,6.0907,2.14,3.7257,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2034,10,10,3.7998,2.0264,3.3613,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2035,10,10,7.4652,1.2968,2.0742,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2038,12,12,6.7124,1.4385,2.2432,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2041,12,12,10.2637,2.2195,3.7347,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2044,12,12,9.1524,2.4015,5.0145,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2047,12,12,10.3513,2.3374,4.1134,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+low-cost renewables,2050,12,12,9.6329,1.5077,3.6773,eia=8;aj=6;iaea=5;mck=5;cop28=5;eo=5,PASS,FAIL
+high-cost renewables,2031,10,10,-1.7057,1.5054,2.1864,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2032,10,10,-1.715,3.8941,4.9868,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2033,10,10,-8.5838,1.8359,3.4147,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2034,10,10,-8.0387,1.4505,2.4297,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2035,10,10,-5.442,1.9989,3.9604,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2038,12,12,-7.0246,1.9674,3.3054,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2041,12,12,-9.7637,3.7428,6.0618,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2044,12,12,-9.433,3.0813,5.2611,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2047,12,12,-11.3267,3.7155,6.0162,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+high-cost renewables,2050,12,12,-9.9884,3.4915,5.8799,eia=8;aj=7;iaea=6;mck=6;cop28=6;eo=6,PASS,FAIL
+transmission-limited,2031,10,10,0.3554,0.9205,1.9739,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2032,10,10,0.4446,0.775,2.3229,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2033,10,10,-6.0122,1.7121,3.3921,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2034,10,10,-4.0481,1.6551,3.3263,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2035,10,10,-0.3981,1.6822,2.4162,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2038,12,12,-2.4527,1.4681,2.216,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2041,12,12,-11.1867,8.4831,12.8586,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2044,12,12,-4.1093,4.625,8.2211,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2047,12,12,-8.7189,6.3679,10.8707,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+transmission-limited,2050,12,12,-4.2672,3.1497,5.0157,eia=11;aj=10;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2031,25,25,0.1722,0.9718,2.019,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2032,25,25,1.0787,1.7211,2.4333,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2033,25,25,0.4697,0.8182,2.6272,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2034,25,25,0.1641,0.5936,1.7497,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2035,25,25,0.267,0.8315,1.6242,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2038,30,30,0.1317,0.7004,1.5536,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2041,30,30,-5.0006,3.1108,6.7685,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2044,25,25,-10.8535,4.4335,7.9532,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2047,24,24,-20.0976,8.7963,17.0515,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL
+national CO2 cap (121 Mt in 2050),2050,23,23,-24.7261,9.3589,18.7232,eia=11;aj=9;iaea=9;mck=9;cop28=9;eo=9,PASS,FAIL

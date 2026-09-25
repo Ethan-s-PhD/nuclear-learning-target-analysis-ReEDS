@@ -1,0 +1,19 @@
+metric,value
+g1_t08_reproduced,N/A (gaslo); in-world/base bill ratio 1.093-2.794
+g2_signed_rel_err_eia,0.016
+g2_signed_rel_err_aj,0.111
+g2_signed_rel_err_iaea,-0.143
+g2_signed_rel_err_mck,-0.054
+g2_signed_rel_err_cop28,-0.029
+g2_signed_rel_err_eo,0.095
+g2_within_20pct_all,True
+g3_fpr_holdout_max,0.05
+g3_fpr_gate_075,True
+c1_median_det_year_d10_eia,2037
+c1_median_det_year_d10_aj,2037
+c1_median_det_year_d10_iaea,2032
+c1_median_det_year_d10_mck,2033
+c1_median_det_year_d10_cop28,2033
+c1_median_det_year_d10_eo,2032
+g3_detection_gate_by2045,True
+verdict,PASS

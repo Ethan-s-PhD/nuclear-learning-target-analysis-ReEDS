@@ -1,0 +1,13 @@
+schedule,observer,fpr_realized,share_detected,median_det_year
+eia,informed,0.04,0.503,2038
+eia,naive,0.327,0.854,2038
+aj,informed,0.042,0.573,2044
+aj,naive,0.352,0.862,2038
+iaea,informed,0.023,0.662,2038
+iaea,naive,0.309,0.876,2033
+mck,informed,0.036,0.712,2038
+mck,naive,0.31,0.896,2033
+cop28,informed,0.027,0.696,2038
+cop28,naive,0.228,0.913,2033
+eo,informed,0.041,0.803,2035
+eo,naive,0.265,0.955,2032

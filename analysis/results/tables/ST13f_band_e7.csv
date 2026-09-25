@@ -1,0 +1,8 @@
+Target trajectory,Cells,Solved cost samples,Mean absolute error (rate points),90th percentile absolute error (rate points),Band at the 90th percentile (rate points),Share of cells the band covers,Band E7 (rate points),Fit gate GM1
+EIA AEO High,54,11,2.256,5.624,6,0.92,6,PASS
+ATB Moderate,110,11,1.736,3.643,4,0.909,4,PASS
+IAEA High,106,11,0.723,1.52,2,0.933,2,PASS
+McKinsey,110,11,0.555,1.613,2,0.973,2,PASS
+COP28,110,11,0.568,1.497,2,0.927,2,PASS
+2025 EO,110,11,0.405,0.903,1,0.918,1,PASS
+all targets,600,66,0.929,2.391,3,0.93,6,PASS

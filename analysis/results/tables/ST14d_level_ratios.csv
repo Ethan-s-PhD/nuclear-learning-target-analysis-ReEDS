@@ -1,0 +1,109 @@
+Target trajectory,Cost percentile,Market condition,Shared binding years,"Level ratio, shared years","Level ratio, own years"
+EIA AEO High,P5 sample,low gas price,4,1.705,1.444
+EIA AEO High,P50 sample,low gas price,5,1.152,1.152
+EIA AEO High,P95 sample,low gas price,5,1.09,1.09
+ATB Moderate,P5 sample,low gas price,10,1.341,1.341
+ATB Moderate,P50 sample,low gas price,10,1.177,1.177
+ATB Moderate,P95 sample,low gas price,10,1.096,1.096
+IAEA High,P5 sample,low gas price,10,1.541,1.541
+IAEA High,P50 sample,low gas price,10,1.173,1.173
+IAEA High,P95 sample,low gas price,10,1.104,1.104
+McKinsey,P5 sample,low gas price,10,1.547,1.547
+McKinsey,P50 sample,low gas price,10,1.186,1.186
+McKinsey,P95 sample,low gas price,10,1.108,1.108
+COP28,P5 sample,low gas price,10,1.676,1.676
+COP28,P50 sample,low gas price,10,1.209,1.209
+COP28,P95 sample,low gas price,10,1.112,1.112
+2025 EO,P5 sample,low gas price,10,1.768,1.768
+2025 EO,P50 sample,low gas price,10,1.249,1.249
+2025 EO,P95 sample,low gas price,10,1.122,1.122
+EIA AEO High,P5 sample,high gas price,1,0.347,0.875
+EIA AEO High,P50 sample,high gas price,5,0.676,0.676
+EIA AEO High,P95 sample,high gas price,5,0.81,0.81
+ATB Moderate,P5 sample,high gas price,7,0.698,0.888
+ATB Moderate,P50 sample,high gas price,10,0.75,0.75
+ATB Moderate,P95 sample,high gas price,10,0.862,0.862
+IAEA High,P5 sample,high gas price,5,0.569,0.85
+IAEA High,P50 sample,high gas price,10,0.727,0.727
+IAEA High,P95 sample,high gas price,10,0.845,0.845
+McKinsey,P5 sample,high gas price,5,0.596,0.947
+McKinsey,P50 sample,high gas price,10,0.723,0.723
+McKinsey,P95 sample,high gas price,10,0.847,0.847
+COP28,P5 sample,high gas price,4,0.621,1.195
+COP28,P50 sample,high gas price,10,0.716,0.716
+COP28,P95 sample,high gas price,10,0.855,0.855
+2025 EO,P5 sample,high gas price,4,0.57,1.039
+2025 EO,P50 sample,high gas price,10,0.727,0.727
+2025 EO,P95 sample,high gas price,10,0.866,0.866
+EIA AEO High,P5 sample,high electricity demand,1,0.867,2.186
+EIA AEO High,P50 sample,high electricity demand,5,0.848,0.848
+EIA AEO High,P95 sample,high electricity demand,5,0.938,0.938
+ATB Moderate,P5 sample,high electricity demand,10,0.82,0.82
+ATB Moderate,P50 sample,high electricity demand,10,0.919,0.919
+ATB Moderate,P95 sample,high electricity demand,10,0.964,0.964
+IAEA High,P5 sample,high electricity demand,10,0.772,0.772
+IAEA High,P50 sample,high electricity demand,10,0.933,0.933
+IAEA High,P95 sample,high electricity demand,10,0.965,0.965
+McKinsey,P5 sample,high electricity demand,8,0.841,0.99
+McKinsey,P50 sample,high electricity demand,10,0.932,0.932
+McKinsey,P95 sample,high electricity demand,10,0.963,0.963
+COP28,P5 sample,high electricity demand,7,0.838,1.103
+COP28,P50 sample,high electricity demand,10,0.913,0.913
+COP28,P95 sample,high electricity demand,10,0.955,0.955
+2025 EO,P5 sample,high electricity demand,6,0.819,1.143
+2025 EO,P50 sample,high electricity demand,10,0.89,0.89
+2025 EO,P95 sample,high electricity demand,10,0.947,0.947
+EIA AEO High,P5 sample,low-cost renewables,4,1.682,1.508
+EIA AEO High,P50 sample,low-cost renewables,5,1.14,1.14
+EIA AEO High,P95 sample,low-cost renewables,5,1.076,1.076
+ATB Moderate,P5 sample,low-cost renewables,10,1.232,1.232
+ATB Moderate,P50 sample,low-cost renewables,10,1.109,1.109
+ATB Moderate,P95 sample,low-cost renewables,10,1.054,1.054
+IAEA High,P5 sample,low-cost renewables,10,1.287,1.287
+IAEA High,P50 sample,low-cost renewables,10,1.091,1.091
+IAEA High,P95 sample,low-cost renewables,10,1.051,1.051
+McKinsey,P5 sample,low-cost renewables,10,1.263,1.263
+McKinsey,P50 sample,low-cost renewables,10,1.092,1.092
+McKinsey,P95 sample,low-cost renewables,10,1.049,1.049
+COP28,P5 sample,low-cost renewables,10,1.277,1.277
+COP28,P50 sample,low-cost renewables,10,1.082,1.082
+COP28,P95 sample,low-cost renewables,10,1.046,1.046
+2025 EO,P5 sample,low-cost renewables,10,1.272,1.272
+2025 EO,P50 sample,low-cost renewables,10,1.087,1.087
+2025 EO,P95 sample,low-cost renewables,10,1.043,1.043
+EIA AEO High,P5 sample,high-cost renewables,2,0.613,1.128
+EIA AEO High,P50 sample,high-cost renewables,5,0.825,0.825
+EIA AEO High,P95 sample,high-cost renewables,5,0.916,0.916
+ATB Moderate,P5 sample,high-cost renewables,10,0.805,0.805
+ATB Moderate,P50 sample,high-cost renewables,10,0.904,0.904
+ATB Moderate,P95 sample,high-cost renewables,10,0.952,0.952
+IAEA High,P5 sample,high-cost renewables,9,0.707,0.759
+IAEA High,P50 sample,high-cost renewables,10,0.905,0.905
+IAEA High,P95 sample,high-cost renewables,10,0.947,0.947
+McKinsey,P5 sample,high-cost renewables,8,0.751,0.885
+McKinsey,P50 sample,high-cost renewables,10,0.904,0.904
+McKinsey,P95 sample,high-cost renewables,10,0.947,0.947
+COP28,P5 sample,high-cost renewables,7,0.791,1.041
+COP28,P50 sample,high-cost renewables,10,0.912,0.912
+COP28,P95 sample,high-cost renewables,10,0.953,0.953
+2025 EO,P5 sample,high-cost renewables,8,0.765,0.897
+2025 EO,P50 sample,high-cost renewables,10,0.909,0.909
+2025 EO,P95 sample,high-cost renewables,10,0.956,0.956
+EIA AEO High,P5 sample,transmission-limited,1,0.934,2.355
+EIA AEO High,P50 sample,transmission-limited,5,0.802,0.802
+EIA AEO High,P95 sample,transmission-limited,5,0.899,0.899
+ATB Moderate,P5 sample,transmission-limited,9,0.877,0.942
+ATB Moderate,P50 sample,transmission-limited,10,0.921,0.921
+ATB Moderate,P95 sample,transmission-limited,10,0.965,0.965
+IAEA High,P5 sample,transmission-limited,10,0.866,0.866
+IAEA High,P50 sample,transmission-limited,10,0.961,0.961
+IAEA High,P95 sample,transmission-limited,10,0.98,0.98
+McKinsey,P5 sample,transmission-limited,10,0.904,0.904
+McKinsey,P50 sample,transmission-limited,10,0.968,0.968
+McKinsey,P95 sample,transmission-limited,10,0.984,0.984
+COP28,P5 sample,transmission-limited,10,0.905,0.905
+COP28,P50 sample,transmission-limited,10,0.966,0.966
+COP28,P95 sample,transmission-limited,10,0.984,0.984
+2025 EO,P5 sample,transmission-limited,10,0.914,0.914
+2025 EO,P50 sample,transmission-limited,10,0.967,0.967
+2025 EO,P95 sample,transmission-limited,10,0.983,0.983

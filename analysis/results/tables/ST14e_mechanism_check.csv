@@ -1,0 +1,7 @@
+Market condition,Predicted direction,Median level ratio,Share of cases above 1,Verdict
+low gas price,>1,1.181,1.0,agrees
+high gas price,<1,0.725,0.0,agrees
+high electricity demand,<1,0.916,0.0,agrees
+low-cost renewables,>1,1.091,1.0,agrees
+high-cost renewables,<1,0.905,0.0,agrees
+transmission-limited,none,0.948,0.0,no prior

@@ -1,0 +1,127 @@
+Target trajectory,Cost percentile,Market condition,Peak year,2050 shadow price over peak,Decay class,"Decay class, reference case",Change in end over peak,Shift in the peak year,Survives
+EIA AEO High,P5 sample,reference case,2038,0.03,decays,decays,0.0,0,
+EIA AEO High,P50 sample,reference case,2038,0.76,declines,declines,0.0,0,
+EIA AEO High,P95 sample,reference case,2038,0.84,declines,declines,0.0,0,
+ATB Moderate,P5 sample,reference case,2031,0.19,decays,decays,0.0,0,
+ATB Moderate,P50 sample,reference case,2033,0.83,declines,declines,0.0,0,
+ATB Moderate,P95 sample,reference case,2033,0.83,declines,declines,0.0,0,
+IAEA High,P5 sample,reference case,2031,0.19,decays,decays,0.0,0,
+IAEA High,P50 sample,reference case,2031,0.31,decays,decays,0.0,0,
+IAEA High,P95 sample,reference case,2031,0.82,declines,declines,0.0,0,
+McKinsey,P5 sample,reference case,2031,0.13,decays,decays,0.0,0,
+McKinsey,P50 sample,reference case,2031,0.46,decays,decays,0.0,0,
+McKinsey,P95 sample,reference case,2031,0.77,declines,declines,0.0,0,
+COP28,P5 sample,reference case,2031,0.1,decays,decays,0.0,0,
+COP28,P50 sample,reference case,2031,0.37,decays,decays,0.0,0,
+COP28,P95 sample,reference case,2031,0.66,declines,declines,0.0,0,
+2025 EO,P5 sample,reference case,2031,0.16,decays,decays,0.0,0,
+2025 EO,P50 sample,reference case,2031,0.73,declines,declines,0.0,0,
+2025 EO,P95 sample,reference case,2031,0.67,declines,declines,0.0,0,
+EIA AEO High,P5 sample,low gas price,2038,0.21,decays,decays,0.18,0,yes
+EIA AEO High,P50 sample,low gas price,2038,0.75,declines,declines,-0.01,0,yes
+EIA AEO High,P95 sample,low gas price,2038,0.82,declines,declines,-0.02,0,yes
+ATB Moderate,P5 sample,low gas price,2031,0.26,decays,decays,0.07,0,yes
+ATB Moderate,P50 sample,low gas price,2031,0.81,declines,declines,-0.02,-2,yes
+ATB Moderate,P95 sample,low gas price,2031,0.8,declines,declines,-0.03,-2,yes
+IAEA High,P5 sample,low gas price,2031,0.31,decays,decays,0.12,0,yes
+IAEA High,P50 sample,low gas price,2031,0.35,decays,decays,0.04,0,yes
+IAEA High,P95 sample,low gas price,2031,0.83,declines,declines,0.01,0,yes
+McKinsey,P5 sample,low gas price,2031,0.27,decays,decays,0.14,0,yes
+McKinsey,P50 sample,low gas price,2031,0.52,declines,decays,0.06,0,yes
+McKinsey,P95 sample,low gas price,2031,0.8,declines,declines,0.03,0,yes
+COP28,P5 sample,low gas price,2031,0.29,decays,decays,0.19,0,yes
+COP28,P50 sample,low gas price,2031,0.46,decays,decays,0.09,0,yes
+COP28,P95 sample,low gas price,2031,0.71,declines,declines,0.05,0,yes
+2025 EO,P5 sample,low gas price,2031,0.37,decays,decays,0.21,0,yes
+2025 EO,P50 sample,low gas price,2031,0.84,declines,declines,0.11,0,yes
+2025 EO,P95 sample,low gas price,2031,0.72,declines,declines,0.05,0,yes
+EIA AEO High,P5 sample,high gas price,2038,0.0,decays,decays,-0.03,0,yes
+EIA AEO High,P50 sample,high gas price,2038,0.7,declines,declines,-0.06,0,yes
+EIA AEO High,P95 sample,high gas price,2038,0.79,declines,declines,-0.05,0,yes
+ATB Moderate,P5 sample,high gas price,2031,0.0,decays,decays,-0.19,0,yes
+ATB Moderate,P50 sample,high gas price,2033,0.55,declines,declines,-0.28,0,yes
+ATB Moderate,P95 sample,high gas price,2033,0.67,declines,declines,-0.16,0,yes
+IAEA High,P5 sample,high gas price,2031,0.0,decays,decays,-0.19,0,yes
+IAEA High,P50 sample,high gas price,2031,0.13,decays,decays,-0.18,0,yes
+IAEA High,P95 sample,high gas price,2031,0.72,declines,declines,-0.1,0,yes
+McKinsey,P5 sample,high gas price,2031,0.0,decays,decays,-0.13,0,yes
+McKinsey,P50 sample,high gas price,2031,0.25,decays,decays,-0.21,0,yes
+McKinsey,P95 sample,high gas price,2031,0.68,declines,declines,-0.09,0,yes
+COP28,P5 sample,high gas price,2031,0.0,decays,decays,-0.1,0,yes
+COP28,P50 sample,high gas price,2031,0.24,decays,decays,-0.13,0,yes
+COP28,P95 sample,high gas price,2031,0.59,declines,declines,-0.07,0,yes
+2025 EO,P5 sample,high gas price,2031,0.0,decays,decays,-0.16,0,yes
+2025 EO,P50 sample,high gas price,2031,0.83,decays,declines,0.1,0,yes
+2025 EO,P95 sample,high gas price,2031,0.69,declines,declines,0.02,0,yes
+EIA AEO High,P5 sample,high electricity demand,2038,0.0,decays,decays,-0.03,0,yes
+EIA AEO High,P50 sample,high electricity demand,2038,0.69,declines,declines,-0.07,0,yes
+EIA AEO High,P95 sample,high electricity demand,2038,0.81,declines,declines,-0.03,0,yes
+ATB Moderate,P5 sample,high electricity demand,2031,0.09,decays,decays,-0.1,0,yes
+ATB Moderate,P50 sample,high electricity demand,2033,0.79,declines,declines,-0.04,0,yes
+ATB Moderate,P95 sample,high electricity demand,2031,0.8,declines,declines,-0.03,-2,yes
+IAEA High,P5 sample,high electricity demand,2031,0.1,decays,decays,-0.09,0,yes
+IAEA High,P50 sample,high electricity demand,2031,0.27,decays,decays,-0.04,0,yes
+IAEA High,P95 sample,high electricity demand,2031,0.78,declines,declines,-0.04,0,yes
+McKinsey,P5 sample,high electricity demand,2031,0.0,decays,decays,-0.13,0,yes
+McKinsey,P50 sample,high electricity demand,2031,0.41,decays,decays,-0.05,0,yes
+McKinsey,P95 sample,high electricity demand,2031,0.74,declines,declines,-0.03,0,yes
+COP28,P5 sample,high electricity demand,2031,0.0,decays,decays,-0.1,0,yes
+COP28,P50 sample,high electricity demand,2031,0.32,decays,decays,-0.05,0,yes
+COP28,P95 sample,high electricity demand,2031,0.62,declines,declines,-0.04,0,yes
+2025 EO,P5 sample,high electricity demand,2031,0.0,decays,decays,-0.16,0,yes
+2025 EO,P50 sample,high electricity demand,2031,0.67,declines,declines,-0.06,0,yes
+2025 EO,P95 sample,high electricity demand,2031,0.64,declines,declines,-0.03,0,yes
+EIA AEO High,P5 sample,low-cost renewables,2038,0.32,decays,decays,0.29,0,yes
+EIA AEO High,P50 sample,low-cost renewables,2038,0.85,declines,declines,0.09,0,yes
+EIA AEO High,P95 sample,low-cost renewables,2038,0.88,declines,declines,0.04,0,yes
+ATB Moderate,P5 sample,low-cost renewables,2031,0.25,decays,decays,0.06,0,yes
+ATB Moderate,P50 sample,low-cost renewables,2031,0.84,declines,declines,0.01,-2,yes
+ATB Moderate,P95 sample,low-cost renewables,2031,0.83,declines,declines,0.0,-2,yes
+IAEA High,P5 sample,low-cost renewables,2031,0.3,decays,decays,0.11,0,yes
+IAEA High,P50 sample,low-cost renewables,2031,0.35,decays,decays,0.04,0,yes
+IAEA High,P95 sample,low-cost renewables,2031,0.85,declines,declines,0.03,0,yes
+McKinsey,P5 sample,low-cost renewables,2031,0.22,decays,decays,0.09,0,yes
+McKinsey,P50 sample,low-cost renewables,2031,0.51,declines,decays,0.05,0,yes
+McKinsey,P95 sample,low-cost renewables,2031,0.81,declines,declines,0.04,0,yes
+COP28,P5 sample,low-cost renewables,2031,0.16,decays,decays,0.06,0,yes
+COP28,P50 sample,low-cost renewables,2031,0.4,decays,decays,0.03,0,yes
+COP28,P95 sample,low-cost renewables,2031,0.68,declines,declines,0.02,0,yes
+2025 EO,P5 sample,low-cost renewables,2031,0.23,decays,decays,0.07,0,yes
+2025 EO,P50 sample,low-cost renewables,2031,0.76,declines,declines,0.03,0,yes
+2025 EO,P95 sample,low-cost renewables,2031,0.68,declines,declines,0.01,0,yes
+EIA AEO High,P5 sample,high-cost renewables,2038,0.0,decays,decays,-0.03,0,yes
+EIA AEO High,P50 sample,high-cost renewables,2038,0.69,declines,declines,-0.07,0,yes
+EIA AEO High,P95 sample,high-cost renewables,2038,0.82,declines,declines,-0.02,0,yes
+ATB Moderate,P5 sample,high-cost renewables,2031,0.07,decays,decays,-0.12,0,yes
+ATB Moderate,P50 sample,high-cost renewables,2031,0.77,declines,declines,-0.06,-2,yes
+ATB Moderate,P95 sample,high-cost renewables,2031,0.78,declines,declines,-0.05,-2,yes
+IAEA High,P5 sample,high-cost renewables,2031,0.06,decays,decays,-0.13,0,yes
+IAEA High,P50 sample,high-cost renewables,2031,0.26,decays,decays,-0.05,0,yes
+IAEA High,P95 sample,high-cost renewables,2031,0.78,declines,declines,-0.04,0,yes
+McKinsey,P5 sample,high-cost renewables,2031,0.0,decays,decays,-0.13,0,yes
+McKinsey,P50 sample,high-cost renewables,2031,0.4,decays,decays,-0.06,0,yes
+McKinsey,P95 sample,high-cost renewables,2031,0.73,declines,declines,-0.04,0,yes
+COP28,P5 sample,high-cost renewables,2031,0.0,decays,decays,-0.1,0,yes
+COP28,P50 sample,high-cost renewables,2031,0.33,decays,decays,-0.04,0,yes
+COP28,P95 sample,high-cost renewables,2031,0.62,declines,declines,-0.04,0,yes
+2025 EO,P5 sample,high-cost renewables,2031,0.09,decays,decays,-0.07,0,yes
+2025 EO,P50 sample,high-cost renewables,2031,0.71,declines,declines,-0.02,0,yes
+2025 EO,P95 sample,high-cost renewables,2031,0.66,declines,declines,-0.01,0,yes
+EIA AEO High,P5 sample,transmission-limited,2038,0.0,decays,decays,-0.03,0,yes
+EIA AEO High,P50 sample,transmission-limited,2038,0.66,declines,declines,-0.1,0,yes
+EIA AEO High,P95 sample,transmission-limited,2038,0.78,declines,declines,-0.06,0,yes
+ATB Moderate,P5 sample,transmission-limited,2031,0.07,decays,decays,-0.12,0,yes
+ATB Moderate,P50 sample,transmission-limited,2031,0.81,declines,declines,-0.02,-2,yes
+ATB Moderate,P95 sample,transmission-limited,2031,0.8,declines,declines,-0.03,-2,yes
+IAEA High,P5 sample,transmission-limited,2031,0.14,decays,decays,-0.05,0,yes
+IAEA High,P50 sample,transmission-limited,2031,0.29,decays,decays,-0.02,0,yes
+IAEA High,P95 sample,transmission-limited,2031,0.8,declines,declines,-0.02,0,yes
+McKinsey,P5 sample,transmission-limited,2031,0.11,decays,decays,-0.02,0,yes
+McKinsey,P50 sample,transmission-limited,2031,0.45,decays,decays,-0.01,0,yes
+McKinsey,P95 sample,transmission-limited,2031,0.76,declines,declines,-0.01,0,yes
+COP28,P5 sample,transmission-limited,2031,0.08,decays,decays,-0.02,0,yes
+COP28,P50 sample,transmission-limited,2031,0.36,decays,decays,-0.01,0,yes
+COP28,P95 sample,transmission-limited,2031,0.65,declines,declines,-0.01,0,yes
+2025 EO,P5 sample,transmission-limited,2031,0.16,decays,decays,0.0,0,yes
+2025 EO,P50 sample,transmission-limited,2031,0.72,declines,declines,-0.01,0,yes
+2025 EO,P95 sample,transmission-limited,2031,0.66,declines,declines,-0.01,0,yes

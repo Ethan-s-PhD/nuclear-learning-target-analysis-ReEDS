@@ -1,0 +1,7 @@
+"Cost sample (target trajectory, median draw)","Verdict, learning frozen","Verdict, endogenous learning","Verdict, substitution-adjusted","Delivered capacity over the trajectory, 2050","Delivered over trajectory, substitution-adjusted",Controls pass,Verdict
+EIA AEO High,reproduces,partial,partial,1.287,1.287,True,"partial — early rate-year shortfall, recovers by 2050"
+ATB Moderate,reproduces,reproduces,reproduces,2.715,2.715,True,reproduces — method validated for this cost sample
+IAEA High,reproduces,reproduces,reproduces,2.719,2.719,True,reproduces — method validated for this cost sample
+McKinsey,reproduces,reproduces,reproduces,2.264,2.264,True,reproduces — method validated for this cost sample
+COP28,reproduces,reproduces,reproduces,1.547,1.547,True,reproduces — method validated for this cost sample
+2025 EO,reproduces,reproduces,reproduces,1.255,1.255,True,reproduces — method validated for this cost sample

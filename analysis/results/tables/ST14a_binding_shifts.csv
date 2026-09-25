@@ -1,0 +1,127 @@
+Target trajectory,Cost percentile,Market condition,Mandated years,Binding years,Change in binding years,Maximum overbuild,Binding set changed
+EIA AEO High,P5 sample,reference case,5,4,0,1.03,False
+EIA AEO High,P50 sample,reference case,5,5,0,1.0,False
+EIA AEO High,P95 sample,reference case,5,5,0,1.0,False
+ATB Moderate,P5 sample,reference case,10,10,0,1.0,False
+ATB Moderate,P50 sample,reference case,10,10,0,1.0,False
+ATB Moderate,P95 sample,reference case,10,10,0,1.0,False
+IAEA High,P5 sample,reference case,10,10,0,1.0,False
+IAEA High,P50 sample,reference case,10,10,0,1.0,False
+IAEA High,P95 sample,reference case,10,10,0,1.0,False
+McKinsey,P5 sample,reference case,10,10,0,1.0,False
+McKinsey,P50 sample,reference case,10,10,0,1.0,False
+McKinsey,P95 sample,reference case,10,10,0,1.0,False
+COP28,P5 sample,reference case,10,10,0,1.0,False
+COP28,P50 sample,reference case,10,10,0,1.0,False
+COP28,P95 sample,reference case,10,10,0,1.0,False
+2025 EO,P5 sample,reference case,10,10,0,1.0,False
+2025 EO,P50 sample,reference case,10,10,0,1.0,False
+2025 EO,P95 sample,reference case,10,10,0,1.0,False
+EIA AEO High,P5 sample,low gas price,5,5,1,1.0,True
+EIA AEO High,P50 sample,low gas price,5,5,0,1.0,False
+EIA AEO High,P95 sample,low gas price,5,5,0,1.0,False
+ATB Moderate,P5 sample,low gas price,10,10,0,1.0,False
+ATB Moderate,P50 sample,low gas price,10,10,0,1.0,False
+ATB Moderate,P95 sample,low gas price,10,10,0,1.0,False
+IAEA High,P5 sample,low gas price,10,10,0,1.0,False
+IAEA High,P50 sample,low gas price,10,10,0,1.0,False
+IAEA High,P95 sample,low gas price,10,10,0,1.0,False
+McKinsey,P5 sample,low gas price,10,10,0,1.0,False
+McKinsey,P50 sample,low gas price,10,10,0,1.0,False
+McKinsey,P95 sample,low gas price,10,10,0,1.0,False
+COP28,P5 sample,low gas price,10,10,0,1.0,False
+COP28,P50 sample,low gas price,10,10,0,1.0,False
+COP28,P95 sample,low gas price,10,10,0,1.0,False
+2025 EO,P5 sample,low gas price,10,10,0,1.0,False
+2025 EO,P50 sample,low gas price,10,10,0,1.0,False
+2025 EO,P95 sample,low gas price,10,10,0,1.0,False
+EIA AEO High,P5 sample,high gas price,5,1,-3,6.32,True
+EIA AEO High,P50 sample,high gas price,5,5,0,1.0,False
+EIA AEO High,P95 sample,high gas price,5,5,0,1.0,False
+ATB Moderate,P5 sample,high gas price,10,7,-3,3.61,True
+ATB Moderate,P50 sample,high gas price,10,10,0,1.0,False
+ATB Moderate,P95 sample,high gas price,10,10,0,1.0,False
+IAEA High,P5 sample,high gas price,10,5,-5,3.1,True
+IAEA High,P50 sample,high gas price,10,10,0,1.0,False
+IAEA High,P95 sample,high gas price,10,10,0,1.0,False
+McKinsey,P5 sample,high gas price,10,5,-5,2.86,True
+McKinsey,P50 sample,high gas price,10,10,0,1.0,False
+McKinsey,P95 sample,high gas price,10,10,0,1.0,False
+COP28,P5 sample,high gas price,10,4,-6,2.36,True
+COP28,P50 sample,high gas price,10,10,0,1.0,False
+COP28,P95 sample,high gas price,10,10,0,1.0,False
+2025 EO,P5 sample,high gas price,10,4,-6,1.62,True
+2025 EO,P50 sample,high gas price,10,10,0,1.0,False
+2025 EO,P95 sample,high gas price,10,10,0,1.0,False
+EIA AEO High,P5 sample,high electricity demand,5,1,-3,1.54,True
+EIA AEO High,P50 sample,high electricity demand,5,5,0,1.0,False
+EIA AEO High,P95 sample,high electricity demand,5,5,0,1.0,False
+ATB Moderate,P5 sample,high electricity demand,10,10,0,1.0,False
+ATB Moderate,P50 sample,high electricity demand,10,10,0,1.0,False
+ATB Moderate,P95 sample,high electricity demand,10,10,0,1.0,False
+IAEA High,P5 sample,high electricity demand,10,10,0,1.0,False
+IAEA High,P50 sample,high electricity demand,10,10,0,1.0,False
+IAEA High,P95 sample,high electricity demand,10,10,0,1.0,False
+McKinsey,P5 sample,high electricity demand,10,8,-2,1.1,True
+McKinsey,P50 sample,high electricity demand,10,10,0,1.0,False
+McKinsey,P95 sample,high electricity demand,10,10,0,1.0,False
+COP28,P5 sample,high electricity demand,10,7,-3,1.28,True
+COP28,P50 sample,high electricity demand,10,10,0,1.0,False
+COP28,P95 sample,high electricity demand,10,10,0,1.0,False
+2025 EO,P5 sample,high electricity demand,10,6,-4,1.34,True
+2025 EO,P50 sample,high electricity demand,10,10,0,1.0,False
+2025 EO,P95 sample,high electricity demand,10,10,0,1.0,False
+EIA AEO High,P5 sample,low-cost renewables,5,5,1,1.0,True
+EIA AEO High,P50 sample,low-cost renewables,5,5,0,1.0,False
+EIA AEO High,P95 sample,low-cost renewables,5,5,0,1.0,False
+ATB Moderate,P5 sample,low-cost renewables,10,10,0,1.0,False
+ATB Moderate,P50 sample,low-cost renewables,10,10,0,1.0,False
+ATB Moderate,P95 sample,low-cost renewables,10,10,0,1.0,False
+IAEA High,P5 sample,low-cost renewables,10,10,0,1.0,False
+IAEA High,P50 sample,low-cost renewables,10,10,0,1.0,False
+IAEA High,P95 sample,low-cost renewables,10,10,0,1.0,False
+McKinsey,P5 sample,low-cost renewables,10,10,0,1.0,False
+McKinsey,P50 sample,low-cost renewables,10,10,0,1.0,False
+McKinsey,P95 sample,low-cost renewables,10,10,0,1.0,False
+COP28,P5 sample,low-cost renewables,10,10,0,1.0,False
+COP28,P50 sample,low-cost renewables,10,10,0,1.0,False
+COP28,P95 sample,low-cost renewables,10,10,0,1.0,False
+2025 EO,P5 sample,low-cost renewables,10,10,0,1.0,False
+2025 EO,P50 sample,low-cost renewables,10,10,0,1.0,False
+2025 EO,P95 sample,low-cost renewables,10,10,0,1.0,False
+EIA AEO High,P5 sample,high-cost renewables,5,2,-2,1.51,True
+EIA AEO High,P50 sample,high-cost renewables,5,5,0,1.0,False
+EIA AEO High,P95 sample,high-cost renewables,5,5,0,1.0,False
+ATB Moderate,P5 sample,high-cost renewables,10,10,0,1.0,False
+ATB Moderate,P50 sample,high-cost renewables,10,10,0,1.0,False
+ATB Moderate,P95 sample,high-cost renewables,10,10,0,1.0,False
+IAEA High,P5 sample,high-cost renewables,10,9,-1,1.05,True
+IAEA High,P50 sample,high-cost renewables,10,10,0,1.0,False
+IAEA High,P95 sample,high-cost renewables,10,10,0,1.0,False
+McKinsey,P5 sample,high-cost renewables,10,8,-2,1.14,True
+McKinsey,P50 sample,high-cost renewables,10,10,0,1.0,False
+McKinsey,P95 sample,high-cost renewables,10,10,0,1.0,False
+COP28,P5 sample,high-cost renewables,10,7,-3,1.09,True
+COP28,P50 sample,high-cost renewables,10,10,0,1.0,False
+COP28,P95 sample,high-cost renewables,10,10,0,1.0,False
+2025 EO,P5 sample,high-cost renewables,10,8,-2,1.12,True
+2025 EO,P50 sample,high-cost renewables,10,10,0,1.0,False
+2025 EO,P95 sample,high-cost renewables,10,10,0,1.0,False
+EIA AEO High,P5 sample,transmission-limited,5,1,-3,1.88,True
+EIA AEO High,P50 sample,transmission-limited,5,5,0,1.0,False
+EIA AEO High,P95 sample,transmission-limited,5,5,0,1.0,False
+ATB Moderate,P5 sample,transmission-limited,10,9,-1,1.12,True
+ATB Moderate,P50 sample,transmission-limited,10,10,0,1.0,False
+ATB Moderate,P95 sample,transmission-limited,10,10,0,1.0,False
+IAEA High,P5 sample,transmission-limited,10,10,0,1.0,False
+IAEA High,P50 sample,transmission-limited,10,10,0,1.0,False
+IAEA High,P95 sample,transmission-limited,10,10,0,1.0,False
+McKinsey,P5 sample,transmission-limited,10,10,0,1.0,False
+McKinsey,P50 sample,transmission-limited,10,10,0,1.0,False
+McKinsey,P95 sample,transmission-limited,10,10,0,1.0,False
+COP28,P5 sample,transmission-limited,10,10,0,1.0,False
+COP28,P50 sample,transmission-limited,10,10,0,1.0,False
+COP28,P95 sample,transmission-limited,10,10,0,1.0,False
+2025 EO,P5 sample,transmission-limited,10,10,0,1.0,False
+2025 EO,P50 sample,transmission-limited,10,10,0,1.0,False
+2025 EO,P95 sample,transmission-limited,10,10,0,1.0,False

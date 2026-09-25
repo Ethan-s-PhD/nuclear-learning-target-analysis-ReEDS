@@ -1,0 +1,40 @@
+Run kind,Case,Cost sample,Monetized credit rate,SMR capacity in 2050 (GW),Large-reactor capacity in 2050 (GW),Total nuclear capacity in 2050 (GW),Run set,Ladder rung
+flat credit reference,fbR_none,EIA AEO High,0.0,0.0,94.11,94.11,itcfb,flat
+flat credit reference,fbR_itc30,EIA AEO High,0.27,0.0,94.11,94.11,itcfb,flat
+flat credit reference,fbR_itc50,EIA AEO High,0.45,9.79,94.11,103.89,itcfb,flat
+"trajectory rate, learning frozen",fbB_eia_p50,EIA AEO High,0.543,54.22,94.11,148.33,itcfb,p01
+"trajectory rate, learning frozen",fbB_aj_p50,ATB Moderate,0.569,76.19,94.11,170.29,itcfb,p01
+"trajectory rate, learning frozen",fbB_iaea_p50,IAEA High,0.648,123.16,94.11,217.27,itcfb,p01
+"trajectory rate, learning frozen",fbB_mck_p50,McKinsey,0.624,161.98,94.11,256.09,itcfb,p01
+"trajectory rate, learning frozen",fbB_cop28_p50,COP28,0.671,264.61,94.11,358.72,itcfb,p01
+"trajectory rate, learning frozen",fbB_eo_p50,2025 EO,0.622,369.83,94.11,463.94,itcfb,p01
+"trajectory rate, endogenous learning",fbC_eia_p50,EIA AEO High,0.543,26.63,94.11,120.74,itcfb,p01
+"trajectory rate, endogenous learning",fbC_aj_p50,ATB Moderate,0.569,98.84,94.11,192.94,itcfb,p01
+"trajectory rate, endogenous learning",fbC_iaea_p50,IAEA High,0.648,205.8,94.11,299.91,itcfb,p01
+"trajectory rate, endogenous learning",fbC_mck_p50,McKinsey,0.624,234.09,94.11,328.2,itcfb,p01
+"trajectory rate, endogenous learning",fbC_cop28_p50,COP28,0.671,314.73,94.11,408.84,itcfb,p01
+"trajectory rate, endogenous learning",fbC_eo_p50,2025 EO,0.622,380.78,94.11,474.89,itcfb,p01
+"trajectory rate, minus probe",fbBm15_aj_p50,ATB Moderate,0.425,12.96,94.11,107.07,itcfbm,m15
+"trajectory rate, minus probe",fbBm10_aj_p50,ATB Moderate,0.47,21.96,94.11,116.06,itcfbm,m10
+"trajectory rate, minus probe",fbBm05_aj_p50,ATB Moderate,0.515,33.39,94.11,127.5,itcfbm,m05
+"trajectory rate, minus probe",fbBm01_aj_p50,ATB Moderate,0.551,57.0,94.11,151.11,itcfbm,m01
+"trajectory rate, minus probe",fbBm15_mck_p50,McKinsey,0.48,27.71,94.11,121.81,itcfbm,m15
+"trajectory rate, minus probe",fbBm10_mck_p50,McKinsey,0.525,48.0,94.11,142.1,itcfbm,m10
+"trajectory rate, minus probe",fbBm05_mck_p50,McKinsey,0.57,88.12,94.11,182.22,itcfbm,m05
+"trajectory rate, minus probe",fbBm01_mck_p50,McKinsey,0.606,139.19,94.11,233.3,itcfbm,m01
+"trajectory rate, minus probe",fbBm15_eo_p50,2025 EO,0.478,167.83,94.11,261.94,itcfbm,m15
+"trajectory rate, minus probe",fbBm10_eo_p50,2025 EO,0.523,221.44,94.11,315.55,itcfbm,m10
+"trajectory rate, minus probe",fbBm05_eo_p50,2025 EO,0.568,289.52,94.11,383.62,itcfbm,m05
+"trajectory rate, minus probe",fbBm01_eo_p50,2025 EO,0.604,348.24,94.11,442.34,itcfbm,m01
+"trajectory rate, endogenous learningm",fbCm15_aj_p50,ATB Moderate,0.425,0.14,94.11,94.25,itcfbm,m15
+"trajectory rate, endogenous learningm",fbCm10_aj_p50,ATB Moderate,0.47,7.31,94.11,101.42,itcfbm,m10
+"trajectory rate, endogenous learningm",fbCm05_aj_p50,ATB Moderate,0.515,25.68,94.11,119.78,itcfbm,m05
+"trajectory rate, endogenous learningm",fbCm01_aj_p50,ATB Moderate,0.551,50.84,94.11,144.95,itcfbm,m01
+"trajectory rate, endogenous learningm",fbCm15_mck_p50,McKinsey,0.48,0.97,94.11,95.07,itcfbm,m15
+"trajectory rate, endogenous learningm",fbCm10_mck_p50,McKinsey,0.525,1.69,94.11,95.8,itcfbm,m10
+"trajectory rate, endogenous learningm",fbCm05_mck_p50,McKinsey,0.57,33.9,94.11,128.01,itcfbm,m05
+"trajectory rate, endogenous learningm",fbCm01_mck_p50,McKinsey,0.606,191.39,94.11,285.49,itcfbm,m01
+"trajectory rate, endogenous learningm",fbCm15_eo_p50,2025 EO,0.478,93.82,94.11,187.93,itcfbm,m15
+"trajectory rate, endogenous learningm",fbCm10_eo_p50,2025 EO,0.523,162.09,94.11,256.2,itcfbm,m10
+"trajectory rate, endogenous learningm",fbCm05_eo_p50,2025 EO,0.568,269.53,94.11,363.64,itcfbm,m05
+"trajectory rate, endogenous learningm",fbCm01_eo_p50,2025 EO,0.604,355.38,94.11,449.48,itcfbm,m01

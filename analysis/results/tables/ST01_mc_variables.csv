@@ -1,0 +1,14 @@
+Input,Symbol,Prior,Dependence,Basis
+"Learning rate, large reactors",LR_large,"uniform, 3% to 12% per doubling",learning latent (shared),"firm-level rate; brackets Abou-Jaoude's 8%; low end: Grubler 2010, Eash-Gates 2020; high end: Lovering 2016, Barakah"
+"Learning rate, SMR",LR_smr,"uniform, 3% to 16% per doubling",learning latent (comonotone with large),firm-level rate; brackets Abou-Jaoude's 9.5% and the 5-15% SMR literature span (all assumptions; no empirical SMR rate exists)
+"2030 starting cost, large",S2030_large,"uniform, 5,250 to 7,750 $/kW (2022 USD)",starting-cost latent (shared),Abou-Jaoude Table A-1; NREL ATB 2024
+"2030 starting cost, SMR",S2030_smr,"uniform, 5,500 to 10,000 $/kW (2022 USD)",starting-cost latent (comonotone with large),Abou-Jaoude Table A-1; NREL ATB 2024
+Global deployment position,u,"uniform, 0 (IAEA Low) to 1 (IAEA High)",third copula latent,IAEA RDS-1 2025 projection envelope; u also sets foreign fleet lifetimes (65 to 70 years)
+International spillover scale,s,"uniform, 0 to 1; multiplies the regional theta ceilings",independent,Kim & Verdolini 2023 patent-citation barriers set the regional ranking; s sweeps the level from ambient transfer to the ceilings
+Cross-technology spillover,"x_ls, x_sl","uniform, 0 to 0.30, each direction",independent,a drawn fraction of the other technology's domestic program also teaches this technology's vendors; capped well below own learning
+Vendor count,m,"discrete uniform on {4, 5, 6, 7, 8}",independent,Abou-Jaoude's 4 vendors to the current 7+ US vendors
+Experience-base convention,c,"fresh start (tiny base) or legacy fleet credited (full stock), probability 1/2 each",independent,structural (model-form) uncertainty; US large-reactor history counts for large only
+Channel substitution,rho_CES,"discrete uniform on {-1, 0, 1}",independent,structural bracket around the multiplicative baseline (rho = 0)
+Construction-duration position,lambda,"uniform, 0 (INL optimistic) to 1 (INL moderate)",independent,INL/RPT-25-84701 project-duration curves
+Construction-duration noise,z,one lognormal factor per cost sample; sigma from the 21-unit panel residual,independent,realized dispersion of 2009-2024 Gen-III+ projects (PRIS/RDS-2)
+O&M costs (fixed and variable),"FOM, VOM",not drawn: mapped from the starting-cost latent over the ATB advanced-to-conservative range,comonotone with the starting cost,expensive starting-cost samples carry high O&M; never an independent sensitivity (ReEDS case exports)

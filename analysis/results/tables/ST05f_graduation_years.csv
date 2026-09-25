@@ -1,0 +1,7 @@
+Target trajectory,Cost samples,Share at or below the ceiling from the first online year,Share never at or below the ceiling within the horizon,"Median last year above the ceiling, samples that do reach it","90th percentile last year above the ceiling, samples that do reach it"
+EIA AEO High,10000.0,0.0861,0.5512,2038.0,2041.0
+ATB Moderate,10000.0,0.0,0.7315,2038.0,2038.0
+IAEA High,10000.0,0.0,0.704,2033.0,2038.0
+McKinsey,10000.0,0.0,0.7704,2033.0,2038.0
+COP28,10000.0,0.0,0.8708,2031.0,2033.0
+2025 EO,10000.0,0.0,0.7672,2031.0,2033.0

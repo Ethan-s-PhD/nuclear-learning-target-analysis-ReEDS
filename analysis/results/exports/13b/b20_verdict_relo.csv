@@ -1,0 +1,17 @@
+metric,value
+h1_fpr_holdout_max,0.051
+h1_gate_075,True
+h2_lownoise_minus_stage2d05_eia,1
+h2_lownoise_minus_stage2d05_aj,6
+h2_lownoise_minus_stage2d05_iaea,3
+h2_lownoise_minus_stage2d05_mck,3
+h2_lownoise_minus_stage2d05_cop28,2
+h2_lownoise_minus_stage2d05_eo,1
+c1_median_det_year_mid_eia,2038
+c1_median_det_year_mid_aj,2044
+c1_median_det_year_mid_iaea,2038
+c1_median_det_year_mid_mck,2038
+c1_median_det_year_mid_cop28,2038
+c1_median_det_year_mid_eo,2035
+h3_mid_noise_by2045,True
+verdict,PASS

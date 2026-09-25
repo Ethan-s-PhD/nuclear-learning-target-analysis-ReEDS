@@ -1,0 +1,16 @@
+Run kind,Case,Cost sample,Monetized credit rate,SMR capacity in 2050 (GW),Large-reactor capacity in 2050 (GW),Total nuclear capacity in 2050 (GW)
+flat credit reference,fbR_none,EIA AEO High,0.0,0.0,94.11,94.11
+flat credit reference,fbR_itc30,EIA AEO High,0.27,0.0,94.11,94.11
+flat credit reference,fbR_itc50,EIA AEO High,0.45,9.79,94.11,103.89
+"trajectory rate, learning frozen",fbB_eia_p50,EIA AEO High,0.543,54.22,94.11,148.33
+"trajectory rate, learning frozen",fbB_aj_p50,ATB Moderate,0.569,76.19,94.11,170.29
+"trajectory rate, learning frozen",fbB_iaea_p50,IAEA High,0.648,123.16,94.11,217.27
+"trajectory rate, learning frozen",fbB_mck_p50,McKinsey,0.624,161.98,94.11,256.09
+"trajectory rate, learning frozen",fbB_cop28_p50,COP28,0.671,264.61,94.11,358.72
+"trajectory rate, learning frozen",fbB_eo_p50,2025 EO,0.622,369.83,94.11,463.94
+"trajectory rate, endogenous learning",fbC_eia_p50,EIA AEO High,0.543,26.63,94.11,120.74
+"trajectory rate, endogenous learning",fbC_aj_p50,ATB Moderate,0.569,98.84,94.11,192.94
+"trajectory rate, endogenous learning",fbC_iaea_p50,IAEA High,0.648,205.8,94.11,299.91
+"trajectory rate, endogenous learning",fbC_mck_p50,McKinsey,0.624,234.09,94.11,328.2
+"trajectory rate, endogenous learning",fbC_cop28_p50,COP28,0.671,314.73,94.11,408.84
+"trajectory rate, endogenous learning",fbC_eo_p50,2025 EO,0.622,380.78,94.11,474.89
