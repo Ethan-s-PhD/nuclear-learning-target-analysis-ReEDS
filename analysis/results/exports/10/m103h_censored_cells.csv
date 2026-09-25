@@ -1,0 +1,8 @@
+case,ab,t,exact_rate,S_kw,S_kw_pred_v29,rate_pred_v29,err_pts_v29,above_100_v29,note
+smr100_cop28_p95,cop28,2050,1.004,8207.912454,8199.257633031053,1.0030340039893395,-0.0965996010660497,True,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"
+smr100_eo_p95,eo,2047,1.019,8716.366092,8722.043653616209,1.019266959616379,0.026695961637912546,True,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"
+smr100_eo_p95,eo,2050,1.055,8802.464874,8806.004469160143,1.0548211973261035,-0.01788026738964721,True,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"
+ma_cop28_d8921,cop28,2050,1.011,10737.384777000001,10767.267240450838,1.0133022099383833,0.23022099383833705,True,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"
+ma_eo_d9545,eo,2050,1.001,3039.351042,3020.5177984488096,0.9945200811179453,-0.647991888205457,False,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"
+ma_eo_d243,eo,2047,1.029,10845.719136,10844.699276272317,1.0286523050431884,-0.03476949568115284,True,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"
+ma_eo_d243,eo,2050,1.058,10976.98917,10971.702603240707,1.0577152081384407,-0.028479186155938585,True,"the 7 cells with exact rate > 100% (t09 itc_insufficient): leave-one-out predictions of the chosen map, which is fit on them"

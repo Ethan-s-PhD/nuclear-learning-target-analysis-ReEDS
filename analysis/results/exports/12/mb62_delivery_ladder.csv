@@ -1,0 +1,49 @@
+world,sched,pct,run,outcome,counts_as_delivering,adjudication,excluded_eia_rule,delivered_frac_2050,first_shortfall_year,first_build_year,base_outcome,base_counts_as_delivering,r_start_world,x_post_world,instrument
+gashi,eia,p05,bx_eia_p05_f50_gashi,full-delivery,True,delivers,False,21.1305,0,2031,full-delivery,False,0.1484318226575851,-0.51,flat50
+gashi,eia,p25,bx_eia_p25_f50_gashi,full-delivery,True,delivers,False,18.3391,0,2031,delayed-start-recover,False,0.337179034948349,-0.2867478972673416,flat50
+gashi,eia,p50,bx_eia_p50_f50_gashi,delayed-start-recover,True,"P1 (eia delayed start, recovers)",False,7.8103,2038,2031,under-delivery,False,0.4852281808853149,-0.063368628025055,flat50
+gashi,aj,p05,bx_aj_p05_f50_gashi,full-delivery,True,delivers,False,12.214,0,2031,full-delivery,True,0.4943558275699615,-0.4323532378673554,flat50
+gashi,aj,p25,bx_aj_p25_f50_gashi,full-delivery,True,delivers,False,11.3711,0,2031,under-delivery,False,0.485611081123352,-0.18487937211990363,flat50
+gashi,aj,p50,bx_aj_p50_f50_gashi,full-delivery,True,delivers,False,5.2022,0,2031,under-delivery,False,0.5469275116920471,-0.03955535054206849,flat50
+gashi,iaea,p05,bx_iaea_p05_f50_gashi,full-delivery,True,delivers,False,6.09,0,2031,delayed-start-recover,False,0.3913630545139313,-0.51,flat50
+gashi,iaea,p25,bx_iaea_p25_f50_gashi,delayed-start-recover,False,predicted shortfall or late start,False,5.2288,2031,2031,under-delivery,False,0.5357012152671814,-0.3618554568290711,flat50
+gashi,iaea,p50,bx_iaea_p50_f50_gashi,under-delivery,False,predicted shortfall or late start,False,0.066,2031,2032,no-build-lock-in,False,0.7356866598129272,-0.1412749087810517,flat50
+gashi,mck,p05,bx_mck_p05_f50_gashi,full-delivery,True,delivers,False,4.5051,0,2031,delayed-start-recover,False,0.399701863527298,-0.51,flat50
+gashi,mck,p25,bx_mck_p25_f50_gashi,delayed-start-recover,False,predicted shortfall or late start,False,3.1415,2031,2031,under-delivery,False,0.6047574281692505,-0.3616431450843811,flat50
+gashi,mck,p50,bx_mck_p50_f50_gashi,under-delivery,False,predicted shortfall or late start,False,0.0813,2031,2031,under-delivery,False,0.6375146508216858,-0.0984808897972107,flat50
+gashi,cop28,p05,bx_cop28_p05_f50_gashi,full-delivery,True,delivers,False,2.3022,0,2031,delayed-start-recover,False,0.5147493481636047,-0.51,flat50
+gashi,cop28,p25,bx_cop28_p25_f50_gashi,under-delivery,False,predicted shortfall or late start,False,0.5265,2031,2031,under-delivery,False,0.6350439786911011,-0.38363286316394807,flat50
+gashi,cop28,p50,bx_cop28_p50_f50_gashi,under-delivery,False,predicted shortfall or late start,False,0.0028,2031,2031,no-build-lock-in,False,0.736168384552002,-0.06666083097457892,flat50
+gashi,eo,p05,bx_eo_p05_f50_gashi,full-delivery,True,delivers,False,1.5387,0,2031,delayed-start-recover,False,0.4800198078155517,-0.51,flat50
+gashi,eo,p25,bx_eo_p25_f50_gashi,full-delivery,True,delivers,False,1.4046,0,2031,under-delivery,False,0.4796171188354492,0.051044156551361075,flat50
+gashi,eo,p50,bx_eo_p50_f50_gashi,delayed-start-recover,False,predicted shortfall or late start,False,1.082,2031,2031,under-delivery,False,0.5662369728088379,0.22107939958572387,flat50
+co2cap,eia,p05,bx_eia_p05_f50_co2cap,full-delivery,True,delivers,False,21.3052,0,2031,full-delivery,False,0.4447243511676788,-0.3543232625722885,flat50
+co2cap,eia,p25,bx_eia_p25_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,11.3309,2038,2031,delayed-start-recover,False,0.5860321521759033,-0.1212907230854035,flat50
+co2cap,eia,p50,bx_eia_p50_f50_co2cap,under-delivery,False,predicted shortfall or late start,False,0.0329,2038,2031,under-delivery,False,0.6984702348709106,0.07590221405029296,flat50
+co2cap,eia,p75,bx_eia_p75_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2038,0,no-build-lock-in,False,0.7836729884147644,0.20642857789993285,flat50
+co2cap,aj,p05,bx_aj_p05_f50_co2cap,full-delivery,True,delivers,False,12.3317,0,2031,full-delivery,True,0.5725688934326172,-0.2789628154039383,flat50
+co2cap,aj,p25,bx_aj_p25_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,6.5807,2035,2031,under-delivery,False,0.5646311640739441,-0.08213303446769721,flat50
+co2cap,aj,p50,bx_aj_p50_f50_co2cap,under-delivery,False,predicted shortfall or late start,False,0.1713,2034,2031,under-delivery,False,0.6192770600318909,0.0838737392425537,flat50
+co2cap,aj,p75,bx_aj_p75_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2032,0,no-build-lock-in,False,0.7614699602127075,0.2339897060394287,flat50
+co2cap,iaea,p05,bx_iaea_p05_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,6.2256,2031,2031,delayed-start-recover,False,0.5585863590240479,-0.4219943752884865,flat50
+co2cap,iaea,p25,bx_iaea_p25_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,3.241,2031,2031,under-delivery,False,0.6765460968017578,-0.1418735182285309,flat50
+co2cap,iaea,p50,bx_iaea_p50_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2031,0,no-build-lock-in,False,0.8573253750801086,0.05966805458068847,flat50
+co2cap,iaea,p75,bx_iaea_p75_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2031,0,no-build-lock-in,False,0.800277829170227,0.1894280219078064,flat50
+co2cap,mck,p05,bx_mck_p05_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,4.5481,2031,2031,delayed-start-recover,False,0.5764898657798767,-0.4310626557469368,flat50
+co2cap,mck,p25,bx_mck_p25_f50_co2cap,under-delivery,False,predicted shortfall or late start,False,0.2656,2031,2031,under-delivery,False,0.7366459369659424,-0.1189441478252411,flat50
+co2cap,mck,p50,bx_mck_p50_f50_co2cap,under-delivery,False,predicted shortfall or late start,False,0.002,2031,2032,under-delivery,False,0.7630350589752197,0.06702451944351195,flat50
+co2cap,mck,p75,bx_mck_p75_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2031,0,no-build-lock-in,False,0.803892195224762,0.19443832874298095,flat50
+co2cap,cop28,p05,bx_cop28_p05_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,2.2815,2031,2031,delayed-start-recover,False,0.6324931383132935,-0.4705128169059754,flat50
+co2cap,cop28,p25,bx_cop28_p25_f50_co2cap,under-delivery,False,predicted shortfall or late start,False,0.0012,2031,2031,under-delivery,False,0.7690726518630981,-0.10919980168342591,flat50
+co2cap,cop28,p50,bx_cop28_p50_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2031,0,no-build-lock-in,False,0.8236232399940491,0.09865575075149535,flat50
+co2cap,cop28,p75,bx_cop28_p75_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2031,0,no-build-lock-in,False,0.880526602268219,0.2227948212623596,flat50
+co2cap,eo,p05,bx_eo_p05_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,1.5438,2031,2031,delayed-start-recover,False,0.6165561079978943,-0.4144905155897141,flat50
+co2cap,eo,p25,bx_eo_p25_f50_co2cap,delayed-start-recover,False,predicted shortfall or late start,False,1.355,2031,2031,under-delivery,False,0.6154846549034119,-0.07819403171539313,flat50
+co2cap,eo,p50,bx_eo_p50_f50_co2cap,under-delivery,False,predicted shortfall or late start,False,0.6426,2031,2031,under-delivery,False,0.6884447336196899,0.10765229701995849,flat50
+co2cap,eo,p75,bx_eo_p75_f50_co2cap,no-build-lock-in,False,predicted shortfall or late start,False,0.0,2031,0,no-build-lock-in,False,0.9072825908660888,0.2983394765853882,flat50
+rehi,eia,p05,bx_eia_p05_f50_rehi,full-delivery,True,delivers,False,22.015,0,2031,full-delivery,False,0.3482662737369537,-0.4602476900815964,flat50
+rehi,aj,p05,bx_aj_p05_f50_rehi,full-delivery,True,delivers,False,12.5613,0,2031,full-delivery,True,0.5566830039024353,-0.3900526559352875,flat50
+rehi,iaea,p05,bx_iaea_p05_f50_rehi,full-delivery,True,delivers,False,6.0871,0,2031,delayed-start-recover,False,0.4922278225421905,-0.4437270557880402,flat50
+rehi,mck,p05,bx_mck_p05_f50_rehi,full-delivery,True,delivers,False,4.6268,0,2031,delayed-start-recover,False,0.5088035464286804,-0.45751747325062764,flat50
+rehi,cop28,p05,bx_cop28_p05_f50_rehi,delayed-start-recover,False,predicted shortfall or late start,False,2.3732,2031,2031,delayed-start-recover,False,0.6138572692871094,-0.4770045822858811,flat50
+rehi,eo,p05,bx_eo_p05_f50_rehi,delayed-start-recover,False,predicted shortfall or late start,False,1.5854,2031,2031,delayed-start-recover,False,0.5974774956703186,-0.32337153911590577,flat50

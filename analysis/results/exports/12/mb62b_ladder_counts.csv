@@ -1,0 +1,9 @@
+world,pct,n_informative,n_deliver,n_deliver_base,n_excluded
+gashi,p05,6,6,1,0
+gashi,p25,6,3,0,0
+gashi,p50,6,2,0,0
+co2cap,p05,6,2,1,0
+co2cap,p25,6,0,0,0
+co2cap,p50,6,0,0,0
+co2cap,p75,6,0,0,0
+rehi,p05,6,4,1,0

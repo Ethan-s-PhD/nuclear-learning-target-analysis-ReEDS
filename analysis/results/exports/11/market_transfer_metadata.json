@@ -1,0 +1,101 @@
+{
+  "notebook": "11_market_transfer.ipynb",
+  "generated_utc": "2026-09-25T10:06:06+00:00",
+  "registration": "market_transfer methods v2.0 (2026-09-18) on rate_design methods v2.6 + v2.9",
+  "map": "M5X(lam=0.1)",
+  "reference": "m109",
+  "E7_pts": {
+    "eia": 6,
+    "aj": 4,
+    "iaea": 2,
+    "mck": 2,
+    "cop28": 2,
+    "eo": 1
+  },
+  "E7w_pts": {
+    "gaslo": {
+      "eia": 13,
+      "aj": 12,
+      "iaea": 12,
+      "mck": 12,
+      "cop28": 12,
+      "eo": 12
+    },
+    "gashi": {
+      "eia": 15,
+      "aj": 15,
+      "iaea": 14,
+      "mck": 14,
+      "cop28": 14,
+      "eo": 14
+    },
+    "demhi": {
+      "eia": 9,
+      "aj": 8,
+      "iaea": 7,
+      "mck": 7,
+      "cop28": 7,
+      "eo": 7
+    },
+    "relo": {
+      "eia": 8,
+      "aj": 6,
+      "iaea": 5,
+      "mck": 5,
+      "cop28": 5,
+      "eo": 5
+    },
+    "rehi": {
+      "eia": 8,
+      "aj": 7,
+      "iaea": 6,
+      "mck": 6,
+      "cop28": 6,
+      "eo": 6
+    },
+    "translim": {
+      "eia": 11,
+      "aj": 10,
+      "iaea": 9,
+      "mck": 9,
+      "cop28": 9,
+      "eo": 9
+    },
+    "co2cap": {
+      "eia": 11,
+      "aj": 9,
+      "iaea": 9,
+      "mck": 9,
+      "cop28": 9,
+      "eo": 9
+    }
+  },
+  "q90_world": {
+    "gaslo": 11.153824674667531,
+    "gashi": 13.55041634571151,
+    "demhi": 6.367741812163096,
+    "relo": 4.213867843517824,
+    "rehi": 5.194688618660986,
+    "translim": 8.592100700589041,
+    "co2cap": 8.031995015889938
+  },
+  "gates": {
+    "gaslo": "PARTIAL",
+    "gashi": "PARTIAL",
+    "demhi": "PARTIAL",
+    "relo": "PARTIAL",
+    "rehi": "PARTIAL",
+    "translim": "PARTIAL",
+    "co2cap": "PARTIAL"
+  },
+  "ktw1": [
+    "gashi"
+  ],
+  "ktw2": [],
+  "EC": true,
+  "no_shift": [],
+  "not_returned": [
+    "smr100_eo_p75_demhi",
+    "smr100_iaea_p75_demhi"
+  ]
+}

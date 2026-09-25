@@ -1,0 +1,21 @@
+case,base_case,world,schedule,pct,t,base_status,status,dual_2004_MWyr
+smr100_aj_p05_co2cap,smr100_aj_p05,co2cap,aj,p05,2047,rate,slack: required ITC is zero,0.0
+smr100_aj_p05_co2cap,smr100_aj_p05,co2cap,aj,p05,2050,rate,slack: required ITC is zero,0.0
+smr100_cop28_p05_co2cap,smr100_cop28_p05,co2cap,cop28,p05,2044,rate,slack: required ITC is zero,0.0
+smr100_cop28_p05_co2cap,smr100_cop28_p05,co2cap,cop28,p05,2047,rate,slack: required ITC is zero,0.0
+smr100_cop28_p05_co2cap,smr100_cop28_p05,co2cap,cop28,p05,2050,rate,slack: required ITC is zero,0.0
+smr100_cop28_p25_co2cap,smr100_cop28_p25,co2cap,cop28,p25,2050,rate,slack: required ITC is zero,0.0
+smr100_cop28_p25_gashi,smr100_cop28_p25,gashi,cop28,p25,2047,rate,slack: required ITC is zero,0.0
+smr100_eia_p05_co2cap,smr100_eia_p05,co2cap,eia,p05,2044,rate,slack: required ITC is zero,0.0
+smr100_eia_p05_co2cap,smr100_eia_p05,co2cap,eia,p05,2050,rate,slack: required ITC is zero,0.0
+smr100_eo_p05_co2cap,smr100_eo_p05,co2cap,eo,p05,2044,rate,slack: required ITC is zero,0.0
+smr100_eo_p05_co2cap,smr100_eo_p05,co2cap,eo,p05,2047,rate,slack: required ITC is zero,0.0
+smr100_eo_p05_co2cap,smr100_eo_p05,co2cap,eo,p05,2050,rate,slack: required ITC is zero,0.0
+smr100_iaea_p05_co2cap,smr100_iaea_p05,co2cap,iaea,p05,2044,rate,slack: required ITC is zero,0.0
+smr100_iaea_p05_co2cap,smr100_iaea_p05,co2cap,iaea,p05,2047,rate,slack: required ITC is zero,0.0
+smr100_iaea_p05_co2cap,smr100_iaea_p05,co2cap,iaea,p05,2050,rate,slack: required ITC is zero,0.0
+smr100_mck_p05_co2cap,smr100_mck_p05,co2cap,mck,p05,2044,rate,slack: required ITC is zero,0.0
+smr100_mck_p05_co2cap,smr100_mck_p05,co2cap,mck,p05,2047,rate,slack: required ITC is zero,0.0
+smr100_mck_p05_co2cap,smr100_mck_p05,co2cap,mck,p05,2050,rate,slack: required ITC is zero,0.0
+smr100_mck_p25_gashi,smr100_mck_p25,gashi,mck,p25,2047,rate,slack: required ITC is zero,0.0
+smr100_mck_p25_gashi,smr100_mck_p25,gashi,mck,p25,2050,rate,slack: required ITC is zero,0.0

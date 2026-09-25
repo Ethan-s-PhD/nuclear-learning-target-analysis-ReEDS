@@ -1,0 +1,46 @@
+{
+  "notebook": "10_requirement_map.ipynb",
+  "registration": "methods register v2.9 (2026-09-18; on v2.8 + v2.8.1 + v2.8.2 + v2.8.3)",
+  "chosen_family": "M5X(lam=0.1)",
+  "target": "S_kw",
+  "conversion": "own_ccmult",
+  "inputs": [
+    "occ_k",
+    "ct_yrs",
+    "fom",
+    "ct_x_occ"
+  ],
+  "n_features": 77,
+  "n_family": 30,
+  "E7_pts": {
+    "eia": 6,
+    "aj": 4,
+    "iaea": 2,
+    "mck": 2,
+    "cop28": 2,
+    "eo": 1
+  },
+  "E7_level": {
+    "eia": "p90",
+    "aj": "p90",
+    "iaea": "p90",
+    "mck": "p90",
+    "cop28": "p90",
+    "eo": "p90"
+  },
+  "GM1": "PASS",
+  "GM2": "PASS",
+  "lambda_boundary_hit": true,
+  "pooled_mae": 0.9291227429615038,
+  "pooled_p90": 2.3912967029882206,
+  "p90_weighted": 2.277125921817216,
+  "nested_mae": 0.9291227429615038,
+  "mae_native_kw": 43.35669387784047,
+  "display_cut": 0.03,
+  "w_common": 2038,
+  "discount_rate": 1.0535847804878054,
+  "n_anchors": 66,
+  "n_cells": 600,
+  "n_over100_cells_in_fit": 7,
+  "split_design": "exhaustive C(11,2)"
+}

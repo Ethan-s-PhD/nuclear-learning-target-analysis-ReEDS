@@ -1,0 +1,73 @@
+schedule,pct,world,instrument,run,outcome,delivers,counts_as_delivering,adjudication,informative,delivered_frac_2050,first_build_year,first_shortfall_year,in_window_shortfall,miss_years,smr_2038_MW,smr_2050_MW,max_in_rate,max_post_rate,excess_in,excess_post,prediction,prediction_met,in_run_cost_dev,control_run
+eia,p05,eia_p05,flat50,bx_eia_p05_f50,full-delivery,True,True,delivers,False,18.5026,2031,0,False,,81436.1,382984.4,0.451,0.24,-0.059,-0.27,deliver,True,0.52,bx_eia_p05_u_lrn
+eia,p05,eia_p05,grants50,bx_eia_p05_g50,delayed-start-recover,False,True,"P1 (eia delayed start, recovers)",False,12.673,2038,2038,True,2038,2138.0,262317.7,0.451,0.24,-0.059,-0.27,deliver,False,0.434,bx_eia_p05_u_lrn
+eia,p05,eia_p05,control,bx_eia_p05_u_lrn,under-delivery,False,False,true failure,False,0.1301,2038,2038,True,2038|2041|2044|2050,2138.0,2693.0,0.451,0.24,-0.059,-0.27,deliver,False,0.275,bx_eia_p05_u_lrn
+eia,p25,eia_p25,flat50,bx_eia_p25_f50,delayed-start-recover,False,True,"P1 (eia delayed start, recovers)",False,1.4855,2031,2038,True,2038|2041|2044,1236.7,30748.2,0.592,0.448,0.082,-0.062,deliver,False,0.378,bx_eia_p25_u_lrn
+eia,p25,eia_p25,grants50,bx_eia_p25_g50,delayed-start-recover,False,True,"P1 (eia delayed start, recovers)",False,1.5696,2038,2038,True,2038|2041|2044,2045.8,32489.9,0.592,0.448,0.082,-0.062,deliver,False,0.333,bx_eia_p25_u_lrn
+eia,p25,eia_p25,control,bx_eia_p25_u_lrn,under-delivery,False,False,true failure,False,0.15,2038,2038,True,2038|2041|2044|2047|2050,2045.8,3105.6,0.592,0.448,0.082,-0.062,deliver,False,0.333,bx_eia_p25_u_lrn
+eia,p50,eia_p50,flat50,bx_eia_p50_f50,under-delivery,False,False,predicted shortfall,True,0.0362,2031,2038,True,2038|2041|2044|2047|2050,748.9,748.9,0.704,0.626,0.194,0.116,shortfall,True,0.284,bx_eia_p50_u_lrn
+eia,p50,eia_p50,grants50,bx_eia_p50_g50,under-delivery,False,False,predicted shortfall,True,0.3396,2038,2038,True,2038|2041|2044|2047|2050,6765.4,7029.2,0.704,0.626,0.194,0.116,shortfall,True,0.188,bx_eia_p50_u_lrn
+eia,p50,eia_p50,control,bx_eia_p50_u_lrn,delayed-start-recover,False,True,"P1 (eia delayed start, recovers)",True,1.0968,2038,2038,True,2038|2041,6765.4,22702.1,0.704,0.626,0.194,0.116,deliver,False,0.188,bx_eia_p50_u_lrn
+eia,p75,eia_p75,flat50,bx_eia_p75_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2038,True,2038|2041|2044|2047|2050,0.0,0.0,0.787,0.745,0.277,0.235,shortfall,True,0.141,bx_eia_p75_u_lrn
+eia,p75,eia_p75,grants50,bx_eia_p75_g50,full-delivery,True,True,delivers,True,1.2038,2038,0,False,,24916.4,24916.4,0.787,0.745,0.277,0.235,shortfall,False,0.078,bx_eia_p75_u_lrn
+eia,p75,eia_p75,control,bx_eia_p75_u_lrn,full-delivery,True,True,delivers,True,2.8622,2038,0,False,,24916.4,59245.1,0.787,0.745,0.277,0.235,deliver,True,0.078,bx_eia_p75_u_lrn
+aj,p05,aj_p05,flat50,bx_aj_p05_f50,full-delivery,True,True,delivers,True,10.8593,2031,0,False,,103692.5,395267.6,0.572,0.256,0.062,-0.254,deliver,True,0.524,bx_aj_p05_u_lrn
+aj,p05,aj_p05,grants50,bx_aj_p05_g50,full-delivery,True,True,delivers,True,10.8937,2031,0,False,,103241.0,396519.9,0.572,0.256,0.062,-0.254,deliver,True,0.525,bx_aj_p05_u_lrn
+aj,p05,aj_p05,control,bx_aj_p05_u_lrn,full-delivery,True,True,delivers,True,7.78,2031,0,False,,103241.0,283183.8,0.572,0.256,0.062,-0.254,deliver,True,0.491,bx_aj_p05_u_lrn
+aj,p25,aj_p25,flat50,bx_aj_p25_f50,under-delivery,False,False,true failure,True,0.7882,2031,2035,True,2035|2038|2041|2044|2047|2050,1241.1,28688.1,0.592,0.519,0.082,0.009,deliver,False,0.155,bx_aj_p25_u_lrn
+aj,p25,aj_p25,grants50,bx_aj_p25_g50,full-delivery,True,True,delivers,True,5.5813,2031,0,False,,56823.0,203152.7,0.592,0.519,0.082,0.009,deliver,True,0.317,bx_aj_p25_u_lrn
+aj,p25,aj_p25,control,bx_aj_p25_u_lrn,full-delivery,True,True,delivers,True,5.3249,2031,0,False,,56823.0,193822.3,0.592,0.519,0.082,0.009,deliver,True,0.301,bx_aj_p25_u_lrn
+aj,p50,aj_p50,flat50,bx_aj_p50_f50,under-delivery,False,False,predicted shortfall,True,0.0407,2031,2034,True,2034|2035|2038|2041|2044|2047|2050,924.0,1482.6,0.699,0.688,0.189,0.178,shortfall,True,0.167,ax_aj_p50_u_lrn
+aj,p50,aj_p50,grants50,bx_aj_p50_g50,partial,False,False,predicted shortfall,True,0.8806,2031,2050,False,2050,26809.2,32051.9,0.699,0.688,0.189,0.178,shortfall,True,0.078,ax_aj_p50_u_lrn
+aj,p50,aj_p50,control,ax_aj_p50_u_lrn,full-delivery,True,True,delivers,True,2.0611,2031,0,False,,26809.2,75021.7,0.699,0.688,0.189,0.178,deliver,True,,ax_aj_p50_u_lrn
+aj,p75,aj_p75,flat50,bx_aj_p75_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2032,True,2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.841,0.795,0.331,0.285,shortfall,True,0.448,bx_aj_p75_u_lrn
+aj,p75,aj_p75,grants50,bx_aj_p75_g50,full-delivery,True,True,delivers,True,2.4285,2031,0,False,,84461.6,88395.4,0.841,0.795,0.331,0.285,shortfall,False,0.321,bx_aj_p75_u_lrn
+aj,p75,aj_p75,control,bx_aj_p75_u_lrn,full-delivery,True,True,delivers,True,5.6306,2031,0,False,,84461.6,204946.5,0.841,0.795,0.331,0.285,deliver,True,0.339,bx_aj_p75_u_lrn
+iaea,p05,iaea_p05,flat50,bx_iaea_p05_f50,delayed-start-recover,False,False,true failure,True,5.487,2031,2031,True,2031,187411.5,415362.7,0.56,0.22,0.05,-0.29,deliver,False,0.308,bx_iaea_p05_u_lrn
+iaea,p05,iaea_p05,grants50,bx_iaea_p05_g50,full-delivery,True,True,delivers,True,5.1274,2031,0,False,,110486.7,388142.1,0.56,0.22,0.05,-0.29,deliver,True,0.269,bx_iaea_p05_u_lrn
+iaea,p05,iaea_p05,control,bx_iaea_p05_u_lrn,full-delivery,True,True,delivers,True,2.7815,2031,0,False,,110486.7,210560.2,0.56,0.22,0.05,-0.29,deliver,True,0.226,bx_iaea_p05_u_lrn
+iaea,p25,iaea_p25,flat50,bx_iaea_p25_f50,under-delivery,False,False,true failure,True,0.4005,2031,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1259.2,30319.2,0.678,0.482,0.168,-0.028,deliver,False,0.449,bx_iaea_p25_u_lrn
+iaea,p25,iaea_p25,grants50,bx_iaea_p25_g50,full-delivery,True,True,delivers,True,2.9956,2031,0,False,,103060.2,226760.4,0.678,0.482,0.168,-0.028,deliver,True,0.194,bx_iaea_p25_u_lrn
+iaea,p25,iaea_p25,control,bx_iaea_p25_u_lrn,full-delivery,True,True,delivers,True,2.4848,2031,0,False,,103060.2,188100.2,0.678,0.482,0.168,-0.028,deliver,True,0.194,bx_iaea_p25_u_lrn
+iaea,p50,iaea_p50,flat50,bx_iaea_p50_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.844,0.673,0.334,0.163,shortfall,True,0.784,bx_iaea_p50_u_lrn
+iaea,p50,iaea_p50,grants50,bx_iaea_p50_g50,full-delivery,True,True,delivers,True,1.6495,2031,0,False,,110984.7,124864.8,0.844,0.673,0.334,0.163,shortfall,False,0.304,bx_iaea_p50_u_lrn
+iaea,p50,iaea_p50,control,bx_iaea_p50_u_lrn,full-delivery,True,True,delivers,True,2.4713,2031,0,False,,110984.7,187076.9,0.844,0.673,0.334,0.163,deliver,True,0.304,bx_iaea_p50_u_lrn
+iaea,p75,iaea_p75,flat50,bx_iaea_p75_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.8,0.781,0.29,0.271,shortfall,True,0.402,bx_iaea_p75_u_lrn
+iaea,p75,iaea_p75,grants50,bx_iaea_p75_g50,full-delivery,True,True,delivers,True,1.4862,2031,0,False,,111493.4,112504.3,0.8,0.781,0.29,0.271,shortfall,False,0.149,bx_iaea_p75_u_lrn
+iaea,p75,iaea_p75,control,bx_iaea_p75_u_lrn,full-delivery,True,True,delivers,True,2.497,2031,0,False,,111493.4,189018.9,0.8,0.781,0.29,0.271,deliver,True,0.149,bx_iaea_p75_u_lrn
+mck,p05,mck_p05,flat50,bx_mck_p05_f50,delayed-start-recover,False,False,true failure,True,4.146,2031,2031,True,2031,153785.5,428691.7,0.577,0.198,0.067,-0.312,deliver,False,0.34,bx_mck_p05_u_lrn
+mck,p05,mck_p05,grants50,bx_mck_p05_g50,full-delivery,True,True,delivers,True,4.0765,2031,0,False,,124739.0,421502.9,0.577,0.198,0.067,-0.312,deliver,True,0.325,bx_mck_p05_u_lrn
+mck,p05,mck_p05,control,bx_mck_p05_u_lrn,full-delivery,True,True,delivers,True,2.4884,2031,0,False,,124739.0,257298.4,0.577,0.198,0.067,-0.312,deliver,True,0.298,bx_mck_p05_u_lrn
+mck,p25,mck_p25,flat50,bx_mck_p25_f50,under-delivery,False,False,true failure,True,0.0134,2031,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,792.7,1381.6,0.737,0.492,0.227,-0.018,deliver,False,1.163,bx_mck_p25_u_lrn
+mck,p25,mck_p25,grants50,bx_mck_p25_g50,full-delivery,True,True,delivers,True,2.6456,2031,0,False,,128273.5,273554.9,0.737,0.492,0.227,-0.018,deliver,True,0.313,bx_mck_p25_u_lrn
+mck,p25,mck_p25,control,bx_mck_p25_u_lrn,full-delivery,True,True,delivers,True,2.412,2031,0,False,,128273.5,249398.3,0.737,0.492,0.227,-0.018,deliver,True,0.313,bx_mck_p25_u_lrn
+mck,p50,mck_p50,flat50,bx_mck_p50_f50,under-delivery,False,False,predicted shortfall,True,0.0031,2032,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,323.9,323.9,0.763,0.672,0.253,0.162,shortfall,True,0.743,bx_mck_p50_u_lrn
+mck,p50,mck_p50,grants50,bx_mck_p50_g50,full-delivery,True,True,delivers,True,1.2115,2031,0,False,,111580.3,125267.0,0.763,0.672,0.253,0.162,shortfall,False,0.198,bx_mck_p50_u_lrn
+mck,p50,mck_p50,control,bx_mck_p50_u_lrn,full-delivery,True,True,delivers,True,2.092,2031,0,False,,111580.3,216307.9,0.763,0.672,0.253,0.162,deliver,True,0.198,bx_mck_p50_u_lrn
+mck,p75,mck_p75,flat50,bx_mck_p75_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.804,0.816,0.294,0.306,shortfall,True,0.504,bx_mck_p75_u_lrn
+mck,p75,mck_p75,grants50,bx_mck_p75_g50,full-delivery,True,True,delivers,True,1.1772,2031,0,False,,119114.4,121719.9,0.804,0.816,0.294,0.306,shortfall,False,0.17,bx_mck_p75_u_lrn
+mck,p75,mck_p75,control,bx_mck_p75_u_lrn,full-delivery,True,True,delivers,True,2.1903,2031,0,False,,119114.4,226471.7,0.804,0.816,0.294,0.306,deliver,True,0.17,bx_mck_p75_u_lrn
+cop28,p05,cop28_p05,flat50,bx_cop28_p05_f50,delayed-start-recover,False,False,true failure,True,2.0842,2031,2031,True,2031|2032|2033,129827.5,423916.0,0.631,0.227,0.121,-0.283,deliver,False,0.254,bx_cop28_p05_u_lrn
+cop28,p05,cop28_p05,grants50,bx_cop28_p05_g50,full-delivery,True,True,delivers,True,2.1551,2031,0,False,,147125.6,438337.8,0.631,0.227,0.121,-0.283,deliver,True,0.309,bx_cop28_p05_u_lrn
+cop28,p05,cop28_p05,control,bx_cop28_p05_u_lrn,full-delivery,True,True,delivers,True,1.6083,2031,0,False,,147125.6,327133.1,0.631,0.227,0.121,-0.283,deliver,True,0.309,bx_cop28_p05_u_lrn
+cop28,p25,cop28_p25,flat50,bx_cop28_p25_f50,under-delivery,False,False,predicted shortfall,True,0.0026,2032,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,529.9,529.9,0.768,0.617,0.258,0.107,shortfall,True,1.989,bx_cop28_p25_u_lrn
+cop28,p25,cop28_p25,grants50,bx_cop28_p25_g50,full-delivery,True,True,delivers,True,1.1637,2031,0,False,,103123.0,236697.5,0.768,0.617,0.258,0.107,shortfall,False,0.188,bx_cop28_p25_u_lrn
+cop28,p25,cop28_p25,control,bx_cop28_p25_u_lrn,full-delivery,True,True,delivers,True,1.3011,2031,0,False,,103123.0,264636.6,0.768,0.617,0.258,0.107,deliver,True,0.188,bx_cop28_p25_u_lrn
+cop28,p50,cop28_p50,flat50,bx_cop28_p50_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.838,0.818,0.328,0.308,shortfall,True,1.443,bx_cop28_p50_u_lrn
+cop28,p50,cop28_p50,grants50,bx_cop28_p50_g50,under-delivery,False,False,predicted shortfall,True,0.6936,2031,2047,False,2047|2050,128607.7,141080.6,0.838,0.818,0.328,0.308,shortfall,True,0.246,bx_cop28_p50_u_lrn
+cop28,p50,cop28_p50,control,bx_cop28_p50_u_lrn,full-delivery,True,True,delivers,True,1.4255,2031,0,False,,128607.7,289938.7,0.838,0.818,0.328,0.308,deliver,True,0.246,bx_cop28_p50_u_lrn
+cop28,p75,cop28_p75,flat50,bx_cop28_p75_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.879,0.914,0.369,0.404,shortfall,True,0.784,ax_cop28_p75_u
+cop28,p75,cop28_p75,grants50,bx_cop28_p75_g50,under-delivery,False,False,predicted shortfall,True,0.6777,2031,2047,False,2047|2050,134635.1,137849.2,0.879,0.914,0.369,0.404,shortfall,True,0.182,ax_cop28_p75_u
+cop28,p75,cop28_p75,control,ax_cop28_p75_u,full-delivery,True,True,delivers,True,1.6071,2031,0,False,,134635.1,326885.2,0.879,0.914,0.369,0.404,deliver,True,,ax_cop28_p75_u
+eo,p05,eo_p05,flat50,bx_eo_p05_f50,delayed-start-recover,False,False,true failure,True,1.4037,2031,2031,True,2031|2032|2033,139975.5,425879.7,0.628,0.355,0.118,-0.155,deliver,False,0.273,bx_eo_p05_u_lrn
+eo,p05,eo_p05,grants50,bx_eo_p05_g50,full-delivery,True,True,delivers,True,1.4288,2031,0,False,,144166.4,433504.2,0.628,0.355,0.118,-0.155,deliver,True,0.231,bx_eo_p05_u_lrn
+eo,p05,eo_p05,control,bx_eo_p05_u_lrn,full-delivery,True,True,delivers,True,1.1609,2031,0,False,,144166.4,352215.6,0.628,0.355,0.118,-0.155,deliver,True,0.231,bx_eo_p05_u_lrn
+eo,p25,eo_p25,flat50,bx_eo_p25_f50,under-delivery,False,False,predicted shortfall,True,0.7466,2031,2031,True,2031|2032|2033|2034|2035|2047|2050,82564.6,226524.0,0.627,0.67,0.117,0.16,shortfall,True,0.129,bx_eo_p25_u_lrn
+eo,p25,eo_p25,grants50,bx_eo_p25_g50,under-delivery,False,False,predicted shortfall,True,0.8379,2031,2050,False,2050,120758.0,254221.5,0.627,0.67,0.117,0.16,shortfall,True,0.094,bx_eo_p25_u_lrn
+eo,p25,eo_p25,control,bx_eo_p25_u_lrn,full-delivery,True,True,delivers,True,1.1469,2031,0,False,,120758.0,347980.7,0.627,0.67,0.117,0.16,deliver,True,0.094,bx_eo_p25_u_lrn
+eo,p50,eo_p50,flat50,bx_eo_p50_f50,under-delivery,False,False,predicted shortfall,True,0.0777,2031,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2607.1,23565.4,0.7,0.818,0.19,0.308,shortfall,True,0.261,bx_eo_p50_u_lrn
+eo,p50,eo_p50,grants50,bx_eo_p50_g50,under-delivery,False,False,predicted shortfall,True,0.4703,2031,2044,False,2044|2047|2050,129250.1,142677.7,0.7,0.818,0.19,0.308,shortfall,True,0.077,bx_eo_p50_u_lrn
+eo,p50,eo_p50,control,bx_eo_p50_u_lrn,full-delivery,True,True,delivers,True,1.2104,2031,0,False,,129250.1,367240.3,0.7,0.818,0.19,0.308,deliver,True,0.077,bx_eo_p50_u_lrn
+eo,p75,eo_p75,flat50,bx_eo_p75_f50,no-build-lock-in,False,False,predicted shortfall,True,0.0,0,2031,True,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,0.0,0.907,0.998,0.397,0.488,shortfall,True,1.232,ax_eo_p75_u
+eo,p75,eo_p75,grants50,bx_eo_p75_g50,under-delivery,False,False,predicted shortfall,True,0.5386,2031,2044,False,2044|2047|2050,159317.7,163397.9,0.907,0.998,0.397,0.488,shortfall,True,0.202,ax_eo_p75_u
+eo,p75,eo_p75,control,ax_eo_p75_u,full-delivery,True,True,delivers,True,1.2981,2031,0,False,,159317.7,393855.3,0.907,0.998,0.397,0.488,deliver,True,,ax_eo_p75_u
