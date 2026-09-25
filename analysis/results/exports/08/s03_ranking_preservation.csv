@@ -1,0 +1,43 @@
+sens,pct,metric,order_cheap_to_dear,v_eia,v_aj,v_iaea,v_mck,v_cop28,v_eo,kendall_tau_vs_base,pairwise_swaps_vs_base
+base,p05,mean_binding_dual,eia eo cop28 iaea mck aj,70050.35,200618.334,117767.704,121357.994,107660.689,102448.477,1.0,
+base,p05,disc_program_bill,eia aj iaea mck cop28 eo,1.694,3.852,10.572,11.132,16.655,27.218,1.0,
+base,p50,mean_binding_dual,eo eia cop28 mck iaea aj,334355.777,389701.839,370821.856,362049.061,347013.527,313624.892,1.0,
+base,p50,disc_program_bill,eia aj iaea mck cop28 eo,10.347,12.851,38.09,46.604,79.674,130.926,1.0,
+base,p95,mean_binding_dual,eia eo iaea mck cop28 aj,610074.689,698123.444,650485.987,653401.343,659989.057,644629.59,1.0,
+base,p95,disc_program_bill,eia aj iaea mck cop28 eo,18.905,22.743,80.146,93.093,168.824,264.257,1.0,
+gaslo,p05,mean_binding_dual,eia cop28 eo iaea mck aj,101117.96,268998.146,181468.934,187690.59,180430.216,181121.915,0.867,cop28<->eo
+gaslo,p05,disc_program_bill,eia aj iaea mck cop28 eo,3.091,5.685,18.666,21.211,38.875,65.748,1.0,
+gaslo,p50,mean_binding_dual,eia eo cop28 mck iaea aj,385105.112,458486.701,434836.817,429563.41,419654.876,391618.903,0.867,eia<->eo
+gaslo,p50,disc_program_bill,eia aj iaea mck cop28 eo,11.923,14.704,46.094,56.898,101.532,168.955,1.0,
+gaslo,p95,mean_binding_dual,eia iaea eo mck cop28 aj,664845.294,765357.16,718121.999,723944.956,733954.579,723048.167,0.867,iaea<->eo
+gaslo,p95,disc_program_bill,eia aj iaea mck cop28 eo,20.609,24.804,88.742,103.895,190.87,302.065,1.0,
+gashi,p05,mean_binding_dual,eia iaea eo mck cop28 aj,61290.131,178159.04,100089.475,114978.473,128664.542,106428.288,0.6,iaea<->cop28; iaea<->eo; mck<->cop28
+gashi,p05,disc_program_bill,eia aj iaea mck cop28 eo,0.324,1.214,2.629,3.219,4.601,5.266,1.0,
+gashi,p50,mean_binding_dual,eia eo cop28 mck iaea aj,226138.822,292230.85,269492.324,261656.452,248401.614,227882.044,0.867,eia<->eo
+gashi,p50,disc_program_bill,eia aj iaea mck cop28 eo,6.988,8.585,23.718,29.495,49.989,94.29,1.0,
+gashi,p95,mean_binding_dual,eia iaea mck eo cop28 aj,494335.188,601814.916,549804.828,553225.202,564210.289,558026.584,0.733,iaea<->eo; mck<->eo
+gashi,p95,disc_program_bill,eia aj iaea mck cop28 eo,15.312,18.449,65.957,76.22,139.695,226.79,1.0,
+demhi,p05,mean_binding_dual,iaea eo cop28 mck eia aj,153097.701,164419.294,90875.088,120162.384,118724.425,117145.206,0.2,eia<->iaea; eia<->mck; eia<->cop28; eia<->eo; iaea<->cop28; iaea<->eo
+demhi,p05,disc_program_bill,eia aj iaea mck cop28 eo,0.81,2.254,6.506,6.518,8.945,10.201,1.0,
+demhi,p50,mean_binding_dual,eo eia cop28 mck iaea aj,283516.707,357984.75,345801.742,337457.273,316960.054,279129.794,1.0,
+demhi,p50,disc_program_bill,eia aj iaea mck cop28 eo,8.724,11.512,34.187,41.995,69.571,113.03,1.0,
+demhi,p95,mean_binding_dual,eia eo iaea mck cop28 aj,572276.726,673053.681,627677.923,629277.174,630436.445,610609.687,1.0,
+demhi,p95,disc_program_bill,eia aj iaea mck cop28 eo,17.719,21.759,76.589,88.554,158.719,246.759,1.0,
+relo,p05,mean_binding_dual,eia eo cop28 iaea mck aj,105651.895,247227.364,151527.591,153256.598,137488.426,130313.665,1.0,
+relo,p05,disc_program_bill,eia aj iaea mck cop28 eo,3.246,5.467,15.228,16.199,25.266,39.549,1.0,
+relo,p50,mean_binding_dual,eo cop28 eia mck iaea aj,381328.732,432122.458,404593.926,395339.018,375605.834,340950.43,0.867,eia<->cop28
+relo,p50,disc_program_bill,eia aj iaea mck cop28 eo,11.814,14.275,42.743,51.948,88.066,143.089,1.0,
+relo,p95,mean_binding_dual,eia eo iaea mck cop28 aj,656417.478,736049.303,683545.147,685404.722,690462.737,672058.001,1.0,
+relo,p95,disc_program_bill,eia aj iaea mck cop28 eo,20.348,24.145,84.837,98.502,177.623,276.442,1.0,
+rehi,p05,mean_binding_dual,eia iaea eo mck cop28 aj,79012.307,161520.978,89345.358,107384.412,112053.597,91897.068,0.6,iaea<->cop28; iaea<->eo; mck<->cop28
+rehi,p05,disc_program_bill,eia aj iaea mck cop28 eo,0.875,2.172,5.537,5.648,8.465,13.53,1.0,
+rehi,p50,mean_binding_dual,eia eo cop28 mck iaea aj,275693.089,352160.478,335464.217,327247.226,316636.819,285116.324,0.867,eia<->eo
+rehi,p50,disc_program_bill,eia aj iaea mck cop28 eo,8.509,11.213,33.064,40.847,70.627,118.435,1.0,
+rehi,p95,mean_binding_dual,eia iaea eo mck cop28 aj,558573.984,664380.927,615866.261,618770.451,628980.586,615958.256,0.867,iaea<->eo
+rehi,p95,disc_program_bill,eia aj iaea mck cop28 eo,17.311,21.238,75.268,87.32,159.187,251.661,1.0,
+translim,p05,mean_binding_dual,eo cop28 iaea mck eia aj,164946.794,188958.951,101942.652,109753.557,97481.641,93591.494,0.467,eia<->iaea; eia<->mck; eia<->cop28; eia<->eo
+translim,p05,disc_program_bill,eia aj iaea mck cop28 eo,0.873,2.269,8.121,9.171,14.172,24.381,1.0,
+translim,p50,mean_binding_dual,eia eo cop28 mck iaea aj,268187.206,358829.648,356503.311,350531.768,335196.395,303124.975,0.867,eia<->eo
+translim,p50,disc_program_bill,eia aj iaea mck cop28 eo,8.169,11.25,35.845,44.604,76.556,127.306,1.0,
+translim,p95,mean_binding_dual,eia eo iaea mck cop28 aj,548190.309,673680.596,637659.395,642697.928,649726.996,633967.39,1.0,
+translim,p95,disc_program_bill,eia aj iaea mck cop28 eo,16.868,21.465,78.126,91.211,165.899,260.378,1.0,

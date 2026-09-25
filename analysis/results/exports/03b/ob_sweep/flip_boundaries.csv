@@ -1,0 +1,52 @@
+claim,cell,schedule,criterion,threshold,m_star,value,note
+S2-d majority,k100,min over schedules,min P(SMR) crosses 0.5,0.5,1.1046153846153848,,
+S2-d majority,k100,EIA 2026 AEO high,P(SMR) crosses 0.5,0.5,1.1046153846153848,,
+S2-d majority,k100,Abou-Jaoude mod,P(SMR) crosses 0.5,0.5,1.1392156862745098,,
+S2-d majority,k100,IAEA high,P(SMR) crosses 0.5,0.5,1.1703140333660451,,
+S2-d majority,k100,McKinsey GEP 2025,P(SMR) crosses 0.5,0.5,1.1819571865443423,,
+S2-d majority,k100,COP28 tripling pledge,P(SMR) crosses 0.5,0.5,1.2198695136417557,,
+S2-d majority,k100,2025 EO,P(SMR) crosses 0.5,0.5,1.2512048192771084,,
+S2-c1 EVPI,k100,max over schedules,EVPI crosses 1.0%,1.0,1.016108333900763,,
+S2-c1 EVPI,k100,max over schedules,EVPI back below 1.0%,1.0,1.6127958927691892,,
+S2-c1 EVPI,k100,max over schedules,EVPI crosses 2.0%,2.0,1.0608128995262958,,
+S2-c1 EVPI,k100,max over schedules,EVPI back below 2.0%,2.0,1.4691179016358586,,
+S2-c1 EVPI,k100,max over schedules,peak,,1.25,5.262501650642979,
+S2-c2 switch bound,k100,max over schedules,bound crosses 1.0% (C5),1.0,1.016108333900763,,
+S2-c2 switch bound,k100,max over schedules,bound back below 1.0%,1.0,1.432543660264382,,
+S2-c2 switch bound,k100,max over schedules,peak,,1.1,2.9975306041064034,
+S2-b fragmentation,k100,min over schedules,median split penalty crosses 0,0.0,,5.871536128290511,"no crossing on [1.00, 2.00]"
+S2-b fragmentation,k100,max over schedules,P(split beats best pure) crosses 0.5,0.5,,0.0,"no crossing on [1.00, 2.00]"
+S2-d majority,k050,min over schedules,min P(SMR) crosses 0.5,0.5,1.1533064516129032,,
+S2-d majority,k050,EIA 2026 AEO high,P(SMR) crosses 0.5,0.5,1.1533064516129032,,
+S2-d majority,k050,Abou-Jaoude mod,P(SMR) crosses 0.5,0.5,1.2108085808580857,,
+S2-d majority,k050,IAEA high,P(SMR) crosses 0.5,0.5,1.2640202702702703,,
+S2-d majority,k050,McKinsey GEP 2025,P(SMR) crosses 0.5,0.5,1.3023275862068966,,
+S2-d majority,k050,COP28 tripling pledge,P(SMR) crosses 0.5,0.5,1.3615606936416185,,
+S2-d majority,k050,2025 EO,P(SMR) crosses 0.5,0.5,1.4128668171557561,,
+S2-c1 EVPI,k050,max over schedules,EVPI crosses 1.0%,1.0,1.0,,above threshold at m=1.00 (baseline)
+S2-c1 EVPI,k050,max over schedules,EVPI back below 1.0%,1.0,,,still above threshold at m=2.00
+S2-c1 EVPI,k050,max over schedules,EVPI crosses 2.0%,2.0,1.0,,above threshold at m=1.00 (baseline)
+S2-c1 EVPI,k050,max over schedules,EVPI back below 2.0%,2.0,1.852588022902451,,
+S2-c1 EVPI,k050,max over schedules,peak,,1.4,7.845870302129533,
+S2-c2 switch bound,k050,max over schedules,bound crosses 1.0% (C5),1.0,1.0,,above threshold at m=1.00 (baseline)
+S2-c2 switch bound,k050,max over schedules,bound back below 1.0%,1.0,1.8216884496937733,,
+S2-c2 switch bound,k050,max over schedules,peak,,1.15,5.808310419881286,
+S2-b fragmentation,k050,min over schedules,median split penalty crosses 0,0.0,,8.921585858342794,"no crossing on [1.00, 2.00]"
+S2-b fragmentation,k050,max over schedules,P(split beats best pure) crosses 0.5,0.5,,0.0,"no crossing on [1.00, 2.00]"
+S2-d majority,k000,min over schedules,min P(SMR) crosses 0.5,0.5,1.1567596566523604,,
+S2-d majority,k000,EIA 2026 AEO high,P(SMR) crosses 0.5,0.5,1.1567596566523604,,
+S2-d majority,k000,Abou-Jaoude mod,P(SMR) crosses 0.5,0.5,1.232972972972973,,
+S2-d majority,k000,IAEA high,P(SMR) crosses 0.5,0.5,1.318125,,
+S2-d majority,k000,McKinsey GEP 2025,P(SMR) crosses 0.5,0.5,1.3621951219512196,,
+S2-d majority,k000,COP28 tripling pledge,P(SMR) crosses 0.5,0.5,1.4416201117318435,,
+S2-d majority,k000,2025 EO,P(SMR) crosses 0.5,0.5,1.4904388714733543,,
+S2-c1 EVPI,k000,max over schedules,EVPI crosses 1.0%,1.0,1.0,,above threshold at m=1.00 (baseline)
+S2-c1 EVPI,k000,max over schedules,EVPI back below 1.0%,1.0,,,still above threshold at m=2.00
+S2-c1 EVPI,k000,max over schedules,EVPI crosses 2.0%,2.0,1.0,,above threshold at m=1.00 (baseline)
+S2-c1 EVPI,k000,max over schedules,EVPI back below 2.0%,2.0,,,still above threshold at m=2.00
+S2-c1 EVPI,k000,max over schedules,peak,,1.45,9.765175966488776,
+S2-c2 switch bound,k000,max over schedules,bound crosses 1.0% (C5),1.0,1.0,,above threshold at m=1.00 (baseline)
+S2-c2 switch bound,k000,max over schedules,bound back below 1.0%,1.0,,,still above threshold at m=2.00
+S2-c2 switch bound,k000,max over schedules,peak,,1.15,6.865452966446265,
+S2-b fragmentation,k000,min over schedules,median split penalty crosses 0,0.0,,9.807870751949988,"no crossing on [1.00, 2.00]"
+S2-b fragmentation,k000,max over schedules,P(split beats best pure) crosses 0.5,0.5,,0.0,"no crossing on [1.00, 2.00]"

@@ -1,0 +1,55 @@
+{
+ "master_seed": 20260715,
+ "n_draws": 10000,
+ "m_grid": [
+  1.0,
+  1.05,
+  1.1,
+  1.15,
+  1.2,
+  1.25,
+  1.3,
+  1.35,
+  1.4,
+  1.45,
+  1.5,
+  1.6,
+  1.7,
+  1.8,
+  1.9,
+  2.0
+ ],
+ "anchors": {
+  "k100": 1.0,
+  "k050": 0.5,
+  "k000": 0.0
+ },
+ "thresholds": {
+  "majority": 0.5,
+  "evpi_pct": [
+   1.0,
+   2.0
+  ],
+  "bound_pct": 1.0,
+  "frag_median_pct": 0.0
+ },
+ "stream_note": "kappa<1 draws reuse tech_comparison's ob-cell streams (tccomp/world/ob@{aid}/{tok}), held fixed across all m: common random numbers + bit-exact m=1.5 pins. kappa=1 uses the frozen mc_perdraw.npz uniforms (deterministic).",
+ "streams_used": [
+  "tccomp/world/ob@k000/abou_jaoude",
+  "tccomp/world/ob@k000/cop28",
+  "tccomp/world/ob@k000/eia_aeo_high",
+  "tccomp/world/ob@k000/eo2025",
+  "tccomp/world/ob@k000/iaea_high",
+  "tccomp/world/ob@k000/mckinsey",
+  "tccomp/world/ob@k050/abou_jaoude",
+  "tccomp/world/ob@k050/cop28",
+  "tccomp/world/ob@k050/eia_aeo_high",
+  "tccomp/world/ob@k050/eo2025",
+  "tccomp/world/ob@k050/iaea_high",
+  "tccomp/world/ob@k050/mckinsey"
+ ],
+ "files": {
+  "sweep_metrics.csv": "526158cd5d5d9fdea09ed2b55ac90667250ef3c103d91b192e773909afcafde3",
+  "flip_boundaries.csv": "96a91faefda0bf2016b62cd45e694efdc871f04d249cbd163512057b7dc31cd0"
+ }
+}

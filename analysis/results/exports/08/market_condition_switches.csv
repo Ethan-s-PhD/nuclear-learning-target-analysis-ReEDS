@@ -1,0 +1,22 @@
+condition,label,switch,value
+gaslo,Low gas price,ngscen,AEO_2026_HOG
+gashi,High gas price,ngscen,AEO_2026_LOG
+demhi,High electricity demand,GSw_LoadProfiles,EER2025_100by2050
+relo,Low-cost renewables,plantchar_upv,upv_ATB_2024_advanced
+relo,Low-cost renewables,plantchar_onswind,ons-wind_ATB_2024_advanced
+relo,Low-cost renewables,plantchar_ofswind,ofs-wind_ATB_2024_advanced
+relo,Low-cost renewables,plantchar_battery,battery_ATB_2024_advanced
+relo,Low-cost renewables,plantchar_csp,csp_ATB_2024_advanced
+relo,Low-cost renewables,plantchar_geo,geo_ATB_2024_advanced
+relo,Low-cost renewables,plantchar_hydro,hydro_ATB_2019_low
+relo,Low-cost renewables,geodiscov,TI
+relo,Low-cost renewables,distpvscen,stscen2023_lowre
+rehi,High-cost renewables,plantchar_upv,upv_ATB_2024_conservative
+rehi,High-cost renewables,plantchar_onswind,ons-wind_ATB_2024_conservative
+rehi,High-cost renewables,plantchar_ofswind,ofs-wind_ATB_2024_conservative
+rehi,High-cost renewables,plantchar_battery,battery_ATB_2024_conservative
+rehi,High-cost renewables,plantchar_csp,csp_ATB_2024_conservative
+rehi,High-cost renewables,plantchar_geo,geo_ATB_2024_conservative
+rehi,High-cost renewables,distpvscen,stscen2023_highre
+translim,Transmission-limited,GSw_TransRestrict,transreg
+translim,Transmission-limited,GSw_TransInvMaxLongTerm,1.07

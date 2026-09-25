@@ -1,0 +1,7 @@
+sens,prior,median_ratio,frac_cases_above_1,verdict
+gaslo,>1,1.181,1.0,agrees
+gashi,<1,0.725,0.0,agrees
+demhi,<1,0.916,0.0,agrees
+relo,>1,1.091,1.0,agrees
+rehi,<1,0.905,0.0,agrees
+translim,none,0.948,0.0,no prior
