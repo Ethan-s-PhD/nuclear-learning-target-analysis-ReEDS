@@ -73,3 +73,22 @@ keywords:
   - power system planning
   - electricity sector
   - renewable energy
+
+# ---------------------------------------------------------------------------
+# Fork entry. This repository is a fork of ReEDS 2.0 (above). The entry below
+# describes the fork. The paper citation will be added on publication.
+# ---------------------------------------------------------------------------
+references:
+  - type: software
+    title: Nuclear-learning target analysis fork of ReEDS
+    authors:
+      - given-names: Ethan
+        family-names: Gallup
+    year: 2026
+    repository-code: 'https://github.com/Ethan-s-PhD/nuclear-learning-target-analysis-ReEDS'
+    license: BSD-3-Clause
+    notes: >-
+      Fork of NREL ReEDS 2.0 (upstream commit 1515f8a) that adds an
+      endogenous nuclear cost-learning engine and a nuclear capacity-mandate
+      constraint. The citation of the associated paper will be added on
+      publication.

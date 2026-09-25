@@ -1,0 +1,5 @@
+# Keep analysis results out of Git LFS (overrides the root *.png LFS rule)
+*.png -filter -diff -merge binary
+*.parquet -filter -diff -merge binary
+*.npz -filter -diff -merge binary
+*.csv text eol=lf
