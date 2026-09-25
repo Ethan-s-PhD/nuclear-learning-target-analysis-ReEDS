@@ -1,4 +1,4 @@
-# US nuclear deployment schedules - SINGLE SOURCE OF TRUTH (exported by z-ethan/mc/mc_cost_trajectories.ipynb, section S2)
+# US nuclear deployment schedules - SINGLE SOURCE OF TRUTH (exported by analysis/notebooks/01_monte_carlo_cost_engine.ipynb)
 # Values are capacity indices: 100 = 97.0 GW (actual 2024 US fleet).
 # The ReEDS mandate files nuclear_cap_trajectory_{scen}.csv are regenerated from this file by
 # _generate_cap_trajectories.py, which reads the index as literal GW minus a flat 3 GW

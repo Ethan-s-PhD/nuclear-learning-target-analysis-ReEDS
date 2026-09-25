@@ -3,8 +3,7 @@ Generate the national nuclear capacity mandate trajectories used by
 GSw_NuclearCapMandate (eq_nuclear_cap_mandate in reeds/core/setup/c_model.gms).
 
 SINGLE SOURCE OF TRUTH: this script reads US_SCHEDULES.csv (in this folder),
-which is exported by the Track B notebook (z-ethan/mc/mc_cost_trajectories.ipynb,
-section S2). Do not edit schedule values here or in the trajectory CSVs - edit
+which is exported by the Monte Carlo notebook (analysis/notebooks/01_monte_carlo_cost_engine.ipynb). Do not edit schedule values here or in the trajectory CSVs - edit
 the notebook's US_SCHEDULES definition and re-run both.
 
 The schedule values are read as literal GW targets (e.g. the 2025 EO is
@@ -21,7 +20,7 @@ Each schedule is written on three bases:
 - nuclear_cap_trajectory_{scen}_smr.csv  -- SMR-ONLY ADDITIONS: cumulative
   post-2030 gross builds, i.e. the schedule's net increments plus license-based
   (80-yr) retirement backfill of the existing large fleet, from the same PRIS
-  unit data and identical arithmetic as GW_ADD in the Track B notebooks (which
+  unit data and identical arithmetic as GW_ADD in the Monte Carlo notebook (which
   round-trip-check these files); pair with GSw_NuclearCapMandateTechScen=smr.
 - nuclear_cap_trajectory_{scen}_large.csv -- LARGE-ONLY, FLEET-INCLUSIVE:
   the existing fleet's 80-yr-license path PLUS the same cumulative post-2030
@@ -32,7 +31,7 @@ Each schedule is written on three bases:
   and force no builds for roughly the first decade.
 
 Rerun with:  python inputs/nuclear_learning/_generate_cap_trajectories.py
-(the _smr variants need pandas + z-ethan/mc/pris_loader.py on the repo tree)
+(the _smr variants need pandas; pris_loader.py and rds2_2025_units.csv sit in this folder)
 """
 import csv
 import os
@@ -56,9 +55,9 @@ def read_schedules(path):
 
 def us_retirement_flow_gw(here, years):
     """GW of the existing US fleet retiring per model year (PRIS units, 80-yr license life),
-    identical to the Track B notebooks' US_RET."""
+    identical to the Monte Carlo notebook's US_RET."""
     import pandas as pd
-    mc_dir = os.path.abspath(os.path.join(here, "..", "..", "z-ethan", "mc"))
+    mc_dir = os.path.abspath(here)
     sys.path.insert(0, mc_dir)
     import pris_loader as pl
     units = pl.load_units(os.path.join(mc_dir, "rds2_2025_units.csv"))

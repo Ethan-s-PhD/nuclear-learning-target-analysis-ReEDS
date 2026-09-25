@@ -58,7 +58,7 @@ not exact). historical_stock.csv is not rewritten in this mode. Used to generate
 six foreign_experience_fb_{sched}_p50.csv files at the exact p50 draw u values:
 
   python inputs/nuclear_learning/_generate_foreign_experience.py \
-      --u <u_p50> --tag fb_{sched}_p50 --rds2 z-ethan/mc/rds2_2025_units.csv
+      --u <u_p50> --tag fb_{sched}_p50 --rds2 inputs/nuclear_learning/rds2_2025_units.csv
 """
 import argparse
 import os
