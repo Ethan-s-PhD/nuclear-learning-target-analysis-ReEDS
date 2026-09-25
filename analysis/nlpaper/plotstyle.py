@@ -291,7 +291,7 @@ def savefig(fig, path, dpi=None):
     try:
         shown = path.relative_to(Path.cwd())
     except ValueError:
-        shown = path
+        shown = _paths.rel(path)   # repo-relative, so no machine path is printed
     print(f"saved -> {shown}")
     return path
 

@@ -1,0 +1,204 @@
+series_id,tech,segment,n_from,n_to,value,unit
+aj_advanced,large,ATB advanced 2030 -> ATB advanced 2035,2.0,12.4,0.09815061637446798,LR per doubling
+aj_advanced,large,ATB advanced 2035 -> ATB advanced 2040,12.4,50.2,0.13290275150861453,LR per doubling
+aj_advanced,large,ATB advanced 2040 -> ATB advanced 2045,50.2,111.8,0.14600690607198097,LR per doubling
+aj_advanced,large,ATB advanced 2045 -> ATB advanced 2050,111.8,185.8,0.13391484935929787,LR per doubling
+aj_advanced,large,overall (first scored -> last),2.0,185.8,0.12155648993893531,LR per doubling
+aj_conservative,large,ATB conservative 2030 -> ATB conservative 2035,2.0,2.8,0.0,LR per doubling
+aj_conservative,large,ATB conservative 2035 -> ATB conservative 2040,2.8,4.6,0.044750392674866135,LR per doubling
+aj_conservative,large,ATB conservative 2040 -> ATB conservative 2045,4.6,7.4,0.14239449824762607,LR per doubling
+aj_conservative,large,ATB conservative 2045 -> ATB conservative 2050,7.4,12.8,0.1384217163780077,LR per doubling
+aj_conservative,large,overall (first scored -> last),2.0,12.8,0.09114188101767928,LR per doubling
+aj_moderate,large,ATB moderate 2030 -> ATB moderate 2035,2.0,3.6,0.05106950428804502,LR per doubling
+aj_moderate,large,ATB moderate 2035 -> ATB moderate 2040,3.6,8.4,0.11301889242029417,LR per doubling
+aj_moderate,large,ATB moderate 2040 -> ATB moderate 2045,8.4,16.3,0.10978728769122492,LR per doubling
+aj_moderate,large,ATB moderate 2045 -> ATB moderate 2050,16.3,31.6,0.1228293004669444,LR per doubling
+aj_moderate,large,overall (first scored -> last),2.0,31.6,0.10178698124351337,LR per doubling
+liftoff_ap1000,large,FOAK premium,2.0,4.0,1.8072289156626506,ratio
+liftoff_ap1000,large,next two-unit AP1000 -> four-unit cost,4.0,6.0,0.15908377148358677,LR per doubling
+liftoff_ap1000,large,four-unit cost -> NOAK AP1000,6.0,15.0,0.2977946873979218,LR per doubling
+liftoff_ap1000,large,overall (first scored -> last),4.0,15.0,0.25786976835784614,LR per doubling
+inl_review,large,FOAK premium,1.0,3.0,1.1817453624475913,ratio
+inl_review,large,INL 2023 review N=3 -> INL 2023 review N=4,3.0,4.0,0.10000000000000009,LR per doubling
+inl_review,large,INL 2023 review N=4 -> INL 2023 review N=6,4.0,6.0,0.1000000000000002,LR per doubling
+inl_review,large,INL 2023 review N=6 -> INL 2023 review N=8,6.0,8.0,0.10000000000000009,LR per doubling
+inl_review,large,INL 2023 review N=8 -> INL 2023 review N=12,8.0,12.0,0.09999999999999987,LR per doubling
+inl_review,large,INL 2023 review N=12 -> INL 2023 review N=16,12.0,16.0,0.10000000000000009,LR per doubling
+inl_review,large,INL 2023 review N=16 -> INL 2023 review N=24,16.0,24.0,0.1000000000000002,LR per doubling
+inl_review,large,INL 2023 review N=24 -> INL 2023 review N=32,24.0,32.0,0.09999999999999931,LR per doubling
+inl_review,large,INL 2023 review N=32 -> INL 2023 review N=48,32.0,48.0,0.1000000000000002,LR per doubling
+inl_review,large,INL 2023 review N=48 -> INL 2023 review N=64,48.0,64.0,0.10000000000000009,LR per doubling
+inl_review,large,overall (first scored -> last),3.0,64.0,0.09999999999999998,LR per doubling
+mit_ap1000_23gw,large,FOAK premium,2.0,4.0,1.8118559825433387,ratio
+mit_ap1000_23gw,large,MIT Next 2 -> MIT 4-OAK,4.0,6.0,0.21384717847120382,LR per doubling
+mit_ap1000_23gw,large,MIT 4-OAK -> MIT 8-OAK,6.0,8.0,0.40248397833728555,LR per doubling
+mit_ap1000_23gw,large,MIT 8-OAK -> MIT 12-OAK,8.0,12.0,0.1681947778552726,LR per doubling
+mit_ap1000_23gw,large,MIT 12-OAK -> MIT 16-OAK,12.0,16.0,0.17303982228139592,LR per doubling
+mit_ap1000_23gw,large,MIT 16-OAK -> MIT 20-OAK,16.0,20.0,0.1220114189017133,LR per doubling
+mit_ap1000_23gw,large,overall (first scored -> last),4.0,20.0,0.2220263333471708,LR per doubling
+ss_dcpwr,large,FOAK premium,1.0,3.0,1.1264073694984649,ratio
+ss_dcpwr,large,S&S DC-PWR unit 3 -> S&S DC-PWR unit 4,3.0,4.0,0.04561643750636557,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 4 -> S&S DC-PWR unit 5,4.0,5.0,0.07960159881222395,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 5 -> S&S DC-PWR unit 6,5.0,6.0,0.0829088527616354,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 6 -> S&S DC-PWR unit 7,6.0,7.0,0.032852442678542704,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 7 -> S&S DC-PWR unit 8,7.0,8.0,0.11470744256802212,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 8 -> S&S DC-PWR unit 9,8.0,9.0,0.06000975626660188,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 9 -> S&S DC-PWR unit 10,9.0,10.0,0.13115141195675406,LR per doubling
+ss_dcpwr,large,overall (first scored -> last),3.0,10.0,0.07298258346993713,LR per doubling
+ss_lasr,large,FOAK premium,1.0,3.0,1.13308223477715,ratio
+ss_lasr,large,S&S LASR unit 3 -> S&S LASR unit 4,3.0,4.0,0.1372365590185638,LR per doubling
+ss_lasr,large,S&S LASR unit 4 -> S&S LASR unit 5,4.0,5.0,0.11031397468613391,LR per doubling
+ss_lasr,large,S&S LASR unit 5 -> S&S LASR unit 6,5.0,6.0,0.09485001501932289,LR per doubling
+ss_lasr,large,S&S LASR unit 6 -> S&S LASR unit 7,6.0,7.0,0.115940264038638,LR per doubling
+ss_lasr,large,S&S LASR unit 7 -> S&S LASR unit 8,7.0,8.0,0.1692735773460683,LR per doubling
+ss_lasr,large,S&S LASR unit 8 -> S&S LASR unit 9,8.0,9.0,0.10645184754901404,LR per doubling
+ss_lasr,large,S&S LASR unit 9 -> S&S LASR unit 10,9.0,10.0,0.06743454785958802,LR per doubling
+ss_lasr,large,overall (first scored -> last),3.0,10.0,0.11793856121133384,LR per doubling
+ss_lmbwr,large,FOAK premium,1.0,3.0,1.2457017818068146,ratio
+ss_lmbwr,large,S&S LM-BWR unit 3 -> S&S LM-BWR unit 4,3.0,4.0,0.09938148525948243,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 4 -> S&S LM-BWR unit 5,4.0,5.0,0.18127066523642776,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 5 -> S&S LM-BWR unit 6,5.0,6.0,0.04682414565037507,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 6 -> S&S LM-BWR unit 7,6.0,7.0,0.17939900054144653,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 7 -> S&S LM-BWR unit 8,7.0,8.0,0.18520176372503527,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 8 -> S&S LM-BWR unit 9,8.0,9.0,0.05508732567613872,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 9 -> S&S LM-BWR unit 10,9.0,10.0,0.049833160259339926,LR per doubling
+ss_lmbwr,large,overall (first scored -> last),3.0,10.0,0.11960856805781517,LR per doubling
+ss_lpsr,large,FOAK premium,1.0,3.0,1.1990494828068214,ratio
+ss_lpsr,large,S&S LPSR unit 3 -> S&S LPSR unit 4,3.0,4.0,0.09870339094017133,LR per doubling
+ss_lpsr,large,S&S LPSR unit 4 -> S&S LPSR unit 5,4.0,5.0,0.14051344207546967,LR per doubling
+ss_lpsr,large,S&S LPSR unit 5 -> S&S LPSR unit 6,5.0,6.0,0.06369411109751721,LR per doubling
+ss_lpsr,large,S&S LPSR unit 6 -> S&S LPSR unit 7,6.0,7.0,0.1289915514430242,LR per doubling
+ss_lpsr,large,S&S LPSR unit 7 -> S&S LPSR unit 8,7.0,8.0,0.021509052604881118,LR per doubling
+ss_lpsr,large,S&S LPSR unit 8 -> S&S LPSR unit 9,8.0,9.0,0.2681418690152849,LR per doubling
+ss_lpsr,large,S&S LPSR unit 9 -> S&S LPSR unit 10,9.0,10.0,0.04395737308821912,LR per doubling
+ss_lpsr,large,overall (first scored -> last),3.0,10.0,0.11079565908873745,LR per doubling
+ss_pwr12,large,FOAK premium,1.0,3.0,1.1893595562279373,ratio
+ss_pwr12,large,S&S PWR12 unit 3 -> S&S PWR12 unit 4,3.0,4.0,0.1507235645870959,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 4 -> S&S PWR12 unit 5,4.0,5.0,0.1485647151159879,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 5 -> S&S PWR12 unit 6,5.0,6.0,0.05606182580768604,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 6 -> S&S PWR12 unit 7,6.0,7.0,0.08403068892485543,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 7 -> S&S PWR12 unit 8,7.0,8.0,0.20379533831908558,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 8 -> S&S PWR12 unit 9,8.0,9.0,0.049601210511795224,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 9 -> S&S PWR12 unit 10,9.0,10.0,0.12900220750561686,LR per doubling
+ss_pwr12,large,overall (first scored -> last),3.0,10.0,0.12292191629329519,LR per doubling
+aj_advanced,smr,ATB advanced 2030 -> ATB advanced 2035,2.0,36.66666666666667,0.11782762206918684,LR per doubling
+aj_advanced,smr,ATB advanced 2035 -> ATB advanced 2040,36.66666666666667,162.66666666666669,0.1149093639025287,LR per doubling
+aj_advanced,smr,ATB advanced 2040 -> ATB advanced 2045,162.66666666666669,368.0,0.08557180457161917,LR per doubling
+aj_advanced,smr,ATB advanced 2045 -> ATB advanced 2050,368.0,614.6666666666667,0.14712738853182383,LR per doubling
+aj_advanced,smr,overall (first scored -> last),2.0,614.6666666666667,0.11521941852513073,LR per doubling
+aj_conservative,smr,ATB conservative 2030 -> ATB conservative 2035,2.0,4.666666666666667,0.041093204016786844,LR per doubling
+aj_conservative,smr,ATB conservative 2035 -> ATB conservative 2040,4.666666666666667,10.666666666666668,0.13419165031521618,LR per doubling
+aj_conservative,smr,ATB conservative 2040 -> ATB conservative 2045,10.666666666666668,20.000000000000004,0.1369139699331764,LR per doubling
+aj_conservative,smr,ATB conservative 2045 -> ATB conservative 2050,20.000000000000004,38.00000000000001,0.11519258353034045,LR per doubling
+aj_conservative,smr,overall (first scored -> last),2.0,38.00000000000001,0.10474173996956881,LR per doubling
+aj_moderate,smr,ATB moderate 2030 -> ATB moderate 2035,2.0,7.333333333333334,0.10485750251530057,LR per doubling
+aj_moderate,smr,ATB moderate 2035 -> ATB moderate 2040,7.333333333333334,23.333333333333336,0.1200586872150694,LR per doubling
+aj_moderate,smr,ATB moderate 2040 -> ATB moderate 2045,23.333333333333336,49.66666666666667,0.13189056841376678,LR per doubling
+aj_moderate,smr,ATB moderate 2045 -> ATB moderate 2050,49.66666666666667,100.66666666666667,0.109132967229701,LR per doubling
+aj_moderate,smr,overall (first scored -> last),2.0,100.66666666666667,0.11538806316653105,LR per doubling
+bti_artes_lchl,smr,FOAK premium,1.0,623.0,2.202643171806167,ratio
+bti_artes_lcll,smr,FOAK premium,1.0,717.0,1.6214025131738952,ratio
+bti_artes_uchl,smr,FOAK premium,1.0,623.0,3.3208756006406834,ratio
+bti_artes_ucll,smr,FOAK premium,1.0,518.0,1.5843097300050943,ratio
+bti_htgr_lchl,smr,FOAK premium,1.0,2332.0,2.9989130434782605,ratio
+bti_htgr_lcll,smr,FOAK premium,1.0,1154.0,1.6741504854368932,ratio
+bti_htgr_uchl,smr,FOAK premium,1.0,1942.0,3.0737704918032787,ratio
+bti_smr_lchl,smr,FOAK premium,1.0,355.0,2.7973713033954,ratio
+bti_smr_lcll,smr,FOAK premium,1.0,118.0,1.4165280088740986,ratio
+bti_smr_uchl,smr,FOAK premium,1.0,557.0,3.1917620137299774,ratio
+bti_smr_ucll,smr,FOAK premium,1.0,41.0,1.3089339339339339,ratio
+iea_aps,smr,FOAK premium,9.166666666666666,419.1666666666667,1.7113932738503774,ratio
+iea_aps,smr,IEA 2025 APS 2040 -> IEA 2025 APS 2050,419.1666666666667,982.5,0.22584050165554115,LR per doubling
+iea_aps,smr,overall (first scored -> last),419.1666666666667,982.5,0.22584050165554115,LR per doubling
+iea_high_smr,smr,FOAK premium,9.166666666666666,630.8333333333334,2.2149677992449477,ratio
+iea_nze,smr,FOAK premium,12.5,905.8333333333334,2.229324988824318,ratio
+iea_nze,smr,IEA 2025 NZE 2040 -> IEA 2025 NZE 2050,905.8333333333334,1663.3333333333333,0.2259877644392575,LR per doubling
+iea_nze,smr,overall (first scored -> last),905.8333333333334,1663.3333333333333,0.2259877644392575,LR per doubling
+iea_steps,smr,FOAK premium,7.5,125.0,1.3080655737704918,ratio
+iea_steps,smr,IEA 2025 STEPS 2040 -> IEA 2025 STEPS 2050,125.0,321.6666666666667,0.13305471846755101,LR per doubling
+iea_steps,smr,overall (first scored -> last),125.0,321.6666666666667,0.13305471846755101,LR per doubling
+inl_review,smr,FOAK premium,1.0,3.0,1.1817453624475913,ratio
+inl_review,smr,INL 2023 review N=3 -> INL 2023 review N=4,3.0,4.0,0.10000000000000009,LR per doubling
+inl_review,smr,INL 2023 review N=4 -> INL 2023 review N=6,4.0,6.0,0.1000000000000002,LR per doubling
+inl_review,smr,INL 2023 review N=6 -> INL 2023 review N=8,6.0,8.0,0.10000000000000009,LR per doubling
+inl_review,smr,INL 2023 review N=8 -> INL 2023 review N=12,8.0,12.0,0.09999999999999987,LR per doubling
+inl_review,smr,INL 2023 review N=12 -> INL 2023 review N=16,12.0,16.0,0.10000000000000009,LR per doubling
+inl_review,smr,INL 2023 review N=16 -> INL 2023 review N=24,16.0,24.0,0.1000000000000002,LR per doubling
+inl_review,smr,INL 2023 review N=24 -> INL 2023 review N=32,24.0,32.0,0.09999999999999931,LR per doubling
+inl_review,smr,INL 2023 review N=32 -> INL 2023 review N=48,32.0,48.0,0.1000000000000002,LR per doubling
+inl_review,smr,INL 2023 review N=48 -> INL 2023 review N=64,48.0,64.0,0.10000000000000009,LR per doubling
+inl_review,smr,overall (first scored -> last),3.0,64.0,0.09999999999999998,LR per doubling
+inl_pathways_A,smr,FOAK premium,4.0,8.0,1.8167449807774456,ratio
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 2 -> INL Concept A (4x264 MWe) plant 3,8.0,12.0,0.3675361855257563,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 3 -> INL Concept A (4x264 MWe) plant 4,12.0,16.0,0.34563364905598737,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 4 -> INL Concept A (4x264 MWe) plant 5,16.0,20.0,0.14651251134033372,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 5 -> INL Concept A (4x264 MWe) plant 6,20.0,24.0,0.1411838306365817,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 6 -> INL Concept A (4x264 MWe) plant 7,24.0,28.0,0.11674606437256807,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 7 -> INL Concept A (4x264 MWe) plant 8,28.0,32.0,0.13703510101875593,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 8 -> INL Concept A (4x264 MWe) plant 9,32.0,36.0,0.1205900663660272,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 9 -> INL Concept A (4x264 MWe) plant 10,36.0,40.0,0.13505956287168908,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 10 -> INL Concept A (4x264 MWe) plant 11,40.0,44.0,0.10439139303041856,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 11 -> INL Concept A (4x264 MWe) plant 12,44.0,48.0,0.11540575213242632,LR per doubling
+inl_pathways_A,smr,INL Concept A (4x264 MWe) plant 12 -> INL Concept A (4x264 MWe) plant 13,48.0,52.0,0.12662161076726453,LR per doubling
+inl_pathways_A,smr,overall (first scored -> last),8.0,52.0,0.22292964451472463,LR per doubling
+inl_pathways_B,smr,FOAK premium,1.0,3.0,2.1513114754098366,ratio
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 3 -> INL Concept B (1x311 MWe) plant 4,3.0,4.0,0.27297972699702966,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 4 -> INL Concept B (1x311 MWe) plant 5,4.0,5.0,0.09391346539400702,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 5 -> INL Concept B (1x311 MWe) plant 6,5.0,6.0,0.07978790745899744,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 6 -> INL Concept B (1x311 MWe) plant 7,6.0,7.0,0.0724401816479604,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 7 -> INL Concept B (1x311 MWe) plant 8,7.0,8.0,0.08450117411779134,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 8 -> INL Concept B (1x311 MWe) plant 9,8.0,9.0,0.06544567222067943,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 9 -> INL Concept B (1x311 MWe) plant 10,9.0,10.0,0.07369004591978179,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 10 -> INL Concept B (1x311 MWe) plant 11,10.0,11.0,0.08205173976079283,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 11 -> INL Concept B (1x311 MWe) plant 12,11.0,12.0,0.04620563081757789,LR per doubling
+inl_pathways_B,smr,INL Concept B (1x311 MWe) plant 12 -> INL Concept B (1x311 MWe) plant 13,12.0,13.0,0.05041767320025725,LR per doubling
+inl_pathways_B,smr,overall (first scored -> last),3.0,13.0,0.11835905544376013,LR per doubling
+mit_smr_23gw,smr,FOAK premium,1.0,12.0,2.574191053242233,ratio
+mit_smr_23gw,smr,MIT 12-OAK -> MIT 24-OAK,12.0,24.0,0.2285677452623438,LR per doubling
+mit_smr_23gw,smr,MIT 24-OAK -> MIT 36-OAK,24.0,36.0,0.0,LR per doubling
+mit_smr_23gw,smr,MIT 36-OAK -> MIT 48-OAK,36.0,48.0,0.0,LR per doubling
+mit_smr_23gw,smr,MIT 48-OAK -> MIT 60-OAK,48.0,60.0,0.0,LR per doubling
+mit_smr_23gw,smr,MIT 60-OAK -> MIT 75-OAK,60.0,75.0,0.0,LR per doubling
+mit_smr_23gw,smr,overall (first scored -> last),12.0,75.0,0.09349117586730138,LR per doubling
+mit_smr_7gw,smr,FOAK premium,1.0,4.0,2.234056835981204,ratio
+mit_smr_7gw,smr,MIT 4-OAK -> MIT 8-OAK,4.0,8.0,0.16524949653166254,LR per doubling
+mit_smr_7gw,smr,MIT 8-OAK -> MIT 12-OAK,8.0,12.0,0.15264848542749965,LR per doubling
+mit_smr_7gw,smr,MIT 12-OAK -> MIT 16-OAK,12.0,16.0,0.16649688387496142,LR per doubling
+mit_smr_7gw,smr,MIT 16-OAK -> MIT 20-OAK,16.0,20.0,0.1388434826022552,LR per doubling
+mit_smr_7gw,smr,MIT 20-OAK -> MIT 24-OAK,20.0,24.0,0.0,LR per doubling
+mit_smr_7gw,smr,overall (first scored -> last),4.0,24.0,0.14376815533566312,LR per doubling
+ss_mmnc,smr,FOAK premium,1.0,3.0,1.3077978504459182,ratio
+ss_mmnc,smr,S&S MMNC unit 3 -> S&S MMNC unit 4,3.0,4.0,0.07435117460941065,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 4 -> S&S MMNC unit 5,4.0,5.0,0.1882425767917828,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 5 -> S&S MMNC unit 6,5.0,6.0,0.0,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 6 -> S&S MMNC unit 7,6.0,7.0,0.10760189871146197,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 7 -> S&S MMNC unit 8,7.0,8.0,0.17676208932766446,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 8 -> S&S MMNC unit 9,8.0,9.0,0.17822646103799333,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 9 -> S&S MMNC unit 10,9.0,10.0,0.08797708050503938,LR per doubling
+ss_mmnc,smr,overall (first scored -> last),3.0,10.0,0.1135447264535333,LR per doubling
+ss_ncsmr,smr,FOAK premium,1.0,3.0,1.2344067796610172,ratio
+ss_ncsmr,smr,S&S NC-SMR unit 3 -> S&S NC-SMR unit 4,3.0,4.0,0.14820208145809521,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 4 -> S&S NC-SMR unit 5,4.0,5.0,0.0,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 5 -> S&S NC-SMR unit 6,5.0,6.0,0.12530235361916175,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 6 -> S&S NC-SMR unit 7,6.0,7.0,0.15061939740160224,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 7 -> S&S NC-SMR unit 8,7.0,8.0,0.17762301470430308,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 8 -> S&S NC-SMR unit 9,8.0,9.0,-0.746754999581241,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 9 -> S&S NC-SMR unit 10,9.0,10.0,0.46394707718807193,LR per doubling
+ss_ncsmr,smr,overall (first scored -> last),3.0,10.0,0.09624039765130099,LR per doubling
+ss_smbwr,smr,FOAK premium,1.0,3.0,1.2035573122529644,ratio
+ss_smbwr,smr,S&S SM-BWR unit 3 -> S&S SM-BWR unit 4,3.0,4.0,0.2035158865675627,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 4 -> S&S SM-BWR unit 5,4.0,5.0,0.04712959138341888,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 5 -> S&S SM-BWR unit 6,5.0,6.0,0.1657438163582905,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 6 -> S&S SM-BWR unit 7,6.0,7.0,0.12737877817556986,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 7 -> S&S SM-BWR unit 8,7.0,8.0,0.21087087368193813,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 8 -> S&S SM-BWR unit 9,8.0,9.0,-0.16446494443540494,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 9 -> S&S SM-BWR unit 10,9.0,10.0,0.1565157978341567,LR per doubling
+ss_smbwr,smr,overall (first scored -> last),3.0,10.0,0.12582264886711014,LR per doubling
+vanatta_ipwr,smr,FOAK premium,1.0,24.0,1.0949554896142435,ratio
+vanatta_ipwr,smr,Vanatta iPWR 2050 learned cost ($6/MMBtu gas) -> Vanatta iPWR 2050 learned cost ($8-10/MMBtu gas),24.0,30.0,0.025583745909657174,LR per doubling
+vanatta_ipwr,smr,overall (first scored -> last),24.0,30.0,0.025583745909657174,LR per doubling
+vanatta_pbr,smr,FOAK premium,1.0,6.0,1.1108679795769512,ratio
+vanatta_pbr,smr,Vanatta PBR-HTGR 2050 learned cost ($6/MMBtu gas) -> Vanatta PBR-HTGR 2050 learned cost ($8/MMBtu gas),6.0,99.0,0.021749970633965554,LR per doubling
+vanatta_pbr,smr,Vanatta PBR-HTGR 2050 learned cost ($8/MMBtu gas) -> Vanatta PBR-HTGR 2050 learned cost ($10/MMBtu gas),99.0,103.0,0.013859995648919599,LR per doubling
+vanatta_pbr,smr,overall (first scored -> last),6.0,103.0,0.02164047984209483,LR per doubling
+vanatta_vhtr,smr,FOAK premium,1.0,6.0,1.0878585352269563,ratio

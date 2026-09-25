@@ -1,0 +1,20 @@
+kind,name,result,detail
+gate,G0,PASS,"ported engine reproduces mc_perdraw.npz (6 schedules x 2 techs, rtol 1e-9)"
+gate,G0b,PASS,"closed form at any year == full engine, worst diff 0.0e+00"
+gate,G1,PASS,8 text anchors reproduced by the digitized series
+gate,G1b,PASS,40 anchors reproduced by the 09-08 digitized series
+kill,K5,CITE-ONLY,"21 studies listed in c08, none plotted or scored"
+kill,K3,OUTSIDE-SAMPLED-SPACE,aj_conservative/large/R1/dated: no feasible world; nearest miss $150 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,liftoff_ap1000/large/R2/2050: no feasible world; nearest miss $481 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,liftoff_ap1000/large/R2/2030: no feasible world; nearest miss $481 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,mit_ap1000_23gw/large/R1/dated: no feasible world; nearest miss $89 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,mit_ap1000_23gw/large/R2/dated: no feasible world; nearest miss $759 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,ss_lmbwr/large/R1/2030: no feasible world; nearest miss $773 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,ss_lmbwr/large/R2/2030: no feasible world; nearest miss $340 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,ss_lpsr/large/R1/2030: no feasible world; nearest miss $249 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,aj_advanced/smr/R1/dated: no feasible world; nearest miss $218 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,aj_conservative/smr/R1/dated: no feasible world; nearest miss $155 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,inl_pathways_A/smr/R1/2050: no feasible world; nearest miss $151 of anchor
+kill,K3,OUTSIDE-SAMPLED-SPACE,inl_pathways_A/smr/R1/2030: no feasible world; nearest miss $151 of anchor
+gate,G2,PASS,AJ feasible sets + endpoint shares reproduce mc/exports/atb exactly
+gate,G3,PASS,1208 full-engine checks inside band

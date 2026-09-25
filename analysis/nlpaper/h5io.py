@@ -80,6 +80,39 @@ def read_key(h5path, key: str, f=None) -> pd.DataFrame:
         return _group_to_frame(fh[key])
 
 
+def _read_prefiltered(f, key: str, tech_filter: str) -> pd.DataFrame:
+    """``read_key`` followed by the spec's ``tech_filter``, decoding only the kept rows.
+
+    Same rows, order, values and dtypes as ``read_key(...)`` filtered with
+    ``str.fullmatch`` (the index is reset); it only avoids decoding the byte
+    strings of rows the filter drops (``reqt_price`` has 1.2 million rows).
+    """
+    import re
+
+    import numpy as np
+
+    g = f[key]
+    cols = [c.decode() for c in g["columns"][:]]
+    col, rx = (tech_filter.split("=", 1) if "=" in tech_filter else ("i", tech_filter))
+    if col not in cols:
+        raise KeyError(f"tech_filter column {col!r} not in {cols}")
+    raw = g[col][:]
+    codes, uniq = pd.factorize(raw)
+    pat = re.compile(rx)
+    ok = np.array([pat.fullmatch(u.decode() if isinstance(u, bytes) else str(u)) is not None
+                   for u in uniq], dtype=bool)
+    mask = ok[codes]
+    data = {}
+    for c in cols:
+        arr = (raw if c == col else g[c][:])[mask]
+        data[c] = arr.astype(str) if arr.dtype.kind == "S" else arr
+    df = pd.DataFrame(data)[cols]
+    for c in ("t", "allt"):
+        if c in df.columns:
+            df[c] = df[c].astype(int)
+    return df
+
+
 def keys(h5path) -> list[str]:
     """Sorted group names of one ``outputs.h5`` file."""
     import h5py
@@ -166,7 +199,13 @@ def _apply(df: pd.DataFrame, row) -> pd.DataFrame:
     tech_filter : blank, or a regex matched in full against the tech column
                   ``i``; ``col=regex`` targets another column (e.g. ``*.1=nuclear.*``).
     aggregate_to: blank (none); ``national`` = sum ``Value`` over the region
-                  column ``r``; ``sum:<col>[;<col>...]`` = sum over the named columns.
+                  column ``r``; ``sum:<col>[;<col>...]`` = sum over the named columns;
+                  ``mean:<col>[;<col>...]`` = mean of ``Value`` over the named
+                  columns (mean of the rows present: ReEDS drops zero rows);
+                  ``national_except:<regex>`` = rows whose ``i`` matches the regex in
+                  full keep every dimension, all other rows are summed over ``r``
+                  and carry ``r = "national"`` (so a sum over ``r`` of the extract
+                  still gives the national total of every technology).
     dims_kept   : blank (all), or the dimension columns to keep; ``Value`` is
                   summed over every dropped dimension.
     """
@@ -177,13 +216,32 @@ def _apply(df: pd.DataFrame, row) -> pd.DataFrame:
             raise KeyError(f"tech_filter column {col!r} not in {list(df.columns)}")
         df = df[df[col].astype(str).str.fullmatch(rx)]
     agg = str(row["aggregate_to"]).strip()
+    if agg.startswith("national_except:"):
+        rx = agg[len("national_except:"):]
+        if "i" not in df.columns or "r" not in df.columns:
+            raise KeyError(f"national_except needs columns i and r, got {list(df.columns)}")
+        hit = df["i"].astype(str).str.fullmatch(rx)
+        rest = _apply(df[~hit], {**dict(row), "tech_filter": "", "aggregate_to": "national"})
+        rest.insert(list(df.columns).index("r"), "r", "national")
+        keep_rows = _apply(df[hit], {**dict(row), "tech_filter": "", "aggregate_to": ""})
+        return pd.concat([keep_rows, rest[keep_rows.columns]], ignore_index=True)
+    if agg.startswith("mean:"):
+        over = _split(agg[5:])
+        dims = [c for c in df.columns if c != "Value"]
+        unknown = set(over) - set(dims)
+        if unknown:
+            raise KeyError(f"mean over {sorted(unknown)} not in {dims}")
+        keep = [c for c in dims if c not in over]
+        df = df.groupby(keep, sort=True, dropna=False, as_index=False)["Value"].mean()
+        agg = ""
     drop = []
     if agg == "national":
         drop = ["r"]
     elif agg.startswith("sum:"):
         drop = _split(agg[4:])
     elif agg:
-        raise ValueError(f"unknown aggregate_to {agg!r} (blank | national | sum:<cols>)")
+        raise ValueError(f"unknown aggregate_to {agg!r} (blank | national | sum:<cols> | "
+                         "mean:<cols> | national_except:<regex>)")
     kept = _split(row["dims_kept"])
     dims = [c for c in df.columns if c != "Value"]
     if kept:
@@ -210,8 +268,9 @@ def extract(spec: pd.DataFrame, batches=None, out=None, overwrite: bool = False,
     (the two unreturned batch-3 runs) and missing groups (``nuclear_cap_price``
     in the CO2-cap runs) are recorded, not fatal. ``out/manifest.csv`` gets one
     row per written file: batch, key, n_cases, n_missing, n_rows, bytes,
-    spec_hash. With overwrite=False, a (batch, key) whose parquet exists and
-    whose manifest hash matches the spec is skipped.
+    spec_hash, pilot_cases (the pilot runs included, ';'-joined). With
+    overwrite=False, a (batch, key) whose parquet exists and whose manifest
+    hash matches the spec is skipped.
     """
     import h5py
 
@@ -224,7 +283,8 @@ def extract(spec: pd.DataFrame, batches=None, out=None, overwrite: bool = False,
 
     man_path = out / "manifest.csv"
     manifest = pd.read_csv(man_path) if man_path.exists() else pd.DataFrame(
-        columns=["batch", "key", "n_cases", "n_missing", "n_rows", "bytes", "spec_hash"])
+        columns=["batch", "key", "n_cases", "n_missing", "n_rows", "bytes", "spec_hash",
+                 "pilot_cases"])
     done = {(r.batch, r.key): r.spec_hash for r in manifest.itertuples()}
 
     new_rows = []
@@ -250,12 +310,15 @@ def extract(spec: pd.DataFrame, batches=None, out=None, overwrite: bool = False,
                 continue
             with h5py.File(path, "r") as f:
                 for r in todo:
-                    try:
-                        df = read_key(path, r["key"], f=f)
-                    except KeyError:
+                    if r["key"] not in f:
                         missing[r["key"]].append(c)
                         continue
-                    df = _apply(df, r)
+                    tf = str(r["tech_filter"]).strip()
+                    if tf:   # decode only the rows the filter keeps (same result)
+                        df = _read_prefiltered(f, r["key"], tf)
+                        df = _apply(df, {**dict(r), "tech_filter": ""})
+                    else:
+                        df = _apply(read_key(path, r["key"], f=f), r)
                     for yc in ("t", "allt"):   # int64 on every platform (np.int_ is
                         if yc in df.columns:   # int32 on Windows with numpy 1.x)
                             df[yc] = df[yc].astype("int64")
@@ -273,7 +336,9 @@ def extract(spec: pd.DataFrame, batches=None, out=None, overwrite: bool = False,
             n_cases = df["case"].nunique()
             new_rows.append(dict(batch=b, key=k, n_cases=n_cases, n_missing=len(missing[k]),
                                  n_rows=len(df), bytes=dst.stat().st_size,
-                                 spec_hash=spec_hash(r)))
+                                 spec_hash=spec_hash(r),
+                                 pilot_cases=";".join(c for c in df["case"].unique()
+                                                      if c in PILOTS.get(b, []))))
             if verbose:
                 miss = f"; missing {len(missing[k])}: {missing[k][:3]}" if missing[k] else ""
                 print(f"{b}/{k}: {n_cases} cases, {len(df):,} rows, "

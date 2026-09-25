@@ -1,0 +1,7 @@
+tech,scenario,n_feasible_mine,n_feasible_sibling,set_identical,share_grid_mine,share_grid_sibling,share_support_mine,share_support_sibling,twosided_mine,twosided_sibling,endpoint_shares_match
+large,conservative,403,403,True,0.2784,0.2784,0.057,0.057,0.0247,0.0247,True
+large,moderate,41190,41190,True,0.2754,0.2754,0.0189,0.0189,0.0149,0.0149,True
+large,advanced,19789,19789,True,0.2769,0.2769,0.0011,0.0011,0.0011,0.0011,True
+smr,conservative,4621,4621,True,0.4559,0.4559,0.1003,0.1003,0.0396,0.0396,True
+smr,moderate,3091,3091,True,0.4805,0.4805,0.1137,0.1137,0.0546,0.0546,True
+smr,advanced,110,110,True,0.5846,0.5846,0.2744,0.2744,0.0986,0.0986,True

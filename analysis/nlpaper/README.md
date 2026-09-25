@@ -53,11 +53,11 @@ the archive (`<batch>/<prefix><case>_outputs.h5`; prefix `test1_` for smr100, `s
 writes `results/extracts/<batch>/<key>.parquet` (pyarrow, zstd) plus `manifest.csv`. Every later
 notebook calls `load(batch, key)`; `available(batch)` lists the extracted keys. Runs that lack a
 key (the batch-3 CO2-cap runs have no `nuclear_cap_price`) and runs that never returned are
-recorded as missing, not fatal.
+recorded as missing, not fatal. The extracts manifest also records `pilot_cases`, the smr100 pilot runs included in an extract.
 
 `data/extract_spec.csv` has one row per extracted key. `batches` is a semicolon list or `all`.
 `tech_filter` is blank or a regex matched in full against the tech column `i` (`col=regex` targets
-another column). `aggregate_to` is blank, `national` (sum over region `r`) or `sum:<col>;<col>`.
+another column). `aggregate_to` is blank, `national` (sum over region `r`), `sum:<col>;<col>`, `mean:<col>;<col>` (mean of the rows present) or `national_except:<regex>` (rows whose `i` matches keep every dimension; all other rows are summed over `r` and carry `r = "national"`).
 `dims_kept` is blank or a semicolon list of dimensions to keep (Value is summed over the others).
 Three example rows:
 

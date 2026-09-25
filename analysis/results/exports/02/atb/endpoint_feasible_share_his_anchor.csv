@@ -1,0 +1,7 @@
+tech,scenario,share_support_his,share_support_tiny_his,share_support_full_his,share_support_ours
+large,conservative,0.3053,0.6106,0.0,0.057
+large,moderate,0.2407,0.4814,0.0,0.0189
+large,advanced,0.1471,0.2942,0.0,0.0011
+smr,conservative,0.3656,0.4771,0.2541,0.1003
+smr,moderate,0.3364,0.4244,0.2484,0.1137
+smr,advanced,0.4059,0.4818,0.3301,0.2744

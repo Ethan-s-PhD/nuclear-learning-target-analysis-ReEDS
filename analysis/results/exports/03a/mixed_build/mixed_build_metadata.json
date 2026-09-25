@@ -1,0 +1,29 @@
+{
+  "notebook": "03a_npv_and_mixed_build.ipynb (Section B; port of mixed_build_optimizer.ipynb)",
+  "generated_utc": "2026-09-25T08:53:36+00:00",
+  "fork_git_head": "d7005f40b5dff1dad9cf0327db90cddf5a7b011c",
+  "master_seed": 20260715,
+  "stream_prefix": "mixopt/",
+  "draw_design": "independent per-tech (lr, boak) pairs, rejection-conditioned on boak_smr > boak_large and lr_smr > lr_large",
+  "switches": {
+    "X_SPILL_MAX": 0.3,
+    "HIST_CROSS_TECH": false,
+    "COPULA_SET": "moderate",
+    "N_DRAWS_OPT": 10000,
+    "EPS_FLAG": 0.005,
+    "AUDIT_FRAC": 0.03,
+    "TOL_WIN": 0.001,
+    "REP_SCHED": "McKinsey GEP 2025"
+  },
+  "headline": {
+    "total_draws": 60000,
+    "total_mixed_wins": 10,
+    "win_fraction": 0.00016666666666666666,
+    "closest_margin": -0.005085963315268005
+  },
+  "exports": {
+    "verdict_by_schedule.csv": "40f82d033263da26",
+    "winning_draws.csv": "8b92eaa1584cdc55",
+    "xzero_verdict.csv": "b8626ccb8b021edd"
+  }
+}

@@ -1,0 +1,400 @@
+schedule,draw,direction,U0,U1,conv_full,m_pct_capex,m_pct_npv
+EIA 2026 AEO high,636,large->smr,0.1177,0.5064,0,-0.4156,0.1247
+EIA 2026 AEO high,795,large->smr,0.3225,0.563,0,-0.3291,0.1104
+EIA 2026 AEO high,854,large->smr,0.4038,0.3981,1,-0.3435,0.3654
+EIA 2026 AEO high,1090,large->smr,0.1766,0.5188,0,-0.0604,0.3752
+EIA 2026 AEO high,1285,large->smr,0.1487,0.538,0,-0.3771,0.1
+EIA 2026 AEO high,1415,large->smr,0.2361,0.4384,0,-0.6843,0.0617
+EIA 2026 AEO high,1555,large->smr,0.179,0.5704,0,-0.1486,0.2122
+EIA 2026 AEO high,1724,large->smr,0.0716,0.5427,0,-0.3198,0.1226
+EIA 2026 AEO high,1734,large->smr,0.1614,0.6277,0,-0.1788,0.0912
+EIA 2026 AEO high,2517,large->smr,0.258,0.5161,0,-0.3472,0.1689
+EIA 2026 AEO high,2828,large->smr,0.2692,0.5111,0,-0.4757,0.0997
+EIA 2026 AEO high,2859,large->smr,0.1354,0.7127,1,-0.1041,0.0284
+EIA 2026 AEO high,3409,large->smr,0.1031,0.6,1,-0.1235,0.1761
+EIA 2026 AEO high,3612,large->smr,0.2175,0.5753,0,-0.0533,0.2826
+EIA 2026 AEO high,3674,large->smr,0.5027,0.7142,1,-0.1306,0.0103
+EIA 2026 AEO high,3796,large->smr,0.1064,0.4102,0,-0.3864,0.3126
+EIA 2026 AEO high,4025,large->smr,0.0509,0.5399,1,-0.0753,0.3047
+EIA 2026 AEO high,4250,large->smr,0.0723,0.3586,1,-0.1791,0.5363
+EIA 2026 AEO high,4255,large->smr,0.2149,0.4958,0,-0.2003,0.3121
+EIA 2026 AEO high,4291,large->smr,0.076,0.4986,0,-0.1302,0.3388
+EIA 2026 AEO high,4354,large->smr,0.3457,0.7236,0,-0.0381,0.0661
+EIA 2026 AEO high,4412,large->smr,0.0471,0.381,0,-0.2791,0.4298
+EIA 2026 AEO high,4465,large->smr,0.1172,0.4987,0,-0.0488,0.4001
+EIA 2026 AEO high,4723,large->smr,0.1591,0.648,0,-0.1003,0.1256
+EIA 2026 AEO high,4937,large->smr,0.0254,0.5755,1,-0.2104,0.1477
+EIA 2026 AEO high,5351,large->smr,0.0945,0.3426,1,-0.686,0.2102
+EIA 2026 AEO high,5701,large->smr,0.1698,0.3261,1,-0.5211,0.3737
+EIA 2026 AEO high,5746,large->smr,0.1352,0.5547,0,-0.4418,0.0251
+EIA 2026 AEO high,5758,large->smr,0.0858,0.575,0,-0.3222,0.0682
+EIA 2026 AEO high,5873,large->smr,0.3326,0.4857,0,-0.4124,0.1721
+EIA 2026 AEO high,6028,large->smr,0.3597,0.669,0,-0.192,0.0363
+EIA 2026 AEO high,6841,large->smr,0.2904,0.6302,0,-0.218,0.0677
+EIA 2026 AEO high,7171,large->smr,0.2647,0.6735,0,-0.0025,0.1599
+EIA 2026 AEO high,7245,large->smr,0.0814,0.5409,0,-0.0104,0.3494
+EIA 2026 AEO high,7760,large->smr,0.0294,0.5053,0,-0.4204,0.1227
+EIA 2026 AEO high,7776,large->smr,0.1227,0.6037,0,-0.3001,0.0342
+EIA 2026 AEO high,7787,large->smr,0.0076,0.2844,0,-0.0145,0.8444
+EIA 2026 AEO high,7830,large->smr,0.5937,0.58,1,-0.0516,0.2644
+EIA 2026 AEO high,8349,large->smr,0.2514,0.5569,0,-0.4135,0.0373
+EIA 2026 AEO high,8419,large->smr,0.3873,0.737,0,-0.0191,0.0605
+EIA 2026 AEO high,8434,large->smr,0.0525,0.6457,1,-0.0412,0.172
+EIA 2026 AEO high,8582,large->smr,0.0081,0.4609,1,-0.343,0.2348
+EIA 2026 AEO high,8715,large->smr,0.4082,0.5677,0,-0.3158,0.1085
+EIA 2026 AEO high,8797,large->smr,0.0202,0.43,1,-0.1786,0.4107
+EIA 2026 AEO high,8830,large->smr,0.0829,0.5692,1,-0.0115,0.3088
+EIA 2026 AEO high,9113,large->smr,0.1575,0.5647,0,-0.3414,0.0792
+EIA 2026 AEO high,9305,large->smr,0.234,0.5717,0,-0.1717,0.194
+EIA 2026 AEO high,9479,large->smr,0.0438,0.6647,0,-0.1717,0.0395
+EIA 2026 AEO high,9493,large->smr,0.0534,0.5411,1,-0.0918,0.2924
+EIA 2026 AEO high,9606,large->smr,0.1873,0.4624,0,-0.6674,0.041
+EIA 2026 AEO high,95,smr->large,0.8244,0.9565,1,0.2206,-0.0437
+EIA 2026 AEO high,117,smr->large,0.4635,0.9055,0,0.0442,-0.1133
+EIA 2026 AEO high,276,smr->large,0.5376,0.9193,0,0.1265,-0.0802
+EIA 2026 AEO high,559,smr->large,0.5582,0.9032,0,0.1027,-0.0724
+EIA 2026 AEO high,979,smr->large,0.5123,0.9642,0,0.2064,-0.0632
+EIA 2026 AEO high,1478,smr->large,0.3409,0.9849,1,0.0175,-0.2174
+EIA 2026 AEO high,2163,smr->large,0.191,0.8542,1,0.102,-0.0019
+EIA 2026 AEO high,2177,smr->large,0.2901,0.9362,1,0.0091,-0.1683
+EIA 2026 AEO high,2221,smr->large,0.271,0.8863,1,0.136,-0.0152
+EIA 2026 AEO high,2389,smr->large,0.0889,0.8784,0,0.011,-0.0962
+EIA 2026 AEO high,2730,smr->large,0.2227,0.9724,0,0.1733,-0.08
+EIA 2026 AEO high,4664,smr->large,0.1861,0.9868,1,0.2137,-0.0752
+EIA 2026 AEO high,5439,smr->large,0.5656,0.897,0,0.1052,-0.0625
+EIA 2026 AEO high,5726,smr->large,0.4292,0.8843,0,0.0776,-0.0673
+EIA 2026 AEO high,6317,smr->large,0.3627,0.8606,0,0.0955,-0.0214
+EIA 2026 AEO high,6742,smr->large,0.4895,0.9626,1,0.0686,-0.1692
+EIA 2026 AEO high,6906,smr->large,0.1929,0.8534,0,0.0599,-0.0317
+EIA 2026 AEO high,7762,smr->large,0.1965,0.815,1,0.0059,-0.0256
+EIA 2026 AEO high,7803,smr->large,0.4298,0.9119,0,0.0098,-0.1497
+EIA 2026 AEO high,7905,smr->large,0.2864,0.9655,1,0.2166,-0.0457
+EIA 2026 AEO high,8029,smr->large,0.633,0.8707,0,0.0178,-0.0978
+EIA 2026 AEO high,8414,smr->large,0.5014,0.9061,1,0.0622,-0.0996
+EIA 2026 AEO high,8673,smr->large,0.4026,0.9721,1,0.1639,-0.093
+EIA 2026 AEO high,9239,smr->large,0.2874,0.8565,1,0.0486,-0.0474
+EIA 2026 AEO high,9679,smr->large,0.2739,0.9599,0,0.2515,-0.0116
+EIA 2026 AEO high,9905,smr->large,0.6915,0.9724,0,0.0019,-0.2458
+EIA 2026 AEO high,9969,smr->large,0.3136,0.9956,1,0.2318,-0.0678
+Abou-Jaoude mod,489,large->smr,0.1687,0.5685,1,-0.0776,0.2495
+Abou-Jaoude mod,609,large->smr,0.0766,0.4891,0,-0.4539,0.1346
+Abou-Jaoude mod,681,large->smr,0.1661,0.6396,1,-0.0641,0.1539
+Abou-Jaoude mod,876,large->smr,0.1094,0.5479,0,-0.1689,0.2353
+Abou-Jaoude mod,896,large->smr,0.1661,0.7519,0,-0.0188,0.0357
+Abou-Jaoude mod,1197,large->smr,0.0633,0.4749,0,-0.4836,0.1422
+Abou-Jaoude mod,1362,large->smr,0.3164,0.6117,0,-0.1429,0.1734
+Abou-Jaoude mod,1625,large->smr,0.0044,0.289,0,-0.2477,0.6809
+Abou-Jaoude mod,1755,large->smr,0.3789,0.4474,1,-0.1585,0.4204
+Abou-Jaoude mod,1805,large->smr,0.2368,0.6045,0,-0.1318,0.1764
+Abou-Jaoude mod,1857,large->smr,0.1381,0.4288,0,-0.5944,0.1502
+Abou-Jaoude mod,2304,large->smr,0.0423,0.4397,0,-0.5244,0.1598
+Abou-Jaoude mod,2736,large->smr,0.1791,0.306,1,-0.0391,0.7754
+Abou-Jaoude mod,2807,large->smr,0.1668,0.6257,0,-0.083,0.1768
+Abou-Jaoude mod,2903,large->smr,0.3106,0.6355,0,-0.2687,0.0335
+Abou-Jaoude mod,3006,large->smr,0.014,0.4459,0,-0.327,0.2954
+Abou-Jaoude mod,3059,large->smr,0.0149,0.5072,1,-0.4637,0.0717
+Abou-Jaoude mod,3190,large->smr,0.0751,0.4938,0,-0.1304,0.3614
+Abou-Jaoude mod,3346,large->smr,0.1099,0.4044,0,-0.6088,0.1856
+Abou-Jaoude mod,3408,large->smr,0.0607,0.5043,0,-0.559,0.0173
+Abou-Jaoude mod,3802,large->smr,0.107,0.6035,0,-0.1307,0.1626
+Abou-Jaoude mod,4149,large->smr,0.121,0.5758,0,-0.1427,0.2088
+Abou-Jaoude mod,4278,large->smr,0.0589,0.4768,1,-0.3766,0.1667
+Abou-Jaoude mod,4591,large->smr,0.0264,0.7147,1,-0.106,0.0174
+Abou-Jaoude mod,4969,large->smr,0.0806,0.5117,0,-0.526,0.0349
+Abou-Jaoude mod,5281,large->smr,0.3541,0.5897,0,-0.1222,0.2295
+Abou-Jaoude mod,5294,large->smr,0.235,0.5265,0,-0.0135,0.4142
+Abou-Jaoude mod,5306,large->smr,0.1782,0.4644,0,-0.4958,0.181
+Abou-Jaoude mod,5364,large->smr,0.2649,0.6091,0,-0.0671,0.2251
+Abou-Jaoude mod,5931,large->smr,0.1452,0.5639,0,-0.012,0.3376
+Abou-Jaoude mod,6195,large->smr,0.2857,0.5829,0,-0.2146,0.1674
+Abou-Jaoude mod,6330,large->smr,0.1265,0.4177,0,-0.2981,0.3864
+Abou-Jaoude mod,6520,large->smr,0.1033,0.4838,0,-0.3489,0.2331
+Abou-Jaoude mod,6581,large->smr,0.0506,0.5013,0,-0.4081,0.1255
+Abou-Jaoude mod,6747,large->smr,0.1791,0.5645,0,-0.027,0.3272
+Abou-Jaoude mod,7221,large->smr,0.158,0.3577,1,-0.8137,0.0966
+Abou-Jaoude mod,7361,large->smr,0.0841,0.4645,1,-0.1906,0.3287
+Abou-Jaoude mod,7433,large->smr,0.0134,0.4764,1,-0.2093,0.2918
+Abou-Jaoude mod,7592,large->smr,0.0516,0.5104,0,-0.3197,0.1858
+Abou-Jaoude mod,7611,large->smr,0.147,0.581,0,-0.1381,0.2046
+Abou-Jaoude mod,8316,large->smr,0.1063,0.375,0,-0.457,0.3747
+Abou-Jaoude mod,8546,large->smr,0.1827,0.7111,0,-0.0995,0.0379
+Abou-Jaoude mod,9233,large->smr,0.1098,0.5365,1,-0.3943,0.0859
+Abou-Jaoude mod,9254,large->smr,0.4097,0.6979,0,-0.0037,0.1298
+Abou-Jaoude mod,534,smr->large,0.4534,0.9588,0,0.1352,-0.153
+Abou-Jaoude mod,652,smr->large,0.2294,0.8616,0,0.0513,-0.0652
+Abou-Jaoude mod,935,smr->large,0.0531,0.8569,1,0.0231,-0.0719
+Abou-Jaoude mod,943,smr->large,0.2242,0.8497,1,0.0303,-0.0586
+Abou-Jaoude mod,1000,smr->large,0.3489,0.9342,0,0.0544,-0.1561
+Abou-Jaoude mod,1210,smr->large,0.1268,0.9418,1,0.2265,-0.0218
+Abou-Jaoude mod,1445,smr->large,0.5436,0.929,1,0.0621,-0.1309
+Abou-Jaoude mod,2689,smr->large,0.4467,0.9116,0,0.2046,-0.0336
+Abou-Jaoude mod,3148,smr->large,0.3881,0.9311,0,0.0748,-0.1503
+Abou-Jaoude mod,3269,smr->large,0.0944,0.8904,1,0.1089,-0.0492
+Abou-Jaoude mod,3364,smr->large,0.2103,0.8268,1,0.0379,-0.0236
+Abou-Jaoude mod,5400,smr->large,0.4415,0.889,1,0.1182,-0.0438
+Abou-Jaoude mod,5639,smr->large,0.3527,0.9497,1,0.1514,-0.0852
+Abou-Jaoude mod,5685,smr->large,0.2904,0.9943,1,0.0462,-0.2339
+Abou-Jaoude mod,5974,smr->large,0.1881,0.8589,0,0.0153,-0.083
+Abou-Jaoude mod,6897,smr->large,0.4428,0.862,0,0.0181,-0.0933
+Abou-Jaoude mod,7339,smr->large,0.2725,0.874,0,0.0973,-0.0431
+Abou-Jaoude mod,8152,smr->large,0.3588,0.9843,0,0.0104,-0.2494
+Abou-Jaoude mod,8460,smr->large,0.1553,0.9039,1,0.048,-0.1144
+Abou-Jaoude mod,8559,smr->large,0.1415,0.9146,1,0.0685,-0.113
+Abou-Jaoude mod,8569,smr->large,0.3168,0.8601,0,0.1195,-0.0149
+Abou-Jaoude mod,8832,smr->large,0.1071,0.9309,1,0.0496,-0.1423
+Abou-Jaoude mod,9783,smr->large,0.1769,0.8389,1,0.0579,-0.0222
+Abou-Jaoude mod,9899,smr->large,0.6456,0.8383,1,0.0268,-0.0469
+IAEA high,27,large->smr,0.205,0.7376,0,-0.0668,0.0318
+IAEA high,728,large->smr,0.2015,0.6658,0,-0.0823,0.1303
+IAEA high,790,large->smr,0.1069,0.5227,0,-0.2798,0.2115
+IAEA high,838,large->smr,0.0364,0.3541,1,-0.532,0.3154
+IAEA high,849,large->smr,0.023,0.3515,0,-0.0438,0.7255
+IAEA high,943,large->smr,0.0104,0.391,0,-0.5078,0.277
+IAEA high,1006,large->smr,0.2294,0.5429,1,-0.2511,0.1836
+IAEA high,1310,large->smr,0.0607,0.4846,0,-0.0542,0.4417
+IAEA high,1461,large->smr,0.114,0.58,0,-0.2141,0.1591
+IAEA high,1530,large->smr,0.0695,0.4047,0,-0.9087,0.0087
+IAEA high,1534,large->smr,0.1633,0.6735,1,-0.0773,0.1023
+IAEA high,1553,large->smr,0.0369,0.3709,0,-0.5729,0.299
+IAEA high,1654,large->smr,0.0313,0.3993,0,-0.8489,0.0303
+IAEA high,1813,large->smr,0.2294,0.5424,0,-0.023,0.3757
+IAEA high,1987,large->smr,0.192,0.5339,1,-0.2743,0.1805
+IAEA high,2347,large->smr,0.0945,0.6873,0,-0.187,0.0103
+IAEA high,2762,large->smr,0.0513,0.4083,0,-0.0943,0.5509
+IAEA high,2888,large->smr,0.0651,0.6125,0,-0.2891,0.0549
+IAEA high,2993,large->smr,0.0873,0.4528,0,-0.1141,0.4688
+IAEA high,3092,large->smr,0.1454,0.5108,1,-0.1895,0.269
+IAEA high,3364,large->smr,0.2673,0.5808,0,-0.0805,0.2801
+IAEA high,3523,large->smr,0.1907,0.5389,0,-0.544,0.0088
+IAEA high,4055,large->smr,0.1531,0.4532,0,-0.53,0.1835
+IAEA high,4172,large->smr,0.0091,0.3704,0,-0.658,0.205
+IAEA high,4427,large->smr,0.0768,0.6704,1,-0.0504,0.1335
+IAEA high,4473,large->smr,0.0878,0.5014,0,-0.5977,0.0203
+IAEA high,4626,large->smr,0.1311,0.4202,0,-0.2226,0.4442
+IAEA high,4680,large->smr,0.2477,0.6178,0,-0.3165,0.0357
+IAEA high,4805,large->smr,0.1911,0.453,0,-0.1358,0.4856
+IAEA high,5214,large->smr,0.2648,0.6015,0,-0.1312,0.1988
+IAEA high,5617,large->smr,0.0316,0.4173,0,-0.7932,0.0304
+IAEA high,5656,large->smr,0.0823,0.4539,0,-0.0825,0.4897
+IAEA high,6291,large->smr,0.1253,0.5979,0,-0.2062,0.1431
+IAEA high,6446,large->smr,0.0777,0.5805,0,-0.3856,0.0341
+IAEA high,6593,large->smr,0.127,0.6343,0,-0.1526,0.1103
+IAEA high,6664,large->smr,0.267,0.559,0,-0.0343,0.36
+IAEA high,7640,large->smr,0.0518,0.4209,0,-0.4525,0.2781
+IAEA high,7674,large->smr,0.0388,0.4204,1,-0.503,0.1923
+IAEA high,7921,large->smr,0.1835,0.4494,0,-0.4366,0.2623
+IAEA high,7955,large->smr,0.1943,0.6447,0,-0.1853,0.0897
+IAEA high,8881,large->smr,0.1685,0.4144,0,-0.3725,0.3717
+IAEA high,9205,large->smr,0.1998,0.5985,1,-0.2897,0.074
+IAEA high,9443,large->smr,0.2398,0.7279,0,-0.0083,0.0895
+IAEA high,9741,large->smr,0.0088,0.4408,0,-0.2427,0.3655
+IAEA high,9849,large->smr,0.1045,0.6177,0,-0.1917,0.122
+IAEA high,9867,large->smr,0.1331,0.5758,0,-0.2939,0.1121
+IAEA high,9894,large->smr,0.0341,0.3884,0,-0.2343,0.4893
+IAEA high,174,smr->large,0.3099,0.9776,0,0.1231,-0.161
+IAEA high,1275,smr->large,0.4809,0.9499,0,0.0404,-0.2169
+IAEA high,1402,smr->large,0.3178,0.9046,0,0.1751,-0.0364
+IAEA high,2464,smr->large,0.4128,0.9274,0,0.2383,-0.027
+IAEA high,2697,smr->large,0.2525,0.9429,0,0.0098,-0.1934
+IAEA high,3598,smr->large,0.3054,0.8889,0,0.0043,-0.137
+IAEA high,3716,smr->large,0.0843,0.9789,1,0.2134,-0.0725
+IAEA high,3934,smr->large,0.0159,0.811,1,0.0056,-0.0209
+IAEA high,4164,smr->large,0.1453,0.9211,1,0.015,-0.1584
+IAEA high,4387,smr->large,0.7858,0.962,1,0.0711,-0.176
+IAEA high,4660,smr->large,0.2722,0.9451,0,0.2235,-0.0526
+IAEA high,5768,smr->large,0.0894,0.9613,1,0.2668,-0.0074
+IAEA high,6116,smr->large,0.2806,0.8705,0,0.1562,-0.0047
+IAEA high,6137,smr->large,0.4215,0.9978,0,0.2944,-0.0652
+IAEA high,6846,smr->large,0.1723,0.8048,0,0.0106,-0.0097
+IAEA high,7037,smr->large,0.6361,0.999,1,0.1636,-0.1448
+IAEA high,7967,smr->large,0.5455,0.9929,0,0.1213,-0.1996
+IAEA high,8118,smr->large,0.3998,0.8852,0,0.145,-0.0287
+McKinsey GEP 2025,55,large->smr,0.3896,0.7135,1,-0.0167,0.0978
+McKinsey GEP 2025,151,large->smr,0.1402,0.5281,0,-0.3265,0.1942
+McKinsey GEP 2025,206,large->smr,0.0768,0.3286,0,-0.084,0.7414
+McKinsey GEP 2025,225,large->smr,0.1668,0.4855,0,-0.3772,0.2597
+McKinsey GEP 2025,676,large->smr,0.18,0.4637,0,-0.256,0.3709
+McKinsey GEP 2025,751,large->smr,0.1551,0.4785,0,-0.3247,0.2798
+McKinsey GEP 2025,779,large->smr,0.2292,0.4141,1,-0.3819,0.338
+McKinsey GEP 2025,1478,large->smr,0.0486,0.3213,1,-0.3614,0.5203
+McKinsey GEP 2025,2208,large->smr,0.1776,0.397,1,-0.2541,0.4569
+McKinsey GEP 2025,2293,large->smr,0.0476,0.3172,0,-0.7843,0.2407
+McKinsey GEP 2025,2414,large->smr,0.0956,0.3816,0,-0.763,0.1713
+McKinsey GEP 2025,2473,large->smr,0.1075,0.3506,0,-0.0794,0.7307
+McKinsey GEP 2025,2837,large->smr,0.0953,0.4947,0,-0.2997,0.2712
+McKinsey GEP 2025,2874,large->smr,0.242,0.4229,1,-0.5882,0.1521
+McKinsey GEP 2025,3067,large->smr,0.2743,0.5553,1,-0.0783,0.2921
+McKinsey GEP 2025,3164,large->smr,0.1231,0.3651,0,-0.6631,0.2711
+McKinsey GEP 2025,3439,large->smr,0.2002,0.4979,0,-0.357,0.2432
+McKinsey GEP 2025,3689,large->smr,0.077,0.385,1,-0.0799,0.6031
+McKinsey GEP 2025,3744,large->smr,0.0303,0.3963,0,-0.7062,0.1407
+McKinsey GEP 2025,3774,large->smr,0.042,0.7686,1,-0.0154,0.0194
+McKinsey GEP 2025,3992,large->smr,0.038,0.5208,0,-0.1847,0.2718
+McKinsey GEP 2025,4434,large->smr,0.2531,0.6485,0,-0.1019,0.1603
+McKinsey GEP 2025,4885,large->smr,0.1665,0.3785,1,-0.7803,0.0947
+McKinsey GEP 2025,5042,large->smr,0.1498,0.5666,0,-0.4257,0.0344
+McKinsey GEP 2025,5543,large->smr,0.079,0.3819,0,-0.3782,0.434
+McKinsey GEP 2025,5742,large->smr,0.0256,0.3574,0,-1.0109,0.0096
+McKinsey GEP 2025,5764,large->smr,0.1455,0.3073,1,-0.0457,0.7725
+McKinsey GEP 2025,6007,large->smr,0.074,0.4622,0,-0.2903,0.3051
+McKinsey GEP 2025,6153,large->smr,0.1022,0.5197,1,-0.0157,0.4082
+McKinsey GEP 2025,6412,large->smr,0.0301,0.4846,1,-0.0507,0.4144
+McKinsey GEP 2025,6480,large->smr,0.1355,0.6272,0,-0.1406,0.1506
+McKinsey GEP 2025,6735,large->smr,0.1595,0.416,0,-0.515,0.2789
+McKinsey GEP 2025,6757,large->smr,0.1174,0.3885,0,-0.8894,0.0579
+McKinsey GEP 2025,6911,large->smr,0.0366,0.6567,1,-0.2232,0.0263
+McKinsey GEP 2025,7232,large->smr,0.0328,0.5018,1,-0.4872,0.0586
+McKinsey GEP 2025,7463,large->smr,0.121,0.4829,0,-0.1466,0.3921
+McKinsey GEP 2025,7483,large->smr,0.1513,0.6312,1,-0.08,0.1715
+McKinsey GEP 2025,7547,large->smr,0.0801,0.3338,1,-0.4767,0.4254
+McKinsey GEP 2025,7637,large->smr,0.117,0.4084,0,-0.8222,0.0519
+McKinsey GEP 2025,7934,large->smr,0.0867,0.7326,1,-0.0507,0.0462
+McKinsey GEP 2025,8128,large->smr,0.2109,0.576,1,-0.0054,0.314
+McKinsey GEP 2025,8224,large->smr,0.1806,0.5534,0,-0.0201,0.366
+McKinsey GEP 2025,9242,large->smr,0.0017,0.6235,1,-0.2322,0.0777
+McKinsey GEP 2025,9243,large->smr,0.096,0.467,0,-0.2666,0.3249
+McKinsey GEP 2025,9371,large->smr,0.2317,0.6222,0,-0.1214,0.1818
+McKinsey GEP 2025,9415,large->smr,0.1569,0.3621,1,-0.4819,0.3529
+McKinsey GEP 2025,9442,large->smr,0.0652,0.4413,0,-0.7351,0.0655
+McKinsey GEP 2025,9756,large->smr,0.1512,0.5663,0,-0.3892,0.0742
+McKinsey GEP 2025,9993,large->smr,0.1658,0.6161,0,-0.1648,0.1499
+McKinsey GEP 2025,1089,smr->large,0.1658,0.9616,1,0.2149,-0.0571
+McKinsey GEP 2025,1122,smr->large,0.3176,0.987,0,0.1652,-0.1435
+McKinsey GEP 2025,1277,smr->large,0.2832,0.9232,1,0.0311,-0.1523
+McKinsey GEP 2025,3155,smr->large,0.2976,0.8835,0,0.0331,-0.1135
+McKinsey GEP 2025,3307,smr->large,0.0295,0.867,1,0.134,-0.0001
+McKinsey GEP 2025,3333,smr->large,0.1956,0.9565,1,0.0872,-0.1572
+McKinsey GEP 2025,4013,smr->large,0.1952,0.9322,1,0.1668,-0.0641
+McKinsey GEP 2025,4224,smr->large,0.3438,0.9838,0,0.2029,-0.1298
+McKinsey GEP 2025,4412,smr->large,0.4074,0.9071,0,0.225,-0.0294
+McKinsey GEP 2025,5128,smr->large,0.3301,0.98,1,0.2976,-0.0249
+McKinsey GEP 2025,5160,smr->large,0.1439,0.9594,1,0.2307,-0.0456
+McKinsey GEP 2025,5254,smr->large,0.1007,0.9183,1,0.1661,-0.0445
+McKinsey GEP 2025,5285,smr->large,0.0444,0.9995,1,0.033,-0.2409
+McKinsey GEP 2025,6118,smr->large,0.356,0.8622,0,0.0747,-0.0528
+McKinsey GEP 2025,7019,smr->large,0.323,0.9833,1,0.2346,-0.0692
+McKinsey GEP 2025,7444,smr->large,0.4399,0.8919,0,0.1683,-0.0329
+McKinsey GEP 2025,8187,smr->large,0.1828,0.9166,1,0.181,-0.0308
+McKinsey GEP 2025,8694,smr->large,0.1775,0.9217,1,0.0234,-0.1551
+COP28 tripling pledge,8,large->smr,0.0503,0.5337,1,-0.4774,0.0214
+COP28 tripling pledge,243,large->smr,0.0807,0.4757,1,-0.4882,0.1456
+COP28 tripling pledge,347,large->smr,0.1383,0.6033,0,-0.1051,0.2242
+COP28 tripling pledge,366,large->smr,0.2057,0.6546,0,-0.1647,0.1024
+COP28 tripling pledge,559,large->smr,0.0064,0.3713,1,-0.0285,0.6492
+COP28 tripling pledge,642,large->smr,0.2472,0.7644,0,-0.0462,0.0076
+COP28 tripling pledge,711,large->smr,0.0712,0.404,0,-0.5057,0.3304
+COP28 tripling pledge,942,large->smr,0.2201,0.6467,0,-0.0969,0.1762
+COP28 tripling pledge,1126,large->smr,0.0665,0.6916,1,-0.1636,0.0245
+COP28 tripling pledge,1887,large->smr,0.1103,0.374,0,-0.129,0.6517
+COP28 tripling pledge,2026,large->smr,0.0683,0.4846,0,-0.6016,0.055
+COP28 tripling pledge,2171,large->smr,0.1087,0.501,0,-0.6687,0.0127
+COP28 tripling pledge,2212,large->smr,0.0107,0.4471,0,-0.5672,0.1366
+COP28 tripling pledge,2238,large->smr,0.0988,0.4297,0,-0.8069,0.0523
+COP28 tripling pledge,2258,large->smr,0.0366,0.2519,0,-1.2655,0.0885
+COP28 tripling pledge,2262,large->smr,0.0176,0.2669,0,-0.4368,0.6244
+COP28 tripling pledge,2393,large->smr,0.1533,0.3949,0,-0.9098,0.0675
+COP28 tripling pledge,2501,large->smr,0.008,0.4323,0,-0.8321,0.0077
+COP28 tripling pledge,2676,large->smr,0.0507,0.613,0,-0.1269,0.1716
+COP28 tripling pledge,2851,large->smr,0.0258,0.5822,1,-0.1707,0.1899
+COP28 tripling pledge,3682,large->smr,0.1688,0.459,0,-0.006,0.5829
+COP28 tripling pledge,3815,large->smr,0.1069,0.3445,0,-0.4412,0.4977
+COP28 tripling pledge,4628,large->smr,0.2284,0.6917,0,-0.0553,0.1131
+COP28 tripling pledge,5038,large->smr,0.1798,0.5926,0,-0.1597,0.2252
+COP28 tripling pledge,5251,large->smr,0.0085,0.317,0,-0.8564,0.2299
+COP28 tripling pledge,5467,large->smr,0.0458,0.4757,0,-0.6612,0.0258
+COP28 tripling pledge,5545,large->smr,0.1774,0.5655,0,-0.5362,0.0077
+COP28 tripling pledge,6062,large->smr,0.2768,0.6279,1,-0.1811,0.115
+COP28 tripling pledge,6245,large->smr,0.0287,0.5027,1,-0.59,0.0262
+COP28 tripling pledge,6519,large->smr,0.1503,0.3762,0,-0.6733,0.298
+COP28 tripling pledge,6981,large->smr,0.1713,0.5568,0,-0.1202,0.2931
+COP28 tripling pledge,7110,large->smr,0.1886,0.6439,0,-0.1352,0.1453
+COP28 tripling pledge,7122,large->smr,0.0708,0.293,0,-0.4985,0.5625
+COP28 tripling pledge,7195,large->smr,0.1661,0.63,0,-0.2792,0.0487
+COP28 tripling pledge,7322,large->smr,0.0494,0.5069,0,-0.4198,0.171
+COP28 tripling pledge,7693,large->smr,0.074,0.3732,0,-0.1776,0.6156
+COP28 tripling pledge,7859,large->smr,0.0757,0.3958,0,-0.434,0.3688
+COP28 tripling pledge,7987,large->smr,0.0801,0.4477,0,-0.7705,0.0142
+COP28 tripling pledge,8011,large->smr,0.0361,0.2082,0,-0.3049,0.8938
+COP28 tripling pledge,8297,large->smr,0.0561,0.3317,1,-0.2096,0.63
+COP28 tripling pledge,8359,large->smr,0.1101,0.5613,1,-0.1863,0.2077
+COP28 tripling pledge,8904,large->smr,0.0024,0.2586,0,-0.0185,0.9567
+COP28 tripling pledge,9428,large->smr,0.0173,0.3115,0,-1.1745,0.004
+COP28 tripling pledge,9444,large->smr,0.1063,0.361,0,-0.1962,0.637
+COP28 tripling pledge,9464,large->smr,0.0248,0.3334,1,-0.1968,0.5973
+COP28 tripling pledge,9592,large->smr,0.0643,0.3958,0,-0.1999,0.5296
+COP28 tripling pledge,9671,large->smr,0.089,0.6144,0,-0.0089,0.2652
+COP28 tripling pledge,9930,large->smr,0.0336,0.283,0,-0.1134,0.822
+COP28 tripling pledge,465,smr->large,0.1844,0.9454,1,0.2866,-0.0016
+COP28 tripling pledge,2094,smr->large,0.3408,0.9458,0,0.091,-0.1637
+COP28 tripling pledge,2914,smr->large,0.1205,0.9896,1,0.2741,-0.0565
+COP28 tripling pledge,4073,smr->large,0.017,0.852,1,0.0032,-0.0798
+COP28 tripling pledge,4084,smr->large,0.3035,0.9029,0,0.0286,-0.1509
+COP28 tripling pledge,4913,smr->large,0.199,0.9298,1,0.0421,-0.154
+COP28 tripling pledge,5162,smr->large,0.2747,0.9519,0,0.128,-0.1527
+COP28 tripling pledge,6223,smr->large,0.4193,0.9083,1,0.2074,-0.014
+COP28 tripling pledge,7206,smr->large,0.4368,0.9688,0,0.3341,-0.0381
+COP28 tripling pledge,8004,smr->large,0.06,0.9754,1,0.3047,-0.0085
+COP28 tripling pledge,8745,smr->large,0.2105,0.9418,1,0.2348,-0.0372
+COP28 tripling pledge,9008,smr->large,0.3095,0.881,0,0.0389,-0.1085
+COP28 tripling pledge,9066,smr->large,0.4693,0.9975,1,0.363,-0.0217
+COP28 tripling pledge,9628,smr->large,0.3539,0.8982,0,0.0473,-0.1284
+COP28 tripling pledge,9826,smr->large,0.1421,0.9926,1,0.1671,-0.147
+2025 EO,280,large->smr,0.0393,0.3205,0,-0.8861,0.2466
+2025 EO,919,large->smr,0.0802,0.4023,1,-0.0803,0.57
+2025 EO,1108,large->smr,0.0119,0.5165,1,-0.3392,0.1557
+2025 EO,1175,large->smr,0.0612,0.4304,0,-0.1565,0.5022
+2025 EO,1722,large->smr,0.0479,0.3448,0,-0.076,0.7545
+2025 EO,2047,large->smr,0.1679,0.4096,0,-0.5428,0.3216
+2025 EO,2089,large->smr,0.0911,0.6907,1,-0.1347,0.0464
+2025 EO,2132,large->smr,0.1466,0.6923,0,-0.1341,0.0638
+2025 EO,2279,large->smr,0.2492,0.6331,0,-0.3668,0.0142
+2025 EO,2326,large->smr,0.0585,0.4373,0,-0.6078,0.1655
+2025 EO,2647,large->smr,0.0797,0.4918,1,-0.4818,0.1089
+2025 EO,2874,large->smr,0.2304,0.7137,0,-0.028,0.1072
+2025 EO,2901,large->smr,0.1382,0.3851,0,-0.244,0.5573
+2025 EO,2992,large->smr,0.0551,0.3093,0,-0.3446,0.6741
+2025 EO,3022,large->smr,0.0837,0.4004,0,-0.2794,0.5026
+2025 EO,3274,large->smr,0.288,0.6309,0,-0.3301,0.0479
+2025 EO,3355,large->smr,0.1093,0.5032,1,-0.1492,0.3356
+2025 EO,3691,large->smr,0.0137,0.699,1,-0.0366,0.104
+2025 EO,4202,large->smr,0.0405,0.7447,1,-0.0384,0.0393
+2025 EO,4356,large->smr,0.2209,0.5414,0,-0.2612,0.2631
+2025 EO,4529,large->smr,0.129,0.4314,0,-0.338,0.4157
+2025 EO,4674,large->smr,0.0463,0.2563,0,-1.3086,0.0881
+2025 EO,4774,large->smr,0.1357,0.5309,0,-0.2071,0.2937
+2025 EO,4954,large->smr,0.1157,0.4959,0,-0.6537,0.0367
+2025 EO,5288,large->smr,0.1078,0.4605,0,-0.2605,0.3883
+2025 EO,5495,large->smr,0.0657,0.3993,1,-0.1997,0.4883
+2025 EO,6283,large->smr,0.0957,0.4003,0,-0.3308,0.474
+2025 EO,6388,large->smr,0.1505,0.5676,0,-0.3721,0.1002
+2025 EO,6487,large->smr,0.1742,0.5731,0,-0.0029,0.3634
+2025 EO,6546,large->smr,0.1556,0.5428,0,-0.1586,0.3027
+2025 EO,7726,large->smr,0.032,0.3008,0,-1.0366,0.1176
+2025 EO,7804,large->smr,0.0153,0.2598,0,-1.0677,0.2294
+2025 EO,7926,large->smr,0.0417,0.296,0,-0.2006,0.7817
+2025 EO,8374,large->smr,0.041,0.2992,0,-1.21,0.0851
+2025 EO,8557,large->smr,0.0826,0.3668,0,-0.3655,0.537
+2025 EO,8596,large->smr,0.0409,0.2749,0,-0.55,0.5803
+2025 EO,8790,large->smr,0.116,0.4304,0,-0.864,0.0458
+2025 EO,8874,large->smr,0.1074,0.3469,0,-1.1402,0.015
+2025 EO,9322,large->smr,0.0836,0.2499,0,-0.1406,0.9417
+2025 EO,9524,large->smr,0.0256,0.4292,0,-0.5704,0.185
+2025 EO,9716,large->smr,0.1647,0.6009,1,-0.2029,0.1437
+2025 EO,9733,large->smr,0.149,0.5705,0,-0.4634,0.0454
+2025 EO,1067,smr->large,0.3274,0.8272,0,0.0441,-0.0322
+2025 EO,1376,smr->large,0.1044,0.9289,1,0.0048,-0.1814
+2025 EO,1415,smr->large,0.0959,0.9001,1,0.0416,-0.1173
+2025 EO,2077,smr->large,0.3854,0.9676,0,0.0187,-0.2762
+2025 EO,2583,smr->large,0.3525,0.9718,1,0.2079,-0.0889
+2025 EO,2907,smr->large,0.0752,0.8507,1,0.0619,-0.0407
+2025 EO,3400,smr->large,0.1338,0.9897,1,0.0495,-0.2316
+2025 EO,3796,smr->large,0.3797,0.9553,0,0.1118,-0.1945
+2025 EO,4081,smr->large,0.2363,0.9762,1,0.1208,-0.1591
+2025 EO,4097,smr->large,0.242,0.8962,0,0.0054,-0.1564
+2025 EO,4228,smr->large,0.0961,0.9964,1,0.3046,-0.0462
+2025 EO,4430,smr->large,0.279,0.8743,0,0.0764,-0.0814
+2025 EO,5793,smr->large,0.2246,0.9939,0,0.2648,-0.1128
+2025 EO,6970,smr->large,0.2045,0.9628,1,0.0863,-0.1794
+2025 EO,7120,smr->large,0.2047,0.9638,0,0.1723,-0.1243
+2025 EO,7781,smr->large,0.2956,0.9986,0,0.0753,-0.2506
+2025 EO,9673,smr->large,0.3956,0.9045,1,0.131,-0.0669

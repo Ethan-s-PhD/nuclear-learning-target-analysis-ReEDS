@@ -1,0 +1,13 @@
+tech,scenario,base,min LR @ s=0.0,min LR @ s=0.5,min LR @ s=1.0
+large,conservative,tiny,0.195,0.145,0.13
+large,conservative,full,,,
+large,moderate,tiny,0.17,0.15,0.145
+large,moderate,full,,,
+large,advanced,tiny,0.15,0.15,0.145
+large,advanced,full,,,
+smr,conservative,tiny,0.165,0.155,0.145
+smr,conservative,full,0.165,0.185,0.19
+smr,moderate,tiny,0.155,0.15,0.145
+smr,moderate,full,0.155,0.17,0.175
+smr,advanced,tiny,0.13,0.13,0.13
+smr,advanced,full,0.13,0.14,0.145

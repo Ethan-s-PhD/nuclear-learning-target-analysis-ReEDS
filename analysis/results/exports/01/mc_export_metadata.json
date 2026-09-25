@@ -1,0 +1,51 @@
+{
+  "generated_by": "analysis/notebooks/01_monte_carlo_cost_engine.ipynb",
+  "port_source": "mc_cost_trajectories.ipynb of the development tree (engine code copied verbatim)",
+  "fork_git_commit": "d7005f4",
+  "master_seed": 20260715,
+  "seed_policy": "np.random.SeedSequence((MASTER_SEED, crc32(stream_name))) per named stream; streams: world/{scen_token} per schedule (or world/common under CRN), qa3/qa6_autarky/qa8 for test draws",
+  "architecture": "one independent MC per schedule, N_DRAWS draws each; no schedule weights; u independent over the full IAEA Low/High envelope, identical marginals in all six MCs (verified QA13)",
+  "n_draws_per_schedule": 10000,
+  "schedules": {
+    "EIA 2026 AEO high": "eia_aeo_high",
+    "Abou-Jaoude mod": "abou_jaoude",
+    "IAEA high": "iaea_high",
+    "McKinsey GEP 2025": "mckinsey",
+    "COP28 tripling pledge": "cop28",
+    "2025 EO": "eo2025"
+  },
+  "switches": {
+    "RANKING_FUNCTIONAL": "discounted_schedule_weighted",
+    "USE_ITC_IN_RANKING": false,
+    "COMMON_RANDOM_NUMBERS": false,
+    "COPULA_SET": "moderate",
+    "X_SPILL_MAX": 0.3
+  },
+  "occ_definition": "overnight capital cost, IDC-exclusive, $/kW in 2022 USD (ATB basis)",
+  "duration_definition": "construction duration, first nuclear concrete -> commercial operation, months (INL Fig. 18 'project duration' basis)",
+  "fincapex_definition": "OCC x ReEDS cost_cap_fin_mult_noITC with ccmult at the draw's learned duration (2_financials.gms replication); 2022 $/kW",
+  "winner_rule": "argmin over techs of the ranking functional; loser channel = intl spillover + drawn cross-tech x of the winner's program",
+  "case_extraction": "none here; notebook 04 selects the ReEDS cases from mc_perdraw.npz",
+  "duration_dispersion_sigma": 0.1161,
+  "smr_duration": {
+    "ratio": 0.6707,
+    "floor_months": 43.0
+  },
+  "mc_perdraw_npz": {
+    "arrays": 108
+  },
+  "files": {
+    "analysis/results/exports/01/fincapex_fans_aj_eo_percentiles.csv": "df16b14e9786d6b4",
+    "analysis/results/exports/01/hindcast_positions.csv": "c8400935cc92c19f",
+    "analysis/results/exports/01/mc_duration_percentiles_by_schedule.csv": "4fe34f31e73541d0",
+    "analysis/results/exports/01/mc_financed_capex_percentiles_by_schedule.csv": "2e43df65b76f436a",
+    "analysis/results/exports/01/mc_occ_percentiles_by_schedule.csv": "330d6008a6b57368",
+    "analysis/results/exports/01/routing_sensitivity.csv": "922bb896d31f7ab9",
+    "analysis/results/exports/01/st1_mc_variables.csv": "d13a78ea07fcabe9",
+    "analysis/results/exports/01/win_probabilities.csv": "6a43809a2cca9996",
+    "analysis/results/exports/01/winner_ranking_invariance.csv": "8bddaa9dca6e8ad2",
+    "analysis/results/exports/01/fincapex_fans_2x2.png": "a2c0de16c7b5a49c",
+    "analysis/results/exports/01/fragmentation_hist.png": "12cc3e88f9d6cc39",
+    "analysis/results/figures/si/SF03_financed_capital_cost_all_trajectories.png": "059fd12a9c9e0a11"
+  }
+}
