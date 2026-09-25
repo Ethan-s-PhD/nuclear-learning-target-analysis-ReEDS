@@ -69,3 +69,5 @@ docs/build/*
 
 # Analysis intermediates too large for git (the per-draw Monte Carlo export ships in the output archive)
 analysis/results/exports/**/*.npz
+# per-condition cache fingerprints of notebook 13b (hash input bytes incl. platform line endings; regenerable)
+analysis/results/exports/13b/**/fingerprint.json

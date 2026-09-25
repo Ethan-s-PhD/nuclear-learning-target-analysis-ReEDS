@@ -4,6 +4,10 @@
 # so the same wheels are used. Create with:
 #     conda env create -f analysis/environment.yml
 #     conda activate nuclear-learning-analysis
+#     python -m pip install --force-reinstall --no-deps numpy==1.26.4
+# The last line matters: the results were produced with the PyPI wheel of numpy 1.26.4 (installed
+# over the conda package), and conda-forge's build of the same version differs in the last bit of
+# some elementary functions. With the PyPI wheel a clean run reproduces results/ byte for byte.
 # numexpr and bottleneck are pinned because pandas uses them, when present, for some
 # arithmetic and nan-reductions; a different version can change the last digits of a result.
 # numba, scikit-learn and seaborn are not imported by any current notebook; they are kept so the
