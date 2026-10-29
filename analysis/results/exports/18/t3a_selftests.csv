@@ -1,0 +1,6 @@
+name,result,max_diff,detail
+alignment,PASS,0.0,"m10b OCC22_<ab> == mc_perdraw occ_<tok>_smr[:, build years], all six targets"
+R-b comonotone columns,PASS,0.0,"lr_large has the same draw ranking as lr_smr, and boak_large as boak_smr, in all six targets (one latent uniform each), so their bins and first-order indices are identical"
+T3-1 synthetic additive (2 independent inputs),PASS,0.009186230225122494,"max |estimated - true| first-order index over 3 additive test functions (linear, nonlinear, discrete + continuous), N = 10,000, 30 bins: 0.0092 <= 0.02; estimator floor on an irrelevant input (mean of 200) = 0.0029 (theory (k-1)/(N-1) = 0.0029)"
+m10e arithmetic reproduces the paper,PASS,0.04890706035621406,"program PV p05-p95 vs m10e (max 0.0048 $B, 2-dp export); support and first-cohort per kW (max 0.049 $/kW, 1-dp export); median rate path vs m104 (max 4.9e-05, 4 dp); ever-feasible share vs m105r (max 5.6e-17)"
+T3-1b group-index estimator (diagnostic),PASS,0.02548612665386485,"Y = X1 + X2 + 0.5 X1 X2 + noise, corr(X1, X2) = -0.3: estimated pair index 0.6004 vs true 0.6259 (|diff| <= 0.03; 20 x 20 grid, adjusted)"

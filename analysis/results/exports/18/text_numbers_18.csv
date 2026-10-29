@@ -1,0 +1,7 @@
+kind,token,source_file,filter,raw,rendered,docx_value,match
+caption,S05 Table 4: the joint index is 0.93 to 0.96 for every output and target trajectory,results/exports/18/t3_1_joint_index.csv,"S_pair, min and max over 18 rows",0.932738; 0.962389,0.93 to 0.96,0.93 to 0.96,True
+caption,S05 Table 4: the other nine first-order indices sum to at most 0.054,results/exports/18/t3_1_joint_index.csv,"sum_S1_other9, max over 18 rows",0.054218,0.054,0.054,True
+caption,S05 Table 4: the nine estimator floors (k - 1)/(N - 1) sum to 0.018,results/exports/18/t3a_first_order_indices.csv,"n_bins of the nine other inputs; N = 10,000",0.018102,0.018,0.018,True
+caption,S05 Table 4: the interaction column is 0.000 to 0.018,results/exports/18/t3_1_joint_index.csv,"interaction_share, min and max over 18 rows",0.000096; 0.018089,0.000 to 0.018,0.000 to 0.018,True
+caption,S05 Table 4: the 2025 EO P95 rate in 2050 is 104.5%,results/exports/18/t3_1_joint_index.csv,"schedule=eo, output=rate_2050, output_p95",1.044777,104.5%,104.5%,True
+caption,S05 Table 4: interaction column no larger than the estimator floor,results/exports/18/t3_1_joint_index.csv,max interaction_share <= sum of the nine floors,0.018089 <= 0.018102,True,True,True

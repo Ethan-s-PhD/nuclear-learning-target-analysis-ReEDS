@@ -1,0 +1,241 @@
+group,group_name,target,target_name,large_program,path,path_label,k,n_cohorts_with_median,n_cohorts_median_ge_50,all_cohorts_ge_50,min_median_rate_pct,year_of_min,max_median_rate_pct,cohorts_below_50
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,snapshot,online-year snapshot (paper),,5,5,False,52.400000000000006,2047,70.39999999999999,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k-1,slope k = -1,-1.0,5,5,False,57.3962453769024,2044,72.9545568195838,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k-2/3,slope k = -2/3,-0.6666666666666666,5,5,False,57.05952014622672,2050,73.36327092023915,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k-1/3,slope k = -1/3,-0.3333333333333333,5,5,False,56.37976007311336,2050,73.77198502089448,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k0,slope k = 0,0.0,5,5,False,55.7,2050,74.18069912154982,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k+1/3,slope k = +1/3,0.3333333333333333,5,5,False,55.020239926886646,2050,74.58941322220517,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k+2/3,slope k = +2/3,0.6666666666666666,5,5,False,53.839493571178465,2047,74.99812732286051,
+reference,reference grid (66 solved anchors),eia,EIA AEO High,False,k+1,slope k = +1,1.0,5,5,False,52.357741375304535,2047,75.40684142351584,
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,snapshot,online-year snapshot (paper),,10,9,False,41.199999999999996,2032,69.89999999999999,2032
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k-1,slope k = -1,-1.0,10,8,False,40.17223959393887,2050,72.18023788265259,"2047, 2050"
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,8,False,45.61482639595925,2050,72.59384998932131,"2047, 2050"
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,51.25230559038288,2050,73.00746209599002,
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k0,slope k = 0,0.0,10,10,True,58.599999999999994,2050,73.42107420265874,
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,61.51657623582988,2032,73.83468630932745,
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,61.833797218258525,2032,74.77963959163286,
+reference,reference grid (66 solved anchors),aj,ATB Moderate,False,k+1,slope k = +1,1.0,10,10,True,62.15101820068715,2032,80.64308322885135,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,snapshot,online-year snapshot (paper),,10,10,True,53.7,2035,72.0,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k-1,slope k = -1,-1.0,10,10,True,50.55004947602052,2050,72.91031116500967,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,54.883366317347026,2050,73.08196328148381,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,58.94522796473899,2035,73.25361539795794,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k0,slope k = 0,0.0,10,10,True,59.26213148665198,2035,73.42526751443208,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,59.579035008564986,2035,73.59691963090621,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,59.89593853047799,2035,73.76857174738034,
+reference,reference grid (66 solved anchors),iaea,IAEA High,False,k+1,slope k = +1,1.0,10,10,True,60.21284205239099,2035,76.54995052397948,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,snapshot,online-year snapshot (paper),,10,10,True,63.9,2047,76.3,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k-1,slope k = -1,-1.0,10,10,True,52.08854422487966,2050,79.96139081827148,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,57.12569614991978,2050,80.37474362060803,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,62.162848074959896,2050,80.78809642294456,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k0,slope k = 0,0.0,10,10,True,67.2,2050,81.20144922528112,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,72.53222689932737,2050,81.61480202761767,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,77.89144449077725,2035,82.02815482995422,
+reference,reference grid (66 solved anchors),mck,McKinsey,False,k+1,slope k = +1,1.0,10,10,True,78.28241954116056,2035,84.4868469814207,
+reference,reference grid (66 solved anchors),cop28,COP28,True,snapshot,online-year snapshot (paper),,10,10,True,65.9,2038,81.8,
+reference,reference grid (66 solved anchors),cop28,COP28,True,k-1,slope k = -1,-1.0,10,9,False,44.322476107453454,2050,82.10698850853755,2050
+reference,reference grid (66 solved anchors),cop28,COP28,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,58.91892520825669,2050,82.8039536004202,
+reference,reference grid (66 solved anchors),cop28,COP28,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,70.63070390533318,2050,83.59026334015519,
+reference,reference grid (66 solved anchors),cop28,COP28,True,k0,slope k = 0,0.0,10,10,True,80.55956546068501,2035,84.37657307989019,
+reference,reference grid (66 solved anchors),cop28,COP28,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,81.86190840290898,2035,92.9692960946668,
+reference,reference grid (66 solved anchors),cop28,COP28,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,83.16425134513298,2035,103.31548365119177,
+reference,reference grid (66 solved anchors),cop28,COP28,True,k+1,slope k = +1,1.0,10,10,True,83.88487910125852,2031,109.86434539319991,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,snapshot,online-year snapshot (paper),,10,10,True,69.69999999999999,2041,94.1,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k-1,slope k = -1,-1.0,10,10,True,55.64546720539123,2050,89.73880010778664,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,64.49189977814804,2050,90.07791380810988,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,82.29594988907401,2050,90.41702750843315,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k0,slope k = 0,0.0,10,10,True,86.95818016556028,2032,94.70481389146686,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,87.53644258367443,2032,101.82929315028109,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,88.11470500178858,2032,109.55858630056217,
+reference,reference grid (66 solved anchors),eo,2025 EO,True,k+1,slope k = +1,1.0,10,10,True,88.69296741990273,2032,117.28787945084325,
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,snapshot,online-year snapshot (paper),,5,4,False,49.1,2047,69.8,2047
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k-1,slope k = -1,-1.0,5,5,False,52.1,2050,64.77159603622908,
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k-2/3,slope k = -2/3,-0.6666666666666666,5,5,False,52.1,2050,63.90808713827418,
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k-1/3,slope k = -1/3,-0.3333333333333333,5,5,False,52.1,2050,63.0445782403193,
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k0,slope k = 0,0.0,5,5,False,51.67319713047436,2047,62.181069342364395,
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k+1/3,slope k = +1/3,0.3333333333333333,5,4,False,49.596922242394506,2047,61.3175604444095,2047
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k+2/3,slope k = +2/3,0.6666666666666666,5,3,False,47.52064735431464,2047,60.4540515464546,"2044, 2047"
+co2cap_batch3,emissions constraint (30 runs),eia,EIA AEO High,False,k+1,slope k = +1,1.0,5,3,False,45.444372466234775,2047,59.590542648499714,"2044, 2047"
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,snapshot,online-year snapshot (paper),,10,9,False,41.9,2032,70.0,2032
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k-1,slope k = -1,-1.0,10,10,True,56.30299136803889,2044,66.27188547922894,
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,55.57014405004175,2044,66.13151311851735,
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,54.490146222730885,2050,65.99114075780574,
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k0,slope k = 0,0.0,10,10,True,53.349999999999994,2050,65.85076839709414,
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,52.20985377726911,2050,65.71039603638255,
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,51.069707554538226,2050,65.57002367567097,
+co2cap_batch3,emissions constraint (30 runs),aj,ATB Moderate,False,k+1,slope k = +1,1.0,10,9,False,49.929561331807335,2050,65.42965131495937,2050
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,snapshot,online-year snapshot (paper),,10,8,False,45.550000000000004,2050,80.5,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k-1,slope k = -1,-1.0,10,10,True,55.462821917869235,2041,79.2711330495189,
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,54.067214990337845,2047,79.07573419442909,
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,9,False,49.952751838686474,2050,78.88033533933928,2050
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k0,slope k = 0,0.0,10,8,False,45.550000000000004,2050,78.68493648424948,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k+1/3,slope k = +1/3,0.3333333333333333,10,8,False,41.14724816131352,2050,78.48953762915967,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k+2/3,slope k = +2/3,0.6666666666666666,10,8,False,36.74449632262704,2050,78.29413877406986,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),iaea,IAEA High,False,k+1,slope k = +1,1.0,10,8,False,32.34174448394057,2050,78.09873991898004,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,snapshot,online-year snapshot (paper),,10,8,False,47.150000000000006,2047,76.3,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k-1,slope k = -1,-1.0,10,10,True,56.84446333123311,2041,74.54231402343126,
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,54.897886552348815,2050,74.39850782204057,
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,51.22394327617441,2050,74.25470162064987,
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k0,slope k = 0,0.0,10,8,False,47.55,2050,74.11089541925915,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k+1/3,slope k = +1/3,0.3333333333333333,10,8,False,43.876056723825585,2050,73.96708921786843,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k+2/3,slope k = +2/3,0.6666666666666666,10,8,False,40.20211344765117,2050,73.82328301647773,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),mck,McKinsey,False,k+1,slope k = +1,1.0,10,8,False,36.528170171476766,2050,73.67947681508703,"2047, 2050"
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,snapshot,online-year snapshot (paper),,10,10,True,52.2,2047,82.39999999999999,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k-1,slope k = -1,-1.0,10,10,True,57.76720156684636,2047,80.20004090453412,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,56.75715603664724,2047,80.08195913729533,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,55.74711050644812,2047,79.96387737005655,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k0,slope k = 0,0.0,10,10,True,54.737064976248995,2047,79.84579560281779,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,53.72701944604987,2047,79.72771383557901,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,52.716973915850765,2047,79.60963206834023,
+co2cap_batch3,emissions constraint (30 runs),cop28,COP28,True,k+1,slope k = +1,1.0,10,10,True,51.70692838565164,2047,79.49155030110146,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,snapshot,online-year snapshot (paper),,10,10,True,58.75,2050,68.8,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k-1,slope k = -1,-1.0,10,10,True,60.48491983287256,2041,69.59951537716067,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,59.64487492678197,2041,69.42571194187302,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,58.80483002069137,2041,69.25190850658537,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k0,slope k = 0,0.0,10,10,True,57.96478511460078,2041,69.07810507129774,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,56.033834261669554,2050,68.90430163601009,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,53.317668523339115,2050,68.73049820072242,
+co2cap_batch3,emissions constraint (30 runs),eo,2025 EO,True,k+1,slope k = +1,1.0,10,10,True,50.60150278500867,2050,68.55669476543478,
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,snapshot,online-year snapshot (paper),,5,1,False,41.6,2044,52.900000000000006,"2038, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k-1,slope k = -1,-1.0,5,3,False,46.19321595191511,2044,53.86956727527694,"2038, 2044"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k-2/3,slope k = -2/3,-0.6666666666666666,5,3,False,45.95791256875366,2044,51.929711516851285,"2038, 2044"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k-1/3,slope k = -1/3,-0.3333333333333333,5,1,False,45.72260918559222,2044,51.079123335757984,"2038, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k0,slope k = 0,0.0,5,1,False,45.487305802430775,2044,50.57973649610218,"2038, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k+1/3,slope k = +1/3,0.3333333333333333,5,1,False,45.25200241926933,2044,50.08034965644638,"2038, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k+2/3,slope k = +2/3,0.6666666666666666,5,0,False,44.17028848314871,2050,49.58096281679058,"2038, 2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",eia,EIA AEO High,False,k+1,slope k = +1,1.0,5,0,False,42.23043272472305,2050,49.08157597713479,"2038, 2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,snapshot,online-year snapshot (paper),,10,4,False,28.9,2032,62.7,"2032, 2035, 2038, 2041, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k-1,slope k = -1,-1.0,10,5,False,46.25650169865739,2041,58.34695464975926,"2032, 2035, 2038, 2041, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,5,False,46.229789885782324,2041,58.78931752457649,"2032, 2035, 2038, 2041, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,5,False,46.203078072907275,2041,59.23168039939372,"2032, 2035, 2038, 2041, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k0,slope k = 0,0.0,10,5,False,46.17636626003221,2041,59.674043274210945,"2032, 2035, 2038, 2041, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k+1/3,slope k = +1/3,0.3333333333333333,10,4,False,46.14965444715716,2041,60.11640614902816,"2032, 2035, 2038, 2041, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k+2/3,slope k = +2/3,0.6666666666666666,10,4,False,46.122942634282104,2041,60.558769023845386,"2032, 2035, 2038, 2041, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",aj,ATB Moderate,False,k+1,slope k = +1,1.0,10,5,False,46.09623082140705,2041,61.00113189866261,"2035, 2038, 2041, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,snapshot,online-year snapshot (paper),,10,5,False,38.75,2050,70.39999999999999,"2038, 2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k-1,slope k = -1,-1.0,10,6,False,39.84828838884433,2050,70.18770402907208,"2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,6,False,39.482192259229556,2050,70.02542948915563,"2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,6,False,39.11609612961478,2050,69.86315494923917,"2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k0,slope k = 0,0.0,10,6,False,38.75,2050,69.70088040932272,"2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k+1/3,slope k = +1/3,0.3333333333333333,10,6,False,38.383903870385225,2050,69.53860586940627,"2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k+2/3,slope k = +2/3,0.6666666666666666,10,5,False,38.017807740770444,2050,69.37633132948982,"2038, 2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",iaea,IAEA High,False,k+1,slope k = +1,1.0,10,5,False,37.196235825548264,2047,69.21405678957335,"2038, 2041, 2044, 2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,snapshot,online-year snapshot (paper),,10,7,False,45.15,2044,64.5,"2038, 2041, 2044"
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k-1,slope k = -1,-1.0,10,8,False,45.3798620588814,2044,66.54095719164637,"2044, 2050"
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,9,False,46.3214888523908,2044,66.45269842951393,2044
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,9,False,47.2631156459002,2044,66.36443966738152,2044
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k0,slope k = 0,0.0,10,9,False,48.2047424394096,2044,66.27618090524909,2044
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k+1/3,slope k = +1/3,0.3333333333333333,10,9,False,49.146369232919,2044,66.18792214311664,2044
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,50.08799602642839,2044,66.09966338098423,
+gashi_all,"high gas, pooled (30 runs)",mck,McKinsey,False,k+1,slope k = +1,1.0,10,10,True,51.02962281993779,2044,66.01140461885178,
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,snapshot,online-year snapshot (paper),,10,7,False,46.4,2044,73.6,"2038, 2041, 2044"
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k-1,slope k = -1,-1.0,10,8,False,29.54509583785434,2050,78.07369429743478,"2044, 2050"
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,9,False,38.21339722523623,2050,78.32757870355637,2050
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,9,False,46.881698612618116,2050,78.58146310967791,2050
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k0,slope k = 0,0.0,10,10,True,55.55000000000001,2050,78.8353475157995,
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,61.473373751459135,2034,79.08923192192107,
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,62.36122970838189,2034,79.34311632804265,
+gashi_all,"high gas, pooled (30 runs)",cop28,COP28,True,k+1,slope k = +1,1.0,10,10,True,63.24908566530466,2034,82.34122550590628,
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,snapshot,online-year snapshot (paper),,10,7,False,40.8,2032,81.80000000000001,"2032, 2034, 2041"
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k-1,slope k = -1,-1.0,10,8,False,31.510649580779138,2050,67.41777403367828,"2047, 2050"
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,9,False,48.27376638718609,2050,68.28842141920822,2050
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,58.55319362504831,2032,69.23984768566716,
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k0,slope k = 0,0.0,10,10,True,59.700650437744486,2032,81.80000000000001,
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,60.84810725044066,2032,98.56311680640695,
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,61.995564063136854,2032,112.40872836501585,
+gashi_all,"high gas, pooled (30 runs)",eo,2025 EO,True,k+1,slope k = +1,1.0,10,10,True,63.14302087583303,2032,123.09684709150437,
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,snapshot,online-year snapshot (paper),,5,0,False,29.95,2044,46.599999999999994,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k-1,slope k = -1,-1.0,5,0,False,35.187704155205154,2044,47.76373658539054,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k-2/3,slope k = -2/3,-0.6666666666666666,5,0,False,34.892957087880795,2044,47.27136838151855,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k-1/3,slope k = -1/3,-0.3333333333333333,5,0,False,34.59821002055644,2044,46.77900017764656,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k0,slope k = 0,0.0,5,0,False,34.30346295323208,2044,46.28663197377457,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k+1/3,slope k = +1/3,0.3333333333333333,5,0,False,32.37135404343386,2050,45.794263769902564,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k+2/3,slope k = +2/3,0.6666666666666666,5,0,False,30.092708086867738,2050,45.301895566030566,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eia,EIA AEO High,False,k+1,slope k = +1,1.0,5,0,False,27.814062130301604,2050,44.809527362158576,"2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,snapshot,online-year snapshot (paper),,10,4,False,34.300000000000004,2050,66.85000000000001,"2032, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k-1,slope k = -1,-1.0,10,6,False,36.132549075837474,2050,62.91179437149941,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,6,False,35.521699383891644,2050,62.83752796347628,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,6,False,34.91084969194582,2050,62.763261555453155,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k0,slope k = 0,0.0,10,6,False,34.300000000000004,2050,62.68899514743001,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k+1/3,slope k = +1/3,0.3333333333333333,10,6,False,33.68915030805418,2050,62.6147287394069,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k+2/3,slope k = +2/3,0.6666666666666666,10,6,False,33.07830061610835,2050,62.54046233138377,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",aj,ATB Moderate,False,k+1,slope k = +1,1.0,10,6,False,32.467450924162534,2050,62.46619592336064,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,snapshot,online-year snapshot (paper),,10,4,False,28.650000000000002,2047,61.199999999999996,"2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k-1,slope k = -1,-1.0,10,4,False,29.802297642504865,2050,63.540801456553964,"2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,4,False,29.468198428336578,2050,63.37937819166901,"2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,4,False,29.134099214168295,2050,63.21795492678407,"2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k0,slope k = 0,0.0,10,3,False,28.800000000000004,2050,63.05653166189913,"2034, 2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k+1/3,slope k = +1/3,0.3333333333333333,10,3,False,28.46590078583171,2050,62.8951083970142,"2034, 2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k+2/3,slope k = +2/3,0.6666666666666666,10,3,False,28.131801571663424,2050,62.733685132129246,"2034, 2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",iaea,IAEA High,False,k+1,slope k = +1,1.0,10,3,False,26.794950882843104,2047,62.572261867244315,"2034, 2035, 2038, 2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,snapshot,online-year snapshot (paper),,10,7,False,30.100000000000005,2044,64.60000000000001,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k-1,slope k = -1,-1.0,10,6,False,30.18246419819662,2044,67.40329497340706,"2038, 2041, 2044, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,7,False,31.981622454595882,2044,67.34779540806149,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,7,False,33.78078071099514,2044,67.2922958427159,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k0,slope k = 0,0.0,10,7,False,35.57993896739441,2044,67.23679627737032,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k+1/3,slope k = +1/3,0.3333333333333333,10,7,False,37.379097223793664,2044,67.18129671202473,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k+2/3,slope k = +2/3,0.6666666666666666,10,7,False,39.178255480192924,2044,67.12579714667915,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",mck,McKinsey,False,k+1,slope k = +1,1.0,10,7,False,40.97741373659219,2044,67.07029758133358,"2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,snapshot,online-year snapshot (paper),,10,5,False,30.45,2044,70.05,"2035, 2038, 2041, 2044, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k-1,slope k = -1,-1.0,10,6,False,5.179880515855465,2050,74.04338880782444,"2038, 2041, 2044, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,6,False,15.736587010570318,2050,74.30350145431359,"2038, 2041, 2044, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,6,False,26.293293505285163,2050,74.56361410080275,"2038, 2041, 2044, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k0,slope k = 0,0.0,10,8,False,36.85000000000001,2050,74.8237267472919,"2044, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k+1/3,slope k = +1/3,0.3333333333333333,10,9,False,47.40670649471485,2050,75.08383939378106,2050
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,55.0013490747621,2038,77.32315427893268,
+gashi_batch3,"high gas, batch 3 (12 runs)",cop28,COP28,True,k+1,slope k = +1,1.0,10,10,True,56.89840569657172,2038,82.34122550590628,
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,snapshot,online-year snapshot (paper),,10,5,False,36.8,2041,73.30000000000001,"2032, 2035, 2038, 2041, 2044"
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k-1,slope k = -1,-1.0,10,6,False,13.943808866282906,2050,73.15472321864453,"2041, 2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,7,False,33.72920591085528,2050,73.94244669414664,"2044, 2047, 2050"
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,53.514602955427634,2050,74.73017016964874,
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k0,slope k = 0,0.0,10,10,True,63.50618806729476,2035,75.51789364515086,
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,66.04066725502145,2035,93.08539704457237,
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,67.34369601713487,2032,112.80512318303728,
+gashi_batch3,"high gas, batch 3 (12 runs)",eo,2025 EO,True,k+1,slope k = +1,1.0,10,10,True,68.46285051460832,2032,127.30793368962634,
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,snapshot,online-year snapshot (paper),,5,3,False,46.3,2044,57.75,"2038, 2044"
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k-1,slope k = -1,-1.0,5,4,False,49.709160515890034,2038,57.92396560670301,2038
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k-2/3,slope k = -2/3,-0.6666666666666666,5,4,False,49.234854735965385,2038,56.50778477010107,2038
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k-1/3,slope k = -1/3,-0.3333333333333333,5,4,False,48.760548956040736,2038,56.01803825364856,2038
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k0,slope k = 0,0.0,5,4,False,48.28624317611608,2038,55.52829173719604,2038
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k+1/3,slope k = +1/3,0.3333333333333333,5,3,False,47.811937396191425,2038,55.03854522074355,"2038, 2044"
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k+2/3,slope k = +2/3,0.6666666666666666,5,2,False,47.33763161626678,2038,54.54879870429104,"2038, 2044, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",eia,EIA AEO High,False,k+1,slope k = +1,1.0,5,1,False,46.86332583634212,2038,54.05905218783853,"2038, 2044, 2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,snapshot,online-year snapshot (paper),,10,6,False,28.9,2032,62.7,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k-1,slope k = -1,-1.0,10,6,False,46.25650169865739,2041,58.76413013641976,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,6,False,46.229789885782324,2041,58.78931752457649,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,6,False,46.203078072907275,2041,59.23168039939372,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k0,slope k = 0,0.0,10,6,False,46.17636626003221,2041,59.674043274210945,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k+1/3,slope k = +1/3,0.3333333333333333,10,6,False,46.14965444715716,2041,60.11640614902816,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k+2/3,slope k = +2/3,0.6666666666666666,10,6,False,46.122942634282104,2041,60.558769023845386,"2032, 2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",aj,ATB Moderate,False,k+1,slope k = +1,1.0,10,7,False,46.09623082140705,2041,61.00113189866261,"2035, 2038, 2041"
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,snapshot,online-year snapshot (paper),,10,8,False,46.6,2047,73.6,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k-1,slope k = -1,-1.0,10,9,False,47.49466443844921,2050,75.23856078041237,2050
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,9,False,47.196442958966145,2050,75.0869079006207,2050
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,8,False,46.89822147948307,2050,74.93525502082903,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k0,slope k = 0,0.0,10,8,False,46.6,2050,74.78360214103735,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k+1/3,slope k = +1/3,0.3333333333333333,10,8,False,46.30177852051693,2050,74.6319492612457,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k+2/3,slope k = +2/3,0.6666666666666666,10,8,False,46.00355704103386,2050,74.48029638145402,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",iaea,IAEA High,False,k+1,slope k = +1,1.0,10,8,False,45.204773494544746,2047,74.32864350166236,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,snapshot,online-year snapshot (paper),,10,10,True,51.05,2047,64.5,
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k-1,slope k = -1,-1.0,10,9,False,48.8555450849923,2050,66.54095719164637,2050
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k-2/3,slope k = -2/3,-0.6666666666666666,10,9,False,49.67036338999487,2050,66.45269842951393,2050
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,50.48518169499743,2050,66.36443966738152,
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k0,slope k = 0,0.0,10,10,True,51.300000000000004,2050,66.27618090524909,
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,52.114818305002565,2050,66.18792214311664,
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,52.929636610005126,2050,66.09966338098423,
+gashi_step4,"high gas, step 4 (18 runs)",mck,McKinsey,False,k+1,slope k = +1,1.0,10,10,True,53.410718158371594,2035,66.01140461885178,
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,snapshot,online-year snapshot (paper),,10,10,True,54.449999999999996,2047,73.6,
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k-1,slope k = -1,-1.0,10,8,False,38.717486488921175,2050,78.07369429743478,"2047, 2050"
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,9,False,46.56165765928078,2050,78.32757870355637,2050
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,54.40582882964039,2050,78.58146310967791,
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k0,slope k = 0,0.0,10,10,True,60.58551779453637,2034,78.8353475157995,
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,61.473373751459135,2034,79.08923192192107,
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,62.36122970838189,2034,79.34311632804265,
+gashi_step4,"high gas, step 4 (18 runs)",cop28,COP28,True,k+1,slope k = +1,1.0,10,10,True,63.24908566530466,2034,85.78251351107883,
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,snapshot,online-year snapshot (paper),,10,8,False,40.8,2032,85.25,"2032, 2034"
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k-1,slope k = -1,-1.0,10,9,False,44.48709646065358,2050,68.79360227039551,2050
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k-2/3,slope k = -2/3,-0.6666666666666666,10,10,True,57.06617757821167,2034,70.75103902977747,
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k-1/3,slope k = -1/3,-0.3333333333333333,10,10,True,58.55319362504831,2032,74.51721827122377,
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k0,slope k = 0,0.0,10,10,True,59.700650437744486,2032,85.25,
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k+1/3,slope k = +1/3,0.3333333333333333,10,10,True,60.84810725044066,2032,98.83763451311547,
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k+2/3,slope k = +2/3,0.6666666666666666,10,10,True,61.995564063136854,2032,112.40872836501585,
+gashi_step4,"high gas, step 4 (18 runs)",eo,2025 EO,True,k+1,slope k = +1,1.0,10,10,True,63.14302087583303,2032,123.09684709150437,

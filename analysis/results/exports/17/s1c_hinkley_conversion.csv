@@ -1,0 +1,8 @@
+variant,strike_2012_gbp,cpi_numerator,cpi_denominator,strike_gbp,usd_per_gbp,us_deflator_factor,strike_2025_usd_per_MWh,note
+"primary: 2025 annual CPI over the contract base CPI (Nov 2011), 2025 annual FX",92.5,138.4,94.6,135.32769556025372,1.3192,1.0,178.5242959830867,"2025 GBP at the annual-average price level, converted at the 2025 annual-average rate"
+"contract value in force from 1 Apr 2025 (Feb 2025 CPI), 2025 annual FX",92.5,136.0,94.6,132.98097251585625,1.3192,1.0,175.42849894291757,the indexed strike the CfD formula sets for April 2025 to March 2026
+"base = 2012 annual CPI instead of Nov 2011, 2025 annual FX",92.5,138.4,96.1,133.21540062434966,1.3192,1.0,175.73775650364206,the reading '2012 prices' = 2012 annual average; not the contract's definition
+"low: contract value from 1 Apr 2025, lowest 2025 monthly FX (Jan)",92.5,136.0,94.6,132.98097251585625,1.2354,1.0,164.28469344608882,
+"high: 2025 annual CPI, highest 2025 monthly FX (Jun)",92.5,138.4,94.6,135.32769556025372,1.3577,1.0,183.73441226215647,
+"Sizewell C Condition met: GBP 89.50 base, primary conversion",89.5,138.4,94.6,130.938689217759,1.3192,1.0,172.73431881606766,CfD 14.1: the GBP 3 uplift is removed once the Sizewell C Condition is satisfied; not verified whether met
+"route B: 2012 GBP at 2012 FX, then US deflator 2012->2025",92.5,1.0,1.0,92.5,1.5853,1.3997199883466236,205.25528902114596,converts in 2012 and inflates with the model's US deflator; sterling has fallen since 2012

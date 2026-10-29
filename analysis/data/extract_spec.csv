@@ -30,6 +30,7 @@ heat_rate,all,nuclear|nuclear-smr,,,heat rate of nuclear techs by vintage region
 cost_vom,all,nuclear|nuclear-smr,,,variable O&M cost of nuclear techs by vintage region year
 cap,all,,national_except:nuclear|nuclear-smr,,capacity (MW); nuclear rows by region; other techs summed nationally (r = national)
 cap_new_ann,all,,national_except:nuclear|nuclear-smr,,annualized new capacity (MW/yr); nuclear by region; other techs national
+cap_new_ivrt,smr100;step4;ratedesign;ratedesign2;batch3,nuclear-smr,,i;r;t,new SMR capacity by region and year (MW) summed over vintage v; the weights of the lifetime-value and capacity-weighted national-rate tests (notebook 17)
 gen_ann,all,,national_except:nuclear|nuclear-smr,,annual generation (MWh); nuclear by region; other techs national
 ret_ann,all,,national_except:nuclear|nuclear-smr,,annualized retirements (MW/yr); nuclear by region; other techs national
 cap_nat,all,,,,national capacity by tech and year

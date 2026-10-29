@@ -1,0 +1,496 @@
+target,target_name,cohort_year,line,path,mu,n,value_pct,label
+aj,ATB Moderate,2031,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.23,
+aj,ATB Moderate,2032,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,47.74,
+aj,ATB Moderate,2033,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,72.63,
+aj,ATB Moderate,2034,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,70.62,
+aj,ATB Moderate,2035,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.56,
+aj,ATB Moderate,2038,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,70.35,
+aj,ATB Moderate,2041,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,61.970000000000006,
+aj,ATB Moderate,2044,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,63.129999999999995,
+aj,ATB Moderate,2047,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,62.69,
+aj,ATB Moderate,2050,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,68.17,
+aj,ATB Moderate,2031,"lifetime valuation, mu = +1",k+1,1.0,11,64.94515129985732,−1.5%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = +1",k+1,1.0,11,62.15101820068715,−1.5%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = +1",k+1,1.0,11,74.66191052266488,−1.5%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = +1",k+1,1.0,11,72.59761136346081,−1.5%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = +1",k+1,1.0,11,70.53612846844194,−1.5%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = +1",k+1,1.0,11,75.68964243431151,−1.5%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = +1",k+1,1.0,11,72.43057040778943,−1.5%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = +1",k+1,1.0,11,76.46954225285413,−1.5%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = +1",k+1,1.0,11,77.93807162367071,−1.5%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = +1",k+1,1.0,11,80.64308322885135,−1.5%/yr
+aj,ATB Moderate,2031,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,64.46331630981499,−0.5%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,61.51657623582988,−0.5%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,73.83468630932745,−0.5%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,71.79691514207767,−0.5%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,69.68814424226959,−0.5%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,73.70341693316057,−0.5%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,68.81926438024841,−0.5%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,69.36575147255567,−0.5%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,67.93796281008001,−0.5%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,65.94769440961711,−0.5%/yr
+aj,ATB Moderate,2031,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,64.70423380483615,−1.0%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,61.833797218258525,−1.0%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,74.24829841599616,−1.0%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,72.19726325276923,−1.0%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,70.11213635535576,−1.0%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,74.77963959163286,−1.0%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,70.90670910498224,−1.0%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,73.83574218714811,−1.0%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,74.20625165115327,−1.0%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,73.29538881923423,−1.0%/yr
+aj,ATB Moderate,2031,"lifetime valuation, mu = −1",k-1,-1.0,11,63.49964632973035,+1.5%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = −1",k-1,-1.0,11,60.247692306115354,+1.5%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = −1",k-1,-1.0,11,72.18023788265259,+1.5%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = −1",k-1,-1.0,11,70.19552269931137,+1.5%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = −1",k-1,-1.0,11,67.79830472014271,+1.5%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = −1",k-1,-1.0,11,68.89626805796564,+1.5%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = −1",k-1,-1.0,11,57.25221685921409,+1.5%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = −1",k-1,-1.0,11,51.48578861418598,+1.5%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = −1",k-1,-1.0,11,43.312369681174445,+1.5%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = −1",k-1,-1.0,11,40.17223959393887,+1.5%/yr
+aj,ATB Moderate,2031,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,63.98148131977267,+0.5%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,60.88213427097262,+0.5%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,73.00746209599002,+0.5%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,70.9962189206945,+0.5%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,68.74675224416444,+0.5%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,71.2998424955631,+0.5%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,63.03574061973124,+0.5%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,60.42577004337082,+0.5%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,55.4013851279335,+0.5%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,51.25230559038288,+0.5%/yr
+aj,ATB Moderate,2031,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,63.740563824751504,+1.0%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,60.564913288543984,+1.0%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,72.59384998932131,+1.0%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,70.59587081000292,+1.0%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,68.27252848215359,+1.0%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,70.09805527676438,+1.0%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,60.14397873947267,+1.0%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,55.9557793287784,+1.0%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,49.13309628686024,+1.0%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,45.61482639595925,+1.0%/yr
+aj,ATB Moderate,2031,"lifetime valuation, mu = 0",k0,0.0,11,64.22239881479383,0%/yr
+aj,ATB Moderate,2032,"lifetime valuation, mu = 0",k0,0.0,11,61.19935525340126,0%/yr
+aj,ATB Moderate,2033,"lifetime valuation, mu = 0",k0,0.0,11,73.42107420265874,0%/yr
+aj,ATB Moderate,2034,"lifetime valuation, mu = 0",k0,0.0,11,71.39656703138607,0%/yr
+aj,ATB Moderate,2035,"lifetime valuation, mu = 0",k0,0.0,11,69.2209760061753,0%/yr
+aj,ATB Moderate,2038,"lifetime valuation, mu = 0",k0,0.0,11,72.50162971436185,0%/yr
+aj,ATB Moderate,2041,"lifetime valuation, mu = 0",k0,0.0,11,65.92750249998983,0%/yr
+aj,ATB Moderate,2044,"lifetime valuation, mu = 0",k0,0.0,11,64.89576075796325,0%/yr
+aj,ATB Moderate,2047,"lifetime valuation, mu = 0",k0,0.0,11,61.669673969006745,0%/yr
+aj,ATB Moderate,2050,"lifetime valuation, mu = 0",k0,0.0,11,58.599999999999994,0%/yr
+aj,ATB Moderate,2031,"online-year valuation, median of the solved samples",snapshot,,11,62.0,
+aj,ATB Moderate,2032,"online-year valuation, median of the solved samples",snapshot,,11,41.199999999999996,
+aj,ATB Moderate,2033,"online-year valuation, median of the solved samples",snapshot,,11,69.89999999999999,
+aj,ATB Moderate,2034,"online-year valuation, median of the solved samples",snapshot,,11,64.60000000000001,
+aj,ATB Moderate,2035,"online-year valuation, median of the solved samples",snapshot,,11,62.6,
+aj,ATB Moderate,2038,"online-year valuation, median of the solved samples",snapshot,,11,65.4,
+aj,ATB Moderate,2041,"online-year valuation, median of the solved samples",snapshot,,11,52.6,
+aj,ATB Moderate,2044,"online-year valuation, median of the solved samples",snapshot,,11,54.300000000000004,
+aj,ATB Moderate,2047,"online-year valuation, median of the solved samples",snapshot,,11,53.300000000000004,
+aj,ATB Moderate,2050,"online-year valuation, median of the solved samples",snapshot,,11,58.599999999999994,
+cop28,COP28,2031,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,79.09,
+cop28,COP28,2032,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.84,
+cop28,COP28,2033,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,74.11,
+cop28,COP28,2034,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,69.44,
+cop28,COP28,2035,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.05,
+cop28,COP28,2038,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,63.33,
+cop28,COP28,2041,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,64.25999999999999,
+cop28,COP28,2044,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,68.14,
+cop28,COP28,2047,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,72.67,
+cop28,COP28,2050,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,79.29,
+cop28,COP28,2031,"lifetime valuation, mu = +1",k+1,1.0,11,83.88487910125852,−2.9%/yr
+cop28,COP28,2032,"lifetime valuation, mu = +1",k+1,1.0,11,85.54126614444127,−2.9%/yr
+cop28,COP28,2033,"lifetime valuation, mu = +1",k+1,1.0,11,86.7355022990952,−2.9%/yr
+cop28,COP28,2034,"lifetime valuation, mu = +1",k+1,1.0,11,84.55192140024059,−2.9%/yr
+cop28,COP28,2035,"lifetime valuation, mu = +1",k+1,1.0,11,84.46659428735695,−2.9%/yr
+cop28,COP28,2038,"lifetime valuation, mu = +1",k+1,1.0,11,89.25312361950874,−2.9%/yr
+cop28,COP28,2041,"lifetime valuation, mu = +1",k+1,1.0,11,95.26875639020948,−2.9%/yr
+cop28,COP28,2044,"lifetime valuation, mu = +1",k+1,1.0,11,100.47732119491901,−2.9%/yr
+cop28,COP28,2047,"lifetime valuation, mu = +1",k+1,1.0,11,104.77629544400999,−2.9%/yr
+cop28,COP28,2050,"lifetime valuation, mu = +1",k+1,1.0,11,109.86434539319991,−2.9%/yr
+cop28,COP28,2031,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,83.20635866364618,−1.0%/yr
+cop28,COP28,2032,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,84.39650693247334,−1.0%/yr
+cop28,COP28,2033,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,85.1628828196252,−1.0%/yr
+cop28,COP28,2034,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,82.54269079955972,−1.0%/yr
+cop28,COP28,2035,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,81.86190840290898,−1.0%/yr
+cop28,COP28,2038,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,84.50107231323993,−1.0%/yr
+cop28,COP28,2041,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,87.91786963102962,−1.0%/yr
+cop28,COP28,2044,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,89.99499784231477,−1.0%/yr
+cop28,COP28,2047,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,91.66975365440051,−1.0%/yr
+cop28,COP28,2050,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,92.9692960946668,−1.0%/yr
+cop28,COP28,2031,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,83.54561888245236,−1.9%/yr
+cop28,COP28,2032,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,84.96888653845731,−1.9%/yr
+cop28,COP28,2033,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,85.94919255936018,−1.9%/yr
+cop28,COP28,2034,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,83.54730609990014,−1.9%/yr
+cop28,COP28,2035,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,83.16425134513298,−1.9%/yr
+cop28,COP28,2038,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,86.87709796637435,−1.9%/yr
+cop28,COP28,2041,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,91.59331301061955,−1.9%/yr
+cop28,COP28,2044,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,95.7943737618309,−1.9%/yr
+cop28,COP28,2047,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,100.12303957476311,−1.9%/yr
+cop28,COP28,2050,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,103.31548365119177,−1.9%/yr
+cop28,COP28,2031,"lifetime valuation, mu = −1",k-1,-1.0,11,81.84931778842152,+2.9%/yr
+cop28,COP28,2032,"lifetime valuation, mu = −1",k-1,-1.0,11,82.10698850853755,+2.9%/yr
+cop28,COP28,2033,"lifetime valuation, mu = −1",k-1,-1.0,11,82.0176438606852,+2.9%/yr
+cop28,COP28,2034,"lifetime valuation, mu = −1",k-1,-1.0,11,78.52422959819798,+2.9%/yr
+cop28,COP28,2035,"lifetime valuation, mu = −1",k-1,-1.0,11,76.65253663401307,+2.9%/yr
+cop28,COP28,2038,"lifetime valuation, mu = −1",k-1,-1.0,11,74.99696970070234,+2.9%/yr
+cop28,COP28,2041,"lifetime valuation, mu = −1",k-1,-1.0,11,73.21609611266994,+2.9%/yr
+cop28,COP28,2044,"lifetime valuation, mu = −1",k-1,-1.0,11,66.79749416425037,+2.9%/yr
+cop28,COP28,2047,"lifetime valuation, mu = −1",k-1,-1.0,11,54.33608522300217,+2.9%/yr
+cop28,COP28,2050,"lifetime valuation, mu = −1",k-1,-1.0,11,44.322476107453454,+2.9%/yr
+cop28,COP28,2031,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,82.52783822603385,+1.0%/yr
+cop28,COP28,2032,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,83.25174772050545,+1.0%/yr
+cop28,COP28,2033,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,83.59026334015519,+1.0%/yr
+cop28,COP28,2034,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,80.53346019887884,+1.0%/yr
+cop28,COP28,2035,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,79.25722251846103,+1.0%/yr
+cop28,COP28,2038,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,79.74902100697113,+1.0%/yr
+cop28,COP28,2041,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,80.56698287184979,+1.0%/yr
+cop28,COP28,2044,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,78.39624600328257,+1.0%/yr
+cop28,COP28,2047,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,74.04377007742417,+1.0%/yr
+cop28,COP28,2050,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,70.63070390533318,+1.0%/yr
+cop28,COP28,2031,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,82.18857800722769,+1.9%/yr
+cop28,COP28,2032,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,82.67936811452148,+1.9%/yr
+cop28,COP28,2033,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,82.8039536004202,+1.9%/yr
+cop28,COP28,2034,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,79.52884489853841,+1.9%/yr
+cop28,COP28,2035,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,77.95487957623706,+1.9%/yr
+cop28,COP28,2038,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,77.37299535383674,+1.9%/yr
+cop28,COP28,2041,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,76.89153949225987,+1.9%/yr
+cop28,COP28,2044,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,72.59687008376649,+1.9%/yr
+cop28,COP28,2047,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,65.23077828893598,+1.9%/yr
+cop28,COP28,2050,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,58.91892520825669,+1.9%/yr
+cop28,COP28,2031,"lifetime valuation, mu = 0",k0,0.0,11,82.86709844484004,0%/yr
+cop28,COP28,2032,"lifetime valuation, mu = 0",k0,0.0,11,83.8241273264894,0%/yr
+cop28,COP28,2033,"lifetime valuation, mu = 0",k0,0.0,11,84.37657307989019,0%/yr
+cop28,COP28,2034,"lifetime valuation, mu = 0",k0,0.0,11,81.53807549921926,0%/yr
+cop28,COP28,2035,"lifetime valuation, mu = 0",k0,0.0,11,80.55956546068501,0%/yr
+cop28,COP28,2038,"lifetime valuation, mu = 0",k0,0.0,11,82.12504666010553,0%/yr
+cop28,COP28,2041,"lifetime valuation, mu = 0",k0,0.0,11,84.24242625143972,0%/yr
+cop28,COP28,2044,"lifetime valuation, mu = 0",k0,0.0,11,84.19562192279868,0%/yr
+cop28,COP28,2047,"lifetime valuation, mu = 0",k0,0.0,11,82.85676186591235,0%/yr
+cop28,COP28,2050,"lifetime valuation, mu = 0",k0,0.0,11,81.8,0%/yr
+cop28,COP28,2031,"online-year valuation, median of the solved samples",snapshot,,11,79.10000000000001,
+cop28,COP28,2032,"online-year valuation, median of the solved samples",snapshot,,11,71.7,
+cop28,COP28,2033,"online-year valuation, median of the solved samples",snapshot,,11,78.0,
+cop28,COP28,2034,"online-year valuation, median of the solved samples",snapshot,,11,72.6,
+cop28,COP28,2035,"online-year valuation, median of the solved samples",snapshot,,11,70.39999999999999,
+cop28,COP28,2038,"online-year valuation, median of the solved samples",snapshot,,11,65.9,
+cop28,COP28,2041,"online-year valuation, median of the solved samples",snapshot,,11,66.7,
+cop28,COP28,2044,"online-year valuation, median of the solved samples",snapshot,,11,70.7,
+cop28,COP28,2047,"online-year valuation, median of the solved samples",snapshot,,11,73.9,
+cop28,COP28,2050,"online-year valuation, median of the solved samples",snapshot,,11,81.8,
+eia,EIA AEO High,2038,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,70.91,
+eia,EIA AEO High,2041,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,61.68,
+eia,EIA AEO High,2044,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,52.400000000000006,
+eia,EIA AEO High,2047,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,49.21,
+eia,EIA AEO High,2050,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,54.66,
+eia,EIA AEO High,2038,"lifetime valuation, mu = +1",k+1,1.0,11,75.40684142351584,+0.08%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = +1",k+1,1.0,11,62.90498051354495,+0.08%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = +1",k+1,1.0,11,59.45728933335583,+0.08%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = +1",k+1,1.0,10,52.357741375304535,+0.08%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = +1",k+1,1.0,11,53.66071978065994,+0.08%/yr
+eia,EIA AEO High,2038,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,74.58941322220517,+0.03%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,62.82550075078678,+0.03%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,58.77027468120469,+0.03%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,10,55.32124576705238,+0.03%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,55.020239926886646,+0.03%/yr
+eia,EIA AEO High,2038,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,74.99812732286051,+0.06%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,62.86524063216585,+0.06%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,59.11378200728026,+0.06%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,10,53.839493571178465,+0.06%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,54.340479853773296,+0.06%/yr
+eia,EIA AEO High,2038,"lifetime valuation, mu = −1",k-1,-1.0,11,72.9545568195838,−0.08%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = −1",k-1,-1.0,11,62.66654122527042,−0.08%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = −1",k-1,-1.0,11,57.3962453769024,−0.08%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = −1",k-1,-1.0,10,61.14690325444745,−0.08%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = −1",k-1,-1.0,11,57.739280219340074,−0.08%/yr
+eia,EIA AEO High,2038,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,73.77198502089448,−0.03%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,62.746020988028604,−0.03%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,58.08326002905354,−0.03%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,10,58.284750158800236,−0.03%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,56.37976007311336,−0.03%/yr
+eia,EIA AEO High,2038,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,73.36327092023915,−0.06%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,62.70628110664952,−0.06%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,57.73975270297797,−0.06%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,10,59.76650235467416,−0.06%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,57.05952014622672,−0.06%/yr
+eia,EIA AEO High,2038,"lifetime valuation, mu = 0",k0,0.0,11,74.18069912154982,0%/yr
+eia,EIA AEO High,2041,"lifetime valuation, mu = 0",k0,0.0,11,62.7857608694077,0%/yr
+eia,EIA AEO High,2044,"lifetime valuation, mu = 0",k0,0.0,11,58.426767355129115,0%/yr
+eia,EIA AEO High,2047,"lifetime valuation, mu = 0",k0,0.0,10,56.80299796292631,0%/yr
+eia,EIA AEO High,2050,"lifetime valuation, mu = 0",k0,0.0,11,55.7,0%/yr
+eia,EIA AEO High,2038,"online-year valuation, median of the solved samples",snapshot,,11,70.39999999999999,
+eia,EIA AEO High,2041,"online-year valuation, median of the solved samples",snapshot,,11,62.6,
+eia,EIA AEO High,2044,"online-year valuation, median of the solved samples",snapshot,,11,57.599999999999994,
+eia,EIA AEO High,2047,"online-year valuation, median of the solved samples",snapshot,,10,52.400000000000006,
+eia,EIA AEO High,2050,"online-year valuation, median of the solved samples",snapshot,,11,55.7,
+eo,2025 EO,2031,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,81.14,
+eo,2025 EO,2032,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.61,
+eo,2025 EO,2033,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,74.64,
+eo,2025 EO,2034,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,71.2,
+eo,2025 EO,2035,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,68.27,
+eo,2025 EO,2038,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.07,
+eo,2025 EO,2041,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.72,
+eo,2025 EO,2044,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,75.08,
+eo,2025 EO,2047,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,81.34,
+eo,2025 EO,2050,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,86.72,
+eo,2025 EO,2031,"lifetime valuation, mu = +1",k+1,1.0,11,91.77348230972615,−3.1%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = +1",k+1,1.0,11,88.69296741990273,−3.1%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = +1",k+1,1.0,11,91.39600738626929,−3.1%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = +1",k+1,1.0,11,91.06657289620576,−3.1%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = +1",k+1,1.0,11,91.78916057358838,−3.1%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = +1",k+1,1.0,11,95.71375816908349,−3.1%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = +1",k+1,1.0,11,100.90758305082197,−3.1%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = +1",k+1,1.0,11,106.73156002322092,−3.1%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = +1",k+1,1.0,11,113.11942312136489,−3.1%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = +1",k+1,1.0,11,117.28787945084325,−3.1%/yr
+eo,2025 EO,2031,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,91.09525490907964,−1.0%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,87.53644258367443,−1.0%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,89.99913725803165,−1.0%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,89.30185826995356,−1.0%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,89.64784518953098,−1.0%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,92.06716940271177,−1.0%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,95.09645695592141,−1.0%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,98.26802709246974,−1.0%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,100.84301696809955,−1.0%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,101.82929315028109,−1.0%/yr
+eo,2025 EO,2031,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,91.4343686094029,−2.1%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,88.11470500178858,−2.1%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,90.69757232215048,−2.1%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,90.18421558307965,−2.1%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,90.71850288155967,−2.1%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,93.89046378589762,−2.1%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,98.00202000337168,−2.1%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,102.49979355784534,−2.1%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,106.98122004473223,−2.1%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,109.55858630056217,−2.1%/yr
+eo,2025 EO,2031,"lifetime valuation, mu = −1",k-1,-1.0,11,89.73880010778664,+3.1%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = −1",k-1,-1.0,11,85.22339291121783,+3.1%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = −1",k-1,-1.0,11,87.20539700155636,+3.1%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = −1",k-1,-1.0,11,85.77242901744913,+3.1%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = −1",k-1,-1.0,11,85.3652144214162,+3.1%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = −1",k-1,-1.0,11,83.80119785998184,+3.1%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = −1",k-1,-1.0,11,79.8626692279784,+3.1%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = −1",k-1,-1.0,11,73.53763036600067,+3.1%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = −1",k-1,-1.0,11,61.63267954118999,+3.1%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = −1",k-1,-1.0,11,55.64546720539123,+3.1%/yr
+eo,2025 EO,2031,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,90.41702750843315,+1.0%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,86.37991774744613,+1.0%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,88.602267129794,+1.0%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,87.53714364370134,+1.0%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,87.5065298054736,+1.0%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,88.42058063634003,+1.0%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,89.28533086102085,+1.0%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,89.80449416171857,+1.0%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,87.62510463183811,+1.0%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,82.29594988907401,+1.0%/yr
+eo,2025 EO,2031,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,90.07791380810988,+2.1%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,85.80165532933196,+2.1%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,87.90383206567518,+2.1%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,86.65478633057522,+2.1%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,86.4358721134449,+2.1%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,86.5972862531542,+2.1%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,85.54214413815066,+2.1%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,82.05411841941924,+2.1%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,74.30175645318575,+2.1%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,64.49189977814804,+2.1%/yr
+eo,2025 EO,2031,"lifetime valuation, mu = 0",k0,0.0,11,90.7561412087564,0%/yr
+eo,2025 EO,2032,"lifetime valuation, mu = 0",k0,0.0,11,86.95818016556028,0%/yr
+eo,2025 EO,2033,"lifetime valuation, mu = 0",k0,0.0,11,89.30070219391283,0%/yr
+eo,2025 EO,2034,"lifetime valuation, mu = 0",k0,0.0,11,88.41950095682743,0%/yr
+eo,2025 EO,2035,"lifetime valuation, mu = 0",k0,0.0,11,88.57718749750228,0%/yr
+eo,2025 EO,2038,"lifetime valuation, mu = 0",k0,0.0,11,90.2438750195259,0%/yr
+eo,2025 EO,2041,"lifetime valuation, mu = 0",k0,0.0,11,92.19089390847112,0%/yr
+eo,2025 EO,2044,"lifetime valuation, mu = 0",k0,0.0,11,94.03626062709414,0%/yr
+eo,2025 EO,2047,"lifetime valuation, mu = 0",k0,0.0,11,94.70481389146686,0%/yr
+eo,2025 EO,2050,"lifetime valuation, mu = 0",k0,0.0,11,94.1,0%/yr
+eo,2025 EO,2031,"online-year valuation, median of the solved samples",snapshot,,11,84.5,
+eo,2025 EO,2032,"online-year valuation, median of the solved samples",snapshot,,11,72.8,
+eo,2025 EO,2033,"online-year valuation, median of the solved samples",snapshot,,11,80.5,
+eo,2025 EO,2034,"online-year valuation, median of the solved samples",snapshot,,11,77.8,
+eo,2025 EO,2035,"online-year valuation, median of the solved samples",snapshot,,11,73.7,
+eo,2025 EO,2038,"online-year valuation, median of the solved samples",snapshot,,11,70.5,
+eo,2025 EO,2041,"online-year valuation, median of the solved samples",snapshot,,11,69.69999999999999,
+eo,2025 EO,2044,"online-year valuation, median of the solved samples",snapshot,,11,80.4,
+eo,2025 EO,2047,"online-year valuation, median of the solved samples",snapshot,,11,90.0,
+eo,2025 EO,2050,"online-year valuation, median of the solved samples",snapshot,,11,94.1,
+iaea,IAEA High,2031,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,75.94999999999999,
+iaea,IAEA High,2032,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,68.15,
+iaea,IAEA High,2033,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,73.17,
+iaea,IAEA High,2034,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,68.39,
+iaea,IAEA High,2035,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,66.28,
+iaea,IAEA High,2038,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,65.5,
+iaea,IAEA High,2041,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,62.82,
+iaea,IAEA High,2044,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,62.86000000000001,
+iaea,IAEA High,2047,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,60.22,
+iaea,IAEA High,2050,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,65.91,
+iaea,IAEA High,2031,"lifetime valuation, mu = +1",k+1,1.0,11,73.94022386385447,−1.1%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = +1",k+1,1.0,11,70.9477839614051,−1.1%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = +1",k+1,1.0,11,66.15771538932641,−1.1%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = +1",k+1,1.0,11,63.458216530026725,−1.1%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = +1",k+1,1.0,11,60.21284205239099,−1.1%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = +1",k+1,1.0,11,64.18491221696193,−1.1%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = +1",k+1,1.0,10,73.04692561344123,−1.1%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = +1",k+1,1.0,10,73.51861928394244,−1.1%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = +1",k+1,1.0,10,72.3594183946086,−1.1%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = +1",k+1,1.0,10,76.54995052397948,−1.1%/yr
+iaea,IAEA High,2031,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,73.59691963090621,−0.4%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,70.06682339501116,−0.4%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,65.1830391072917,−0.4%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,62.639341220822566,−0.4%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,59.579035008564986,−0.4%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,62.67339163908955,−0.4%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,10,69.62584497323648,−0.4%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,10,68.90403475422842,−0.4%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,10,66.36999727691804,−0.4%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,10,67.88331684132649,−0.4%/yr
+iaea,IAEA High,2031,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,73.76857174738034,−0.7%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,70.50730367820812,−0.7%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,65.67037724830905,−0.7%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,63.04877887542464,−0.7%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,59.89593853047799,−0.7%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,63.42915192802573,−0.7%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,10,71.33638529333885,−0.7%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,10,71.21132701908543,−0.7%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,10,69.36470783576331,−0.7%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,10,72.21663368265298,−0.7%/yr
+iaea,IAEA High,2031,"lifetime valuation, mu = −1",k-1,-1.0,11,72.91031116500967,+1.1%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = −1",k-1,-1.0,11,68.30490226222332,+1.1%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = −1",k-1,-1.0,11,63.23368654322232,+1.1%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = −1",k-1,-1.0,11,61.00159060241425,+1.1%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = −1",k-1,-1.0,11,58.311420920912994,+1.1%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = −1",k-1,-1.0,11,59.65035048334478,+1.1%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = −1",k-1,-1.0,10,62.783683692826976,+1.1%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = −1",k-1,-1.0,10,59.674865694800374,+1.1%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = −1",k-1,-1.0,10,54.39115504153691,+1.1%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = −1",k-1,-1.0,10,50.55004947602052,+1.1%/yr
+iaea,IAEA High,2031,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,73.25361539795794,+0.4%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,69.18586282861726,+0.4%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,64.20836282525701,+0.4%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,61.820465911618406,+0.4%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,58.94522796473899,+0.4%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,61.16187106121716,+0.4%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,10,66.20476433303173,+0.4%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,10,64.2894502245144,+0.4%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,10,60.38057615922747,+0.4%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,10,59.21668315867351,+0.4%/yr
+iaea,IAEA High,2031,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,73.08196328148381,+0.7%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,68.74538254542028,+0.7%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,63.721024684239666,+0.7%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,61.41102825701632,+0.7%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,58.628324442825985,+0.7%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,60.40611077228096,+0.7%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,10,64.49422401292935,+0.7%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,10,61.98215795965738,+0.7%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,10,57.38586560038219,+0.7%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,10,54.883366317347026,+0.7%/yr
+iaea,IAEA High,2031,"lifetime valuation, mu = 0",k0,0.0,11,73.42526751443208,0%/yr
+iaea,IAEA High,2032,"lifetime valuation, mu = 0",k0,0.0,11,69.62634311181421,0%/yr
+iaea,IAEA High,2033,"lifetime valuation, mu = 0",k0,0.0,11,64.69570096627436,0%/yr
+iaea,IAEA High,2034,"lifetime valuation, mu = 0",k0,0.0,11,62.22990356622048,0%/yr
+iaea,IAEA High,2035,"lifetime valuation, mu = 0",k0,0.0,11,59.26213148665198,0%/yr
+iaea,IAEA High,2038,"lifetime valuation, mu = 0",k0,0.0,11,61.91763135015334,0%/yr
+iaea,IAEA High,2041,"lifetime valuation, mu = 0",k0,0.0,10,67.91530465313411,0%/yr
+iaea,IAEA High,2044,"lifetime valuation, mu = 0",k0,0.0,10,66.5967424893714,0%/yr
+iaea,IAEA High,2047,"lifetime valuation, mu = 0",k0,0.0,10,63.37528671807276,0%/yr
+iaea,IAEA High,2050,"lifetime valuation, mu = 0",k0,0.0,10,63.55,0%/yr
+iaea,IAEA High,2031,"online-year valuation, median of the solved samples",snapshot,,11,72.0,
+iaea,IAEA High,2032,"online-year valuation, median of the solved samples",snapshot,,11,55.2,
+iaea,IAEA High,2033,"online-year valuation, median of the solved samples",snapshot,,11,59.9,
+iaea,IAEA High,2034,"online-year valuation, median of the solved samples",snapshot,,11,55.900000000000006,
+iaea,IAEA High,2035,"online-year valuation, median of the solved samples",snapshot,,11,53.7,
+iaea,IAEA High,2038,"online-year valuation, median of the solved samples",snapshot,,11,56.10000000000001,
+iaea,IAEA High,2041,"online-year valuation, median of the solved samples",snapshot,,10,60.20000000000001,
+iaea,IAEA High,2044,"online-year valuation, median of the solved samples",snapshot,,10,60.099999999999994,
+iaea,IAEA High,2047,"online-year valuation, median of the solved samples",snapshot,,10,57.25,
+iaea,IAEA High,2050,"online-year valuation, median of the solved samples",snapshot,,10,63.55,
+mck,McKinsey,2031,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,76.4,
+mck,McKinsey,2032,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,69.39,
+mck,McKinsey,2033,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,73.63,
+mck,McKinsey,2034,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,69.55,
+mck,McKinsey,2035,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,67.51,
+mck,McKinsey,2038,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,66.47999999999999,
+mck,McKinsey,2041,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,65.16,
+mck,McKinsey,2044,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,64.86,
+mck,McKinsey,2047,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,64.72,
+mck,McKinsey,2050,"online-year valuation, median of the 10,000 cost samples (main-text Fig. 4a)",fig4a,,10000,68.45,
+mck,McKinsey,2031,"lifetime valuation, mu = +1",k+1,1.0,11,78.82055455421533,−1.4%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = +1",k+1,1.0,11,82.44150763229075,−1.4%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = +1",k+1,1.0,11,79.73276850842282,−1.4%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = +1",k+1,1.0,11,78.60823800128212,−1.4%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = +1",k+1,1.0,11,78.28241954116056,−1.4%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = +1",k+1,1.0,11,80.2643828524022,−1.4%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = +1",k+1,1.0,11,83.49710567352086,−1.4%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = +1",k+1,1.0,11,84.4868469814207,−1.4%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = +1",k+1,1.0,11,83.05002441588101,−1.4%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = +1",k+1,1.0,11,84.39668069798208,−1.4%/yr
+mck,McKinsey,2031,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,78.46905460139708,−0.5%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,81.61480202761767,−0.5%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,78.72998670291507,−0.5%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,77.71198915834951,−0.5%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,77.50046944039391,−0.5%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,78.63665573220999,−0.5%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,80.28608309395953,−0.5%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,77.80700433874868,−0.5%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,73.52882875511023,−0.5%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = +1/3",k+1/3,0.3333333333333333,11,72.53222689932737,−0.5%/yr
+mck,McKinsey,2031,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,78.6448045778062,−0.9%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,82.02815482995422,−0.9%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,79.23137760566894,−0.9%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,78.16011357981581,−0.9%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,77.89144449077725,−0.9%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,79.45051929230608,−0.9%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,81.8915943837402,−0.9%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,81.1469256600847,−0.9%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,78.28942658549562,−0.9%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = +2/3",k+2/3,0.6666666666666666,11,78.46445379865472,−0.9%/yr
+mck,McKinsey,2031,"lifetime valuation, mu = −1",k-1,-1.0,11,77.76605469576059,+1.4%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = −1",k-1,-1.0,11,79.96139081827148,+1.4%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = −1",k-1,-1.0,11,76.72442309189955,+1.4%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = −1",k-1,-1.0,11,75.91949147248425,+1.4%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = −1",k-1,-1.0,11,75.93656923886061,+1.4%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = −1",k-1,-1.0,11,74.59086248209591,+1.4%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = −1",k-1,-1.0,11,71.00063180239002,+1.4%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = −1",k-1,-1.0,11,64.4473190534047,+1.4%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = −1",k-1,-1.0,11,57.31203832393553,+1.4%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = −1",k-1,-1.0,11,52.08854422487966,+1.4%/yr
+mck,McKinsey,2031,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,78.11755464857883,+0.5%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,80.78809642294456,+0.5%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,77.7272048974073,+0.5%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,76.81574031541687,+0.5%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,76.71851933962728,+0.5%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,76.90584490419877,+0.5%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,75.72981491834837,+0.5%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,71.12716169607668,+0.5%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,64.69793784139816,+0.5%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = −1/3",k-1/3,-0.3333333333333333,11,62.162848074959896,+0.5%/yr
+mck,McKinsey,2031,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,77.94180467216971,+0.9%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,80.37474362060803,+0.9%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,77.22581399465342,+0.9%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,76.36761589395056,+0.9%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,76.32754428924396,+0.9%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,75.74835369314732,+0.9%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,73.36522336036919,+0.9%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,67.7872403747407,+0.9%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,61.00498808266684,+0.9%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = −2/3",k-2/3,-0.6666666666666666,11,57.12569614991978,+0.9%/yr
+mck,McKinsey,2031,"lifetime valuation, mu = 0",k0,0.0,11,78.29330462498797,0%/yr
+mck,McKinsey,2032,"lifetime valuation, mu = 0",k0,0.0,11,81.20144922528112,0%/yr
+mck,McKinsey,2033,"lifetime valuation, mu = 0",k0,0.0,11,78.22859580016119,0%/yr
+mck,McKinsey,2034,"lifetime valuation, mu = 0",k0,0.0,11,77.26386473688319,0%/yr
+mck,McKinsey,2035,"lifetime valuation, mu = 0",k0,0.0,11,77.1094943900106,0%/yr
+mck,McKinsey,2038,"lifetime valuation, mu = 0",k0,0.0,11,77.82279217211385,0%/yr
+mck,McKinsey,2041,"lifetime valuation, mu = 0",k0,0.0,11,78.09440647632756,0%/yr
+mck,McKinsey,2044,"lifetime valuation, mu = 0",k0,0.0,11,74.46708301741269,0%/yr
+mck,McKinsey,2047,"lifetime valuation, mu = 0",k0,0.0,11,68.76823092472483,0%/yr
+mck,McKinsey,2050,"lifetime valuation, mu = 0",k0,0.0,11,67.2,0%/yr
+mck,McKinsey,2031,"online-year valuation, median of the solved samples",snapshot,,11,76.3,
+mck,McKinsey,2032,"online-year valuation, median of the solved samples",snapshot,,11,68.5,
+mck,McKinsey,2033,"online-year valuation, median of the solved samples",snapshot,,11,73.2,
+mck,McKinsey,2034,"online-year valuation, median of the solved samples",snapshot,,11,71.0,
+mck,McKinsey,2035,"online-year valuation, median of the solved samples",snapshot,,11,71.2,
+mck,McKinsey,2038,"online-year valuation, median of the solved samples",snapshot,,11,69.3,
+mck,McKinsey,2041,"online-year valuation, median of the solved samples",snapshot,,11,67.30000000000001,
+mck,McKinsey,2044,"online-year valuation, median of the solved samples",snapshot,,11,65.2,
+mck,McKinsey,2047,"online-year valuation, median of the solved samples",snapshot,,11,63.9,
+mck,McKinsey,2050,"online-year valuation, median of the solved samples",snapshot,,11,67.2,

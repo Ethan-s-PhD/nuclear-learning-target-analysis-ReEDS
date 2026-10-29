@@ -41,6 +41,7 @@ batch3,cap,149,2,237743,404353,171d0f274dd070e9,
 batch3,cap_nat,149,2,132146,248362,4466327fc2d341cd,
 batch3,cap_new_ann,149,2,87001,334489,92f252c21a1e3b7f,
 batch3,cap_new_ann_nat,149,2,65256,198749,ff31f3ff95bfce97,
+batch3,cap_new_ivrt,141,2,22691,142397,e2a25a7a8c5c46bb,
 batch3,co2_price,54,97,269,4053,924a3abaac7063f3,
 batch3,cost_cap,149,2,989658,392408,87543324b4aef886,
 batch3,cost_cap_fin_mult,149,2,230354,71448,148363ee7357744e,
@@ -196,6 +197,7 @@ ratedesign,cap,66,0,116586,212114,171d0f274dd070e9,
 ratedesign,cap_nat,66,0,58887,107270,4466327fc2d341cd,
 ratedesign,cap_new_ann,66,0,40415,164097,92f252c21a1e3b7f,
 ratedesign,cap_new_ann_nat,66,0,27876,84237,ff31f3ff95bfce97,
+ratedesign,cap_new_ivrt,66,0,13005,76545,e2a25a7a8c5c46bb,
 ratedesign,cost_cap,66,0,443232,158676,87543324b4aef886,
 ratedesign,cost_cap_fin_mult,66,0,103884,78163,148363ee7357744e,
 ratedesign,cost_cap_fin_mult_noITC,66,0,103884,26259,2980d3110537ec22,
@@ -235,6 +237,7 @@ ratedesign2,cap,93,0,148364,220168,171d0f274dd070e9,
 ratedesign2,cap_nat,93,0,82323,129663,4466327fc2d341cd,
 ratedesign2,cap_new_ann,93,0,51789,172855,92f252c21a1e3b7f,
 ratedesign2,cap_new_ann_nat,93,0,40524,103083,ff31f3ff95bfce97,
+ratedesign2,cap_new_ivrt,92,0,11881,66994,e2a25a7a8c5c46bb,
 ratedesign2,cost_cap,93,0,617706,207796,87543324b4aef886,
 ratedesign2,cost_cap_fin_mult,93,0,143778,82258,148363ee7357744e,
 ratedesign2,cost_cap_fin_mult_noITC,93,0,143778,50624,2980d3110537ec22,
@@ -274,6 +277,7 @@ smr100,cap,28,0,42428,74007,171d0f274dd070e9,smr100_eia_lo;smr100_eia_mid;smr100
 smr100,cap_nat,28,0,24226,47447,4466327fc2d341cd,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
 smr100,cap_new_ann,28,0,15268,57859,92f252c21a1e3b7f,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
 smr100,cap_new_ann_nat,28,0,12107,37326,ff31f3ff95bfce97,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
+smr100,cap_new_ivrt,22,0,2543,18596,e2a25a7a8c5c46bb,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
 smr100,cost_cap,28,0,185976,67591,87543324b4aef886,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
 smr100,cost_cap_fin_mult,28,0,1187763,560352,760e3b1676cef98d,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
 smr100,cost_cap_fin_mult_noITC,28,0,1187763,500016,f3fca5305b4bf3a1,smr100_eia_lo;smr100_eia_mid;smr100_eia_hi
@@ -313,6 +317,7 @@ step4,cap,120,0,187723,314724,171d0f274dd070e9,
 step4,cap_nat,120,0,106789,200911,4466327fc2d341cd,
 step4,cap_new_ann,120,0,67548,257553,92f252c21a1e3b7f,
 step4,cap_new_ann_nat,120,0,53284,158140,ff31f3ff95bfce97,
+step4,cap_new_ivrt,108,0,13554,85456,e2a25a7a8c5c46bb,
 step4,cost_cap,120,0,797040,273272,87543324b4aef886,
 step4,cost_cap_fin_mult,120,0,185520,80815,148363ee7357744e,
 step4,cost_cap_fin_mult_noITC,120,0,185520,80815,2980d3110537ec22,

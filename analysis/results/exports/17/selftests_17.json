@@ -1,0 +1,63 @@
+{
+  "T1_discount_weights": {
+    "PASS": true,
+    "d_real_input": 1.0535847804878051,
+    "crf_exact": 0.0677335711565461,
+    "pvf_onm": 14.764506,
+    "d_star": 1.0535800498949173,
+    "sum_DF": 14.76450599999997,
+    "sum_DF_input": 14.76372768960898
+  },
+  "T3_flat_path_zero_correction": {
+    "PASS": true
+  },
+  "T2_v_y_reproduces_m10f": {
+    "PASS": true,
+    "n_rows": 275,
+    "n_runs": 30,
+    "max_rel_diff": 1.1632639735093582e-07
+  },
+  "S1_k0_equals_flat_hold": {
+    "PASS": true
+  },
+  "S5_slope_mirror_symmetry": {
+    "PASS": true,
+    "n_checked": 3448,
+    "max_rel_error": 1.5944033118373677e-16
+  },
+  "S1_T0_T1_T3": {
+    "PASS": true,
+    "max_rel_diff_v": 0.0,
+    "max_abs_err_strike": 1.7053025658242404e-13
+  },
+  "V3": {
+    "V3_1a_w01": {
+      "PASS": true,
+      "cells": 274,
+      "max_abs_diff_head": 9.445483517556141e-08
+    },
+    "V3_1b_port": {
+      "PASS": true,
+      "cells": 326
+    },
+    "V3_1c_rate_cells": {
+      "PASS": true,
+      "rate_cells": 600,
+      "non_rate": 5
+    },
+    "X1_t24": {
+      "PASS": true,
+      "cells": 600,
+      "max_abs_diff_pts": 0.00897416157580544
+    },
+    "P1_m104_fans": {
+      "PASS": true,
+      "cells": 55
+    }
+  },
+  "V1l_reference_rows_reproduce_m10f": {
+    "PASS": true,
+    "n_rows": 275,
+    "max_abs_diff": 6.201470023370348e-05
+  }
+}
