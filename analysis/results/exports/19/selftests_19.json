@@ -1,0 +1,77 @@
+{
+  "P1_hz_equals_P50_to_2050_max_rel": {
+    "v_load": 2.329361239557099e-05,
+    "v_res": 0.0001958303569853378,
+    "v_rps": 0.000544278672353197,
+    "x_nuc": 5.45571180909124e-06,
+    "x_zmc": 1.693612182392325e-05,
+    "x_surplus": 6.216545722631593e-05,
+    "x_nm": 0.005332917598773505,
+    "x_capt": 5.8472238835730176e-05
+  },
+  "A1_shiftshare_sum_max_abs": {
+    "own": 8.664870975394479e-05,
+    "base": 1.4011014570769476e-13
+  },
+  "G_load_weighted_price_change_pct": {
+    "national": -5.964443792887176,
+    "TX_HOU": -11.07736160658651
+  },
+  "E1_pieces_vs_total_max_rel": 5.703033419802043e-09,
+  "E2_fleet_background_vs_cf_load_max_rel": 0.0,
+  "U1_S_2024_eq_S_2004_x_TO2024_over_1000_max_abs": 1.8189894035458565e-12,
+  "U2_v_tot_eq_rev_over_cap_x_TO2024_over_1000_max_rel": 3.904522696323627e-16,
+  "H0_dV0_reproduces_rates_exactly": "PASS (bitwise, 605 cells)",
+  "H1_identity_max_abs": {
+    "S": 1.8189894035458565e-12,
+    "rate": 2.220446049250313e-16
+  },
+  "H2_snapshot_medians_max_abs_pct": 7.105427357601002e-15,
+  "H2_change_2038_2050_pts": {
+    "eia": -14.7,
+    "aj": -6.8,
+    "iaea": 7.4,
+    "mck": -2.1,
+    "cop28": 15.9,
+    "eo": 23.6
+  },
+  "S1_program_share_pi": {
+    "eia": {
+      "program_change_mean": 2.644807473472011,
+      "total_change_mean": 16.211883568868394,
+      "pi": 0.16314004860920805
+    },
+    "aj": {
+      "program_change_mean": -49.62730526709904,
+      "total_change_mean": -19.80014378914342,
+      "pi": 2.506411357189744
+    },
+    "iaea": {
+      "program_change_mean": -32.27804951930436,
+      "total_change_mean": -35.93601633144323,
+      "pi": 0.89820889498711
+    },
+    "mck": {
+      "program_change_mean": -37.97259743757382,
+      "total_change_mean": -50.29070275574623,
+      "pi": 0.7550619768031588
+    },
+    "cop28": {
+      "program_change_mean": -66.48715045165001,
+      "total_change_mean": -97.19360045083505,
+      "pi": 0.6840692200232076
+    },
+    "eo": {
+      "program_change_mean": -66.35435901843502,
+      "total_change_mean": -101.2853542797029,
+      "pi": 0.65512293944488
+    }
+  },
+  "flags_Sle0": {
+    "cf": 27,
+    "s1": 8,
+    "s2": 9
+  },
+  "n_binding_cells": 600,
+  "n_dV_prog_positive_binding": 0
+}
