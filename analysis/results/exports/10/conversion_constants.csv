@@ -1,0 +1,13 @@
+quantity,value,formula,paper_value
+d_nom,1.0799244000000001,financials_sys_ATB2024 WACC (flat 2026-2050),
+tau,0.2574,financials_sys_ATB2024 tax_rate,0.2574
+p,0.1,incentives_obbba itc_tax_equity_penalty (nuclear rows),0.1
+PV_dep,0.5799269133854782,sum_j dep15_j / d_nom^j (depreciation_schedules_default col 15),0.5799
+Adj,1.042496179528869,"1 + finance_diff_real x annuity(d_real, eval_period) (financials_tech_ATB2024, Nuclear-SMR, 2050 row as the cost engine)",1.0425
+v_p,1.194289593116577,Adj (1 - tau PV_dep) / (1 - tau) = F(0)/CCmult (eq. 18),1.194
+v_i,1.1691611016964147,"Adj (1 - p)(1 - tau PV_dep/2) / (1 - tau) = |dF/di|/CCmult, ReEDS standard (eq. 16)",1.169
+k,1.0214927535509877,v_p / v_i (eq. 21),1.0215
+v_i_stat,1.158683271930693,"Adj ((1 - p) - tau PV_dep/2) / (1 - tau) = |dF_stat/di|/CCmult, sec. 50(c) (SN4 eq. S6)",1.159
+k_stat,1.0307299863978823,v_p / v_i_stat (SN4 eq. S8),1.0307
+F_STATUTE,1.0090428765302382,(1 - p)(1 - tau PV_dep/2) / (1 - p - tau PV_dep/2) = k_stat / k (SN4 eq. S9),1.00904
+k_code_monetized,0.9193434781958889,"(1 - tau PV_dep)/(1 - tau PV_dep/2) = k (1 - p), the per-face-dollar form of the code",

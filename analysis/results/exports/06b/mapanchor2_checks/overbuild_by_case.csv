@@ -1,0 +1,13 @@
+case,n_mandated_years,n_binding_years,n_slack_years,first_binding_year,max_overbuild_ratio
+mb_eia_d224,5,5,0,2038,1.0
+mb_eia_d159,5,5,0,2038,1.0
+mb_aj_d1509,10,10,0,2031,1.0
+mb_aj_d9423,10,10,0,2031,1.0
+mb_iaea_d6197,10,10,0,2031,1.0
+mb_iaea_d728,10,10,0,2031,1.0
+mb_mck_d4030,10,10,0,2031,1.0
+mb_mck_d6150,10,10,0,2031,1.0
+mb_cop28_d1434,10,10,0,2031,1.0
+mb_cop28_d6434,10,10,0,2031,1.0
+mb_eo_d185,10,10,0,2031,1.0
+mb_eo_d4487,10,10,0,2031,1.0

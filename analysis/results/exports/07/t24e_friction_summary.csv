@@ -1,0 +1,6 @@
+anchor_set,n,overpay_max_pts_min,overpay_max_pts_max,overpay_cw_pts_min,overpay_cw_pts_max,capex_overshoot_min,capex_overshoot_max,fin_mult_ratio_build_max,regfac_min_build,regfac_max_build
+six median samples,6,15.86,19.65,0.0,9.43,1.076,1.1054,1.3161,0.9527,1.2539
+30 percentile anchors,30,10.58,25.29,0.0,9.72,1.055,1.1274,1.3161,0.9527,1.254
+36 greedy-placed anchors,36,8.53,24.67,0.0,10.63,1.0461,1.1233,1.3161,0.9527,1.254
+all 66 solved SMR anchors,66,8.53,25.29,0.0,10.63,1.0461,1.1274,1.3161,0.9527,1.254
+old: the 49 CASES (30 SMR + 18 large + eq),49,10.58,25.29,0.0,9.72,1.0531,1.1274,1.3161,0.9527,1.254

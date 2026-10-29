@@ -1,0 +1,42 @@
+phase,check,status,detail
+S,"the casefile columns are the 12 registered runs (m8a), named mb_{schedule}_d{draw}, arm A3 / mandate, two per schedule at the 0.25 and 0.75 selection quantiles",PASS,"12 columns: ['mb_eia_d224', 'mb_eia_d159', 'mb_aj_d1509', 'mb_aj_d9423', 'mb_iaea_d6197', 'mb_iaea_d728', 'mb_mck_d4030', 'mb_mck_d6150', 'mb_cop28_d1434', 'mb_cop28_d6434', 'mb_eo_d185', 'mb_eo_d4487']"
+S,"every column encodes the map-anchor pattern (mandate ON, learning OFF, obbba_nonuclearitc, phaseout exemption 0, end year 2050, standard year set, the schedule's standard trajectory, own mc_mb_ file pointers, blank learning switches)",PASS,12 columns match the pattern and the naming
+S,the 12 m8a rows equal the drawn world parameters of mc_perdraw.npz at their draw index,PASS,12 worlds x 13 parameters match to 1e-9
+S,no fresh-draw sample is among the 66 samples the map was fitted on (the 30 solved anchors and the 36 ratedesign2 map anchors),PASS,12 draws disjoint from the 30 solved and the 36 map-anchor draws
+S,the 48 shipped input files exist (2 plantchar + financials_tech + construction_times per sample),PASS,48 files present under inputs/
+S,dollaryear.csv carries the 24 mb_ plantchar names at 2022,PASS,"24 rows, all 2022"
+S,"the shipped SMR plantchar files reproduce the drawn cost sample on 2031-2050 (the mc_perdraw.npz row of the draw, native 2022$/kW, within 1e-3)",PASS,12 samples x 20 years within 1e-3
+S,before the 2031 anchor the plantchar files carry the pre-anchor path while the npz holds the flat BOAK value (outside the drawn map; context),INFO,12 samples x 7 pre-2031 years; max rel difference 0.28
+S,"the m10a map inputs equal the shipped files at every predicted world-year: overnight cost (2022$ and 2024$), construction years, FOM, and ccmult from the financials_tech construction schedule (ReEDS's own arithmetic)",PASS,110 world-years; occ within the file's 0.1 $/kW rounding (max |diff| 0.048 $/kW); ct_yrs exact; fom and ccmult within 1e-6
+S,"m8b (v2.7), m9a (v2.8) and m10a (v2.9) share one (run, year) grid on the model years; E7 is one value per schedule and map version; the bands are rate +/- E7 (clipped at 0; zeroed cells 0); m10a's beside columns equal m9a and m8b",PASS,grid ok; E7 ok; bands ok; beside ok
+S,E7 (rate points) per schedule and map version: the half-width of the band GM3 scores against,INFO,"v29 {'aj': 4, 'cop28': 2, 'eia': 6, 'eo': 1, 'iaea': 2, 'mck': 2}; v28 {'aj': 4, 'cop28': 2, 'eia': 6, 'eo': 2, 'iaea': 3, 'mck': 2}; v27 {'aj': 5, 'cop28': 3, 'eia': 7, 'eo': 3, 'iaea': 3, 'mck': 3}; 110 predicted world-years; zeroed cells in m10a: 0"
+S,the selection quantile of each sample (v2.7 target) and its position on the v2.8 and v2.9 maps (record),INFO,mb_eia_d224 0.25/0.26/0.26; mb_eia_d159 0.75/0.75/0.74; mb_aj_d1509 0.25/0.23/0.23; mb_aj_d9423 0.75/0.76/0.75; mb_iaea_d6197 0.25/0.22/0.24; mb_iaea_d728 0.75/0.76/0.76; mb_mck_d4030 0.25/0.25/0.24; mb_mck_d6150 0.75/0.76/0.76; mb_cop28_d1434 0.25/0.26/0.25; mb_cop28_d6434 0.75/0.74/0.74; mb_eo_d185 0.25/0.28/0.27; mb_eo_d4487 0.75/0.74/0.76
+A,one output file exists for each of the 12 runs,PASS,12 runs in the key inventory
+A,"the reference files are available (30 solved anchors, 1 key-vintage reference)",PASS,18 smr100 + 12 ratedesign anchors and the step4 reference present
+A,all 12 files have the same data keys (dual keys excluded),PASS,key counts [209]
+A,the key set agrees with the Step 4 vintage (separate-delivery drift detector),PASS,"209 keys, no drift"
+A,the solver residuals are small in every file,PASS,worst |residual| 7.25e-04 at mb_eia_d224
+A,the objective value is a normal positive number in every file,PASS,range 1.5532e+12 to 1.7435e+12
+A,the model years are the standard 16-year set with end year 2050 in every file,PASS,every file on its registered year set
+A,every run used the sequential solve mode,PASS,pvf_capital==1 (max dev 0.0e+00); pvf_onm flat from 2026 (max dev 9.5e-07); cost_scale==1; z_rep has one row per model year
+A,every file carries the mandate dual (nuclear_cap_price and its raw marginal),PASS,12 of 12
+B,every run reads its schedule's standard mandate trajectory file (no _ext token),PASS,12 fresh anchors on the six standard files
+B,the fresh anchors carry no nuclear ITC (fin_mult == fin_mult_noITC for both nuclear technologies),PASS,max |fin_mult - fin_mult_noITC| 0.0e+00 over 12 runs
+B,the fresh anchors use their plantchar cost path without change in every year (learning OFF; own mc_mb_ files),PASS,"984 (case, tech, year) points; max rel err 2.47e-07 at (mb_eo_d185, nuclear-smr, 2050)"
+B,the other technologies keep their ITC in every run,PASS,total ITC tax expenditure magnitude 123.7 to 124.9 B$ per case
+C,the capacity satisfies the mandate floor in every mandate run (12 fresh anchors + 30 solved anchors),PASS,no violation larger than 5 MW in any mandated year
+C,the capacity equals the floor in each binding year (positive dual),PASS,every year with dual > $1/MW-yr has |slack| <= 5 MW
+C,a positive dual occurs only in the binding years,PASS,every year with slack > 100 MW has a zero dual
+C,the dual conversion is correct on each mandate run's own pvf_onm (raw = cost_scale x pvf_onm x converted),PASS,max rel err 1.29e-07 across 12 runs
+C,"each fresh anchor yields a mandated model-year row set; anchors slack in every model year are reported, not dropped",PASS,"binding model-year cells per anchor: {'mb_aj_d1509': 10, 'mb_aj_d9423': 10, 'mb_cop28_d1434': 10, 'mb_cop28_d6434': 10, 'mb_eia_d159': 5, 'mb_eia_d224': 5, 'mb_eo_d185': 10, 'mb_eo_d4487': 10, 'mb_iaea_d6197': 10, 'mb_iaea_d728': 10, 'mb_mck_d4030': 10, 'mb_mck_d6150': 10}; slack everywhere: none"
+D,the exogenous load is identical to the Step 3 reference load in every run (base market world),PASS,max rel difference 0.00e+00 vs smr100_eia_p50
+D,no data value is NaN or infinite in any file,PASS,all 209 keys x 12 files scanned (key inventory)
+D,no negative values occur where values must not be negative,PASS,"checked ['cap', 'cap_nat', 'load_rt', 'stor_in', 'stor_out', 'curt_ann', 'hours'] (storage charging and upgrades are legitimately negative elsewhere)"
+D,the nuclear build and generation data is not negative,PASS,"cap_new_ann and gen_ann nuclear rows >= 0, all 12 cases"
+D,the national totals equal the sum of the regional data,PASS,"cap, gen_ann, cap_new_ann, ret_ann; all 12 cases within 1e-3"
+D,no SMR capacity exists before 2031,PASS,max pre-2031 SMR capacity 0.0 MW
+E,"every fresh anchor has at least one rate-status year and every rate row passed the dual-consistency assert inside the chain (S == dual x pvf_onm); an anchor with no rate-status year is reported here, not dropped",PASS,"rate rows per anchor: {'mb_eia_d224': 5, 'mb_eia_d159': 5, 'mb_aj_d1509': 10, 'mb_aj_d9423': 10, 'mb_iaea_d6197': 10, 'mb_iaea_d728': 10, 'mb_mck_d4030': 10, 'mb_mck_d6150': 10, 'mb_cop28_d1434': 10, 'mb_cop28_d6434': 10, 'mb_eo_d185': 10, 'mb_eo_d4487': 10}; ladder {'rate': 110}"
+E,cells whose exact rate exceeds 100% (t09 itc_insufficient; they enter GM3 under the registered rule),INFO,0 cells: none
+E,"rate cells on and off the predicted (run, year) grid of m10a (the cells notebook 10 scores; context)",INFO,110 rate cells on the grid; off the grid: none; predicted world-years without a rate cell: 0
+X,no load is dropped after 2025 (the step3_checks E3 rule),PASS,12 runs; the historical 2010-2023 artifact 2.96 TWh (case spread 0.0 MWh)
+X,national curtailment in 2050 (context),INFO,2.9 to 30.3 TWh (median 18.6) over 12 runs

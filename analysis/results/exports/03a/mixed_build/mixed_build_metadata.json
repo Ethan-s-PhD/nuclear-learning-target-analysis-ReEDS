@@ -1,7 +1,7 @@
 {
   "notebook": "03a_npv_and_mixed_build.ipynb (Section B; port of mixed_build_optimizer.ipynb)",
-  "generated_utc": "2026-09-25T08:53:36+00:00",
-  "fork_git_head": "d7005f40b5dff1dad9cf0327db90cddf5a7b011c",
+  "generated_utc": "2026-10-29T19:06:35+00:00",
+  "fork_git_head": "cbb1a77eff6fc27a30ae8813c5a7f31a6939e8de",
   "master_seed": 20260715,
   "stream_prefix": "mixopt/",
   "draw_design": "independent per-tech (lr, boak) pairs, rejection-conditioned on boak_smr > boak_large and lr_smr > lr_large",

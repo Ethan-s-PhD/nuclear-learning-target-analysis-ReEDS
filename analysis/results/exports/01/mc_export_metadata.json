@@ -1,7 +1,7 @@
 {
   "generated_by": "analysis/notebooks/01_monte_carlo_cost_engine.ipynb",
   "port_source": "mc_cost_trajectories.ipynb of the development tree (engine code copied verbatim)",
-  "fork_git_commit": "d7005f4",
+  "fork_git_commit": "cbb1a77",
   "master_seed": 20260715,
   "seed_policy": "np.random.SeedSequence((MASTER_SEED, crc32(stream_name))) per named stream; streams: world/{scen_token} per schedule (or world/common under CRN), qa3/qa6_autarky/qa8 for test draws",
   "architecture": "one independent MC per schedule, N_DRAWS draws each; no schedule weights; u independent over the full IAEA Low/High envelope, identical marginals in all six MCs (verified QA13)",

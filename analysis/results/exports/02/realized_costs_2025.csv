@@ -1,0 +1,14 @@
+entry,tech,series,N_mean,unit_mw,local_per_kw,iso,currency_year,mer_lcu_per_usd,usd_per_kw_year_y,to2025_y,usd2025_per_kw,usd2025_range_top,old_route_usd2025,status,filled,source,x_gw,needs_check
+Vogtle 3-4,large,vogtle,2.0,1117.0,15000.0,USA,2024,1.0,15000,1.026,15390,,,built,True,"MIT-ANP-TR-201: overnight ~$15,000/kW in 2024 $",2.234,True
+Flamanville 3,large,fla3,1.0,1650.0,9454.5,EMU,2015,0.9013,10490,1.356,14224,,12157.774700173362,built,True,"Cour des comptes 2025, Tableau 2 (EDF): overnight EUR 15.6bn (2015 EUR)",1.65,True
+Hinkley Point C,large,hpc,1.5,1630.0,9509.2,GBR,2015,0.6545,14528,1.356,19699,22241.0,15513.182711701547,under construction,False,"EDF 2024 / 2026: GBP 31-35bn (2015 GBP), excl. interim interest",2.445,True
+Darlington unit 1,smr,darl1,1.0,300.0,20333.3,CAN,2025,1.3978,14547,1.0,14547,,,"budget (incl. interest, escalation, contingency)",False,OPG Q1 2025: C$6.1bn first unit,0.3,True
+Darlington units 2-4,smr,darl24,3.0,300.0,14666.7,CAN,2025,1.3978,10493,1.0,10493,,,"budget (incl. interest, escalation, contingency)",False,OPG Q1 2025: C$20.9bn - 6.1 - 1.6 shared,0.9,True
+Hanbit 3-4,large,opr1000,1.5,950.0,2260.0,USA,2010,1.0,2260,1.4748,3333,,,built,True,"Lovering et al. 2016 dataset, OCC in 2010 USD/kW (KHNP data)",1.425,False
+Hanul 3-4,large,opr1000,3.5,950.0,2104.0,USA,2010,1.0,2104,1.4748,3103,,,built,True,"Lovering et al. 2016 dataset, OCC in 2010 USD/kW (KHNP data)",3.325,False
+Hanbit 5-6,large,opr1000,5.5,950.0,1690.0,USA,2010,1.0,1690,1.4748,2492,,,built,True,"Lovering et al. 2016 dataset, OCC in 2010 USD/kW (KHNP data)",5.225,False
+Hanul 5-6,large,opr1000,7.5,950.0,1934.0,USA,2010,1.0,1934,1.4748,2852,,,built,True,"Lovering et al. 2016 dataset, OCC in 2010 USD/kW (KHNP data)",7.125,False
+Shin Kori 1-2,large,opr1000,9.5,996.5,1988.0,USA,2010,1.0,1988,1.4748,2932,,,built,True,"Lovering et al. 2016 dataset, OCC in 2010 USD/kW (KHNP data)",9.4668,False
+Shin Wolsong 1-2,large,opr1000,11.5,950.0,2036.0,USA,2010,1.0,2036,1.4748,3003,,,built,True,"Lovering et al. 2016 dataset, OCC in 2010 USD/kW (KHNP data)",10.925,False
+Shin Kori 3-4 (APR1400),large,apr1400,1.5,1340.0,2798507.5,KOR,2019,1165.3575,2401,1.2577,3020,,2541.4488579641484,built,True,EKN 6 Dec 2019 quoting KHNP: total project cost ~KRW 7.5tn,2.01,False
+"Barakah 1-4 (APR1400, UAE)",large,barakah,2.5,1345.0,4535.3,USA,2016,1.0,4535,1.3386,6071,,,built; financing package (upper bound),False,ENEC 20 Oct 2016: US$24.4bn total financing,3.3625,True

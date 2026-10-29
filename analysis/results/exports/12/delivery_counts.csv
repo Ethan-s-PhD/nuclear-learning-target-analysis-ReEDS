@@ -1,0 +1,49 @@
+target,target_label,anchor,control,run,informative,strict_delivers,recovering_delivers,registered_recover_2050ok,miss_years,gated_years,delivered_frac_2050,m62_outcome,m62_counts_as_delivering
+eia,EIA,P5,flat50,bx_eia_p05_f50,False,True,True,True,,2038|2041|2044|2047|2050,18.5026,full-delivery,True
+eia,EIA,P5,required_rate,bx_eia_p05_u_lrn,False,False,False,False,2038|2041|2044|2050,2038|2041|2044|2050,0.1301,under-delivery,False
+eia,EIA,P25,flat50,bx_eia_p25_f50,False,False,True,True,2038|2041|2044,2038|2041|2044|2047|2050,1.4855,delayed-start-recover,True
+eia,EIA,P25,required_rate,bx_eia_p25_u_lrn,False,False,False,False,2038|2041|2044|2047|2050,2038|2041|2044|2047|2050,0.15,under-delivery,False
+eia,EIA,P50,flat50,bx_eia_p50_f50,True,False,False,False,2038|2041|2044|2047|2050,2038|2041|2044|2047|2050,0.0362,under-delivery,False
+eia,EIA,P50,required_rate,bx_eia_p50_u_lrn,True,False,True,True,2038|2041,2038|2041|2044|2047|2050,1.0968,delayed-start-recover,True
+eia,EIA,P75,flat50,bx_eia_p75_f50,True,False,False,False,2038|2041|2044|2047|2050,2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+eia,EIA,P75,required_rate,bx_eia_p75_u_lrn,True,True,True,True,,2038|2041|2044|2047|2050,2.8622,full-delivery,True
+aj,ATB moderate (Abou-Jaoude),P5,flat50,bx_aj_p05_f50,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,10.8593,full-delivery,True
+aj,ATB moderate (Abou-Jaoude),P5,required_rate,bx_aj_p05_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,7.78,full-delivery,True
+aj,ATB moderate (Abou-Jaoude),P25,flat50,bx_aj_p25_f50,True,False,False,False,2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.7882,under-delivery,False
+aj,ATB moderate (Abou-Jaoude),P25,required_rate,bx_aj_p25_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,5.3249,full-delivery,True
+aj,ATB moderate (Abou-Jaoude),P50,flat50,bx_aj_p50_f50,True,False,False,False,2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0407,under-delivery,False
+aj,ATB moderate (Abou-Jaoude),P50,required_rate,ax_aj_p50_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.0611,full-delivery,True
+aj,ATB moderate (Abou-Jaoude),P75,flat50,bx_aj_p75_f50,True,False,False,False,2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+aj,ATB moderate (Abou-Jaoude),P75,required_rate,bx_aj_p75_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,5.6306,full-delivery,True
+iaea,IAEA High,P5,flat50,bx_iaea_p05_f50,True,False,True,True,2031,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,5.487,delayed-start-recover,False
+iaea,IAEA High,P5,required_rate,bx_iaea_p05_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.7815,full-delivery,True
+iaea,IAEA High,P25,flat50,bx_iaea_p25_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.4005,under-delivery,False
+iaea,IAEA High,P25,required_rate,bx_iaea_p25_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.4848,full-delivery,True
+iaea,IAEA High,P50,flat50,bx_iaea_p50_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+iaea,IAEA High,P50,required_rate,bx_iaea_p50_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.4713,full-delivery,True
+iaea,IAEA High,P75,flat50,bx_iaea_p75_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+iaea,IAEA High,P75,required_rate,bx_iaea_p75_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.497,full-delivery,True
+mck,McKinsey,P5,flat50,bx_mck_p05_f50,True,False,True,True,2031,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,4.146,delayed-start-recover,False
+mck,McKinsey,P5,required_rate,bx_mck_p05_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.4884,full-delivery,True
+mck,McKinsey,P25,flat50,bx_mck_p25_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0134,under-delivery,False
+mck,McKinsey,P25,required_rate,bx_mck_p25_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.412,full-delivery,True
+mck,McKinsey,P50,flat50,bx_mck_p50_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0031,under-delivery,False
+mck,McKinsey,P50,required_rate,bx_mck_p50_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.092,full-delivery,True
+mck,McKinsey,P75,flat50,bx_mck_p75_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+mck,McKinsey,P75,required_rate,bx_mck_p75_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.1903,full-delivery,True
+cop28,COP28 tripling,P5,flat50,bx_cop28_p05_f50,True,False,True,True,2031|2032|2033,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2.0842,delayed-start-recover,False
+cop28,COP28 tripling,P5,required_rate,bx_cop28_p05_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.6083,full-delivery,True
+cop28,COP28 tripling,P25,flat50,bx_cop28_p25_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0026,under-delivery,False
+cop28,COP28 tripling,P25,required_rate,bx_cop28_p25_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.3011,full-delivery,True
+cop28,COP28 tripling,P50,flat50,bx_cop28_p50_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+cop28,COP28 tripling,P50,required_rate,bx_cop28_p50_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.4255,full-delivery,True
+cop28,COP28 tripling,P75,flat50,bx_cop28_p75_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+cop28,COP28 tripling,P75,required_rate,ax_cop28_p75_u,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.6071,full-delivery,True
+eo,2025 EO,P5,flat50,bx_eo_p05_f50,True,False,True,True,2031|2032|2033,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.4037,delayed-start-recover,False
+eo,2025 EO,P5,required_rate,bx_eo_p05_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.1609,full-delivery,True
+eo,2025 EO,P25,flat50,bx_eo_p25_f50,True,False,False,False,2031|2032|2033|2034|2035|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.7466,under-delivery,False
+eo,2025 EO,P25,required_rate,bx_eo_p25_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.1469,full-delivery,True
+eo,2025 EO,P50,flat50,bx_eo_p50_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0777,under-delivery,False
+eo,2025 EO,P50,required_rate,bx_eo_p50_u_lrn,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.2104,full-delivery,True
+eo,2025 EO,P75,flat50,bx_eo_p75_f50,True,False,False,False,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,0.0,no-build-lock-in,False
+eo,2025 EO,P75,required_rate,ax_eo_p75_u,True,True,True,True,,2031|2032|2033|2034|2035|2038|2041|2044|2047|2050,1.2981,full-delivery,True

@@ -36,51 +36,51 @@ mit_ap1000_23gw,large,MIT 8-OAK -> MIT 12-OAK,8.0,12.0,0.1681947778552726,LR per
 mit_ap1000_23gw,large,MIT 12-OAK -> MIT 16-OAK,12.0,16.0,0.17303982228139592,LR per doubling
 mit_ap1000_23gw,large,MIT 16-OAK -> MIT 20-OAK,16.0,20.0,0.1220114189017133,LR per doubling
 mit_ap1000_23gw,large,overall (first scored -> last),4.0,20.0,0.2220263333471708,LR per doubling
-ss_dcpwr,large,FOAK premium,1.0,3.0,1.1264073694984649,ratio
-ss_dcpwr,large,S&S DC-PWR unit 3 -> S&S DC-PWR unit 4,3.0,4.0,0.04561643750636557,LR per doubling
-ss_dcpwr,large,S&S DC-PWR unit 4 -> S&S DC-PWR unit 5,4.0,5.0,0.07960159881222395,LR per doubling
-ss_dcpwr,large,S&S DC-PWR unit 5 -> S&S DC-PWR unit 6,5.0,6.0,0.0829088527616354,LR per doubling
-ss_dcpwr,large,S&S DC-PWR unit 6 -> S&S DC-PWR unit 7,6.0,7.0,0.032852442678542704,LR per doubling
-ss_dcpwr,large,S&S DC-PWR unit 7 -> S&S DC-PWR unit 8,7.0,8.0,0.11470744256802212,LR per doubling
-ss_dcpwr,large,S&S DC-PWR unit 8 -> S&S DC-PWR unit 9,8.0,9.0,0.06000975626660188,LR per doubling
-ss_dcpwr,large,S&S DC-PWR unit 9 -> S&S DC-PWR unit 10,9.0,10.0,0.13115141195675406,LR per doubling
-ss_dcpwr,large,overall (first scored -> last),3.0,10.0,0.07298258346993713,LR per doubling
-ss_lasr,large,FOAK premium,1.0,3.0,1.13308223477715,ratio
-ss_lasr,large,S&S LASR unit 3 -> S&S LASR unit 4,3.0,4.0,0.1372365590185638,LR per doubling
-ss_lasr,large,S&S LASR unit 4 -> S&S LASR unit 5,4.0,5.0,0.11031397468613391,LR per doubling
-ss_lasr,large,S&S LASR unit 5 -> S&S LASR unit 6,5.0,6.0,0.09485001501932289,LR per doubling
-ss_lasr,large,S&S LASR unit 6 -> S&S LASR unit 7,6.0,7.0,0.115940264038638,LR per doubling
-ss_lasr,large,S&S LASR unit 7 -> S&S LASR unit 8,7.0,8.0,0.1692735773460683,LR per doubling
-ss_lasr,large,S&S LASR unit 8 -> S&S LASR unit 9,8.0,9.0,0.10645184754901404,LR per doubling
-ss_lasr,large,S&S LASR unit 9 -> S&S LASR unit 10,9.0,10.0,0.06743454785958802,LR per doubling
-ss_lasr,large,overall (first scored -> last),3.0,10.0,0.11793856121133384,LR per doubling
-ss_lmbwr,large,FOAK premium,1.0,3.0,1.2457017818068146,ratio
-ss_lmbwr,large,S&S LM-BWR unit 3 -> S&S LM-BWR unit 4,3.0,4.0,0.09938148525948243,LR per doubling
-ss_lmbwr,large,S&S LM-BWR unit 4 -> S&S LM-BWR unit 5,4.0,5.0,0.18127066523642776,LR per doubling
-ss_lmbwr,large,S&S LM-BWR unit 5 -> S&S LM-BWR unit 6,5.0,6.0,0.04682414565037507,LR per doubling
-ss_lmbwr,large,S&S LM-BWR unit 6 -> S&S LM-BWR unit 7,6.0,7.0,0.17939900054144653,LR per doubling
-ss_lmbwr,large,S&S LM-BWR unit 7 -> S&S LM-BWR unit 8,7.0,8.0,0.18520176372503527,LR per doubling
-ss_lmbwr,large,S&S LM-BWR unit 8 -> S&S LM-BWR unit 9,8.0,9.0,0.05508732567613872,LR per doubling
-ss_lmbwr,large,S&S LM-BWR unit 9 -> S&S LM-BWR unit 10,9.0,10.0,0.049833160259339926,LR per doubling
-ss_lmbwr,large,overall (first scored -> last),3.0,10.0,0.11960856805781517,LR per doubling
-ss_lpsr,large,FOAK premium,1.0,3.0,1.1990494828068214,ratio
-ss_lpsr,large,S&S LPSR unit 3 -> S&S LPSR unit 4,3.0,4.0,0.09870339094017133,LR per doubling
-ss_lpsr,large,S&S LPSR unit 4 -> S&S LPSR unit 5,4.0,5.0,0.14051344207546967,LR per doubling
-ss_lpsr,large,S&S LPSR unit 5 -> S&S LPSR unit 6,5.0,6.0,0.06369411109751721,LR per doubling
-ss_lpsr,large,S&S LPSR unit 6 -> S&S LPSR unit 7,6.0,7.0,0.1289915514430242,LR per doubling
-ss_lpsr,large,S&S LPSR unit 7 -> S&S LPSR unit 8,7.0,8.0,0.021509052604881118,LR per doubling
-ss_lpsr,large,S&S LPSR unit 8 -> S&S LPSR unit 9,8.0,9.0,0.2681418690152849,LR per doubling
-ss_lpsr,large,S&S LPSR unit 9 -> S&S LPSR unit 10,9.0,10.0,0.04395737308821912,LR per doubling
-ss_lpsr,large,overall (first scored -> last),3.0,10.0,0.11079565908873745,LR per doubling
-ss_pwr12,large,FOAK premium,1.0,3.0,1.1893595562279373,ratio
-ss_pwr12,large,S&S PWR12 unit 3 -> S&S PWR12 unit 4,3.0,4.0,0.1507235645870959,LR per doubling
-ss_pwr12,large,S&S PWR12 unit 4 -> S&S PWR12 unit 5,4.0,5.0,0.1485647151159879,LR per doubling
-ss_pwr12,large,S&S PWR12 unit 5 -> S&S PWR12 unit 6,5.0,6.0,0.05606182580768604,LR per doubling
-ss_pwr12,large,S&S PWR12 unit 6 -> S&S PWR12 unit 7,6.0,7.0,0.08403068892485543,LR per doubling
-ss_pwr12,large,S&S PWR12 unit 7 -> S&S PWR12 unit 8,7.0,8.0,0.20379533831908558,LR per doubling
-ss_pwr12,large,S&S PWR12 unit 8 -> S&S PWR12 unit 9,8.0,9.0,0.049601210511795224,LR per doubling
-ss_pwr12,large,S&S PWR12 unit 9 -> S&S PWR12 unit 10,9.0,10.0,0.12900220750561686,LR per doubling
-ss_pwr12,large,overall (first scored -> last),3.0,10.0,0.12292191629329519,LR per doubling
+ss_dcpwr,large,FOAK premium,1.0,3.0,1.1243933588761175,ratio
+ss_dcpwr,large,S&S DC-PWR unit 3 -> S&S DC-PWR unit 4,3.0,4.0,0.053898797954706756,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 4 -> S&S DC-PWR unit 5,4.0,5.0,0.07050303009513226,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 5 -> S&S DC-PWR unit 6,5.0,6.0,0.0866137999685922,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 6 -> S&S DC-PWR unit 7,6.0,7.0,0.05426884819373523,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 7 -> S&S DC-PWR unit 8,7.0,8.0,0.0617734791837079,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 8 -> S&S DC-PWR unit 9,8.0,9.0,0.0721289903033141,LR per doubling
+ss_dcpwr,large,S&S DC-PWR unit 9 -> S&S DC-PWR unit 10,9.0,10.0,0.1552555092880855,LR per doubling
+ss_dcpwr,large,overall (first scored -> last),3.0,10.0,0.07393719745261362,LR per doubling
+ss_lasr,large,FOAK premium,1.0,3.0,1.1376050420168067,ratio
+ss_lasr,large,S&S LASR unit 3 -> S&S LASR unit 4,3.0,4.0,0.12751421245613603,LR per doubling
+ss_lasr,large,S&S LASR unit 4 -> S&S LASR unit 5,4.0,5.0,0.1044886759930852,LR per doubling
+ss_lasr,large,S&S LASR unit 5 -> S&S LASR unit 6,5.0,6.0,0.1306820620352077,LR per doubling
+ss_lasr,large,S&S LASR unit 6 -> S&S LASR unit 7,6.0,7.0,0.10701155453177502,LR per doubling
+ss_lasr,large,S&S LASR unit 7 -> S&S LASR unit 8,7.0,8.0,0.12657953914649378,LR per doubling
+ss_lasr,large,S&S LASR unit 8 -> S&S LASR unit 9,8.0,9.0,0.14445881576077924,LR per doubling
+ss_lasr,large,S&S LASR unit 9 -> S&S LASR unit 10,9.0,10.0,0.08670513251597844,LR per doubling
+ss_lasr,large,overall (first scored -> last),3.0,10.0,0.11922896313012665,LR per doubling
+ss_lmbwr,large,FOAK premium,1.0,3.0,1.2418198815830477,ratio
+ss_lmbwr,large,S&S LM-BWR unit 3 -> S&S LM-BWR unit 4,3.0,4.0,0.11873288967038298,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 4 -> S&S LM-BWR unit 5,4.0,5.0,0.1570912395107389,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 5 -> S&S LM-BWR unit 6,5.0,6.0,0.06938515953378865,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 6 -> S&S LM-BWR unit 7,6.0,7.0,0.1620021603217694,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 7 -> S&S LM-BWR unit 8,7.0,8.0,0.1913425778411627,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 8 -> S&S LM-BWR unit 9,8.0,9.0,0.0,LR per doubling
+ss_lmbwr,large,S&S LM-BWR unit 9 -> S&S LM-BWR unit 10,9.0,10.0,0.12850153895227223,LR per doubling
+ss_lmbwr,large,overall (first scored -> last),3.0,10.0,0.12276875778785401,LR per doubling
+ss_lpsr,large,FOAK premium,1.0,3.0,1.205452501405284,ratio
+ss_lpsr,large,S&S LPSR unit 3 -> S&S LPSR unit 4,3.0,4.0,0.08706318897163001,LR per doubling
+ss_lpsr,large,S&S LPSR unit 4 -> S&S LPSR unit 5,4.0,5.0,0.11489435960524308,LR per doubling
+ss_lpsr,large,S&S LPSR unit 5 -> S&S LPSR unit 6,5.0,6.0,0.07406168165426663,LR per doubling
+ss_lpsr,large,S&S LPSR unit 6 -> S&S LPSR unit 7,6.0,7.0,0.16996478036156382,LR per doubling
+ss_lpsr,large,S&S LPSR unit 7 -> S&S LPSR unit 8,7.0,8.0,0.0,LR per doubling
+ss_lpsr,large,S&S LPSR unit 8 -> S&S LPSR unit 9,8.0,9.0,0.22611342367333587,LR per doubling
+ss_lpsr,large,S&S LPSR unit 9 -> S&S LPSR unit 10,9.0,10.0,0.13765242551163703,LR per doubling
+ss_lpsr,large,overall (first scored -> last),3.0,10.0,0.11123784099937206,LR per doubling
+ss_pwr12,large,FOAK premium,1.0,3.0,1.2076292882744495,ratio
+ss_pwr12,large,S&S PWR12 unit 3 -> S&S PWR12 unit 4,3.0,4.0,0.11436053745159269,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 4 -> S&S PWR12 unit 5,4.0,5.0,0.1520070412046849,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 5 -> S&S PWR12 unit 6,5.0,6.0,0.06734459118414093,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 6 -> S&S PWR12 unit 7,6.0,7.0,0.08056980664757563,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 7 -> S&S PWR12 unit 8,7.0,8.0,0.18090433632035396,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 8 -> S&S PWR12 unit 9,8.0,9.0,0.10993909022034654,LR per doubling
+ss_pwr12,large,S&S PWR12 unit 9 -> S&S PWR12 unit 10,9.0,10.0,0.12438254858306641,LR per doubling
+ss_pwr12,large,overall (first scored -> last),3.0,10.0,0.11842094223382238,LR per doubling
 aj_advanced,smr,ATB advanced 2030 -> ATB advanced 2035,2.0,36.66666666666667,0.11782762206918684,LR per doubling
 aj_advanced,smr,ATB advanced 2035 -> ATB advanced 2040,36.66666666666667,162.66666666666669,0.1149093639025287,LR per doubling
 aj_advanced,smr,ATB advanced 2040 -> ATB advanced 2045,162.66666666666669,368.0,0.08557180457161917,LR per doubling
@@ -102,7 +102,6 @@ bti_artes_uchl,smr,FOAK premium,1.0,623.0,3.3208756006406834,ratio
 bti_artes_ucll,smr,FOAK premium,1.0,518.0,1.5843097300050943,ratio
 bti_htgr_lchl,smr,FOAK premium,1.0,2332.0,2.9989130434782605,ratio
 bti_htgr_lcll,smr,FOAK premium,1.0,1154.0,1.6741504854368932,ratio
-bti_htgr_uchl,smr,FOAK premium,1.0,1942.0,3.0737704918032787,ratio
 bti_smr_lchl,smr,FOAK premium,1.0,355.0,2.7973713033954,ratio
 bti_smr_lcll,smr,FOAK premium,1.0,118.0,1.4165280088740986,ratio
 bti_smr_uchl,smr,FOAK premium,1.0,557.0,3.1917620137299774,ratio
@@ -167,33 +166,33 @@ mit_smr_7gw,smr,MIT 12-OAK -> MIT 16-OAK,12.0,16.0,0.16649688387496142,LR per do
 mit_smr_7gw,smr,MIT 16-OAK -> MIT 20-OAK,16.0,20.0,0.1388434826022552,LR per doubling
 mit_smr_7gw,smr,MIT 20-OAK -> MIT 24-OAK,20.0,24.0,0.0,LR per doubling
 mit_smr_7gw,smr,overall (first scored -> last),4.0,24.0,0.14376815533566312,LR per doubling
-ss_mmnc,smr,FOAK premium,1.0,3.0,1.3077978504459182,ratio
-ss_mmnc,smr,S&S MMNC unit 3 -> S&S MMNC unit 4,3.0,4.0,0.07435117460941065,LR per doubling
-ss_mmnc,smr,S&S MMNC unit 4 -> S&S MMNC unit 5,4.0,5.0,0.1882425767917828,LR per doubling
+ss_mmnc,smr,FOAK premium,1.0,3.0,1.3072,ratio
+ss_mmnc,smr,S&S MMNC unit 3 -> S&S MMNC unit 4,3.0,4.0,0.08846698648379736,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 4 -> S&S MMNC unit 5,4.0,5.0,0.17122788731661764,LR per doubling
 ss_mmnc,smr,S&S MMNC unit 5 -> S&S MMNC unit 6,5.0,6.0,0.0,LR per doubling
-ss_mmnc,smr,S&S MMNC unit 6 -> S&S MMNC unit 7,6.0,7.0,0.10760189871146197,LR per doubling
-ss_mmnc,smr,S&S MMNC unit 7 -> S&S MMNC unit 8,7.0,8.0,0.17676208932766446,LR per doubling
-ss_mmnc,smr,S&S MMNC unit 8 -> S&S MMNC unit 9,8.0,9.0,0.17822646103799333,LR per doubling
-ss_mmnc,smr,S&S MMNC unit 9 -> S&S MMNC unit 10,9.0,10.0,0.08797708050503938,LR per doubling
-ss_mmnc,smr,overall (first scored -> last),3.0,10.0,0.1135447264535333,LR per doubling
-ss_ncsmr,smr,FOAK premium,1.0,3.0,1.2344067796610172,ratio
-ss_ncsmr,smr,S&S NC-SMR unit 3 -> S&S NC-SMR unit 4,3.0,4.0,0.14820208145809521,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 6 -> S&S MMNC unit 7,6.0,7.0,0.17405219762765556,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 7 -> S&S MMNC unit 8,7.0,8.0,0.10836429457668229,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 8 -> S&S MMNC unit 9,8.0,9.0,0.12451013763041574,LR per doubling
+ss_mmnc,smr,S&S MMNC unit 9 -> S&S MMNC unit 10,9.0,10.0,0.13949241221583586,LR per doubling
+ss_mmnc,smr,overall (first scored -> last),3.0,10.0,0.11334659763410859,LR per doubling
+ss_ncsmr,smr,FOAK premium,1.0,3.0,1.2265072414954532,ratio
+ss_ncsmr,smr,S&S NC-SMR unit 3 -> S&S NC-SMR unit 4,3.0,4.0,0.17512090574189465,LR per doubling
 ss_ncsmr,smr,S&S NC-SMR unit 4 -> S&S NC-SMR unit 5,4.0,5.0,0.0,LR per doubling
-ss_ncsmr,smr,S&S NC-SMR unit 5 -> S&S NC-SMR unit 6,5.0,6.0,0.12530235361916175,LR per doubling
-ss_ncsmr,smr,S&S NC-SMR unit 6 -> S&S NC-SMR unit 7,6.0,7.0,0.15061939740160224,LR per doubling
-ss_ncsmr,smr,S&S NC-SMR unit 7 -> S&S NC-SMR unit 8,7.0,8.0,0.17762301470430308,LR per doubling
-ss_ncsmr,smr,S&S NC-SMR unit 8 -> S&S NC-SMR unit 9,8.0,9.0,-0.746754999581241,LR per doubling
-ss_ncsmr,smr,S&S NC-SMR unit 9 -> S&S NC-SMR unit 10,9.0,10.0,0.46394707718807193,LR per doubling
-ss_ncsmr,smr,overall (first scored -> last),3.0,10.0,0.09624039765130099,LR per doubling
-ss_smbwr,smr,FOAK premium,1.0,3.0,1.2035573122529644,ratio
-ss_smbwr,smr,S&S SM-BWR unit 3 -> S&S SM-BWR unit 4,3.0,4.0,0.2035158865675627,LR per doubling
-ss_smbwr,smr,S&S SM-BWR unit 4 -> S&S SM-BWR unit 5,4.0,5.0,0.04712959138341888,LR per doubling
-ss_smbwr,smr,S&S SM-BWR unit 5 -> S&S SM-BWR unit 6,5.0,6.0,0.1657438163582905,LR per doubling
-ss_smbwr,smr,S&S SM-BWR unit 6 -> S&S SM-BWR unit 7,6.0,7.0,0.12737877817556986,LR per doubling
-ss_smbwr,smr,S&S SM-BWR unit 7 -> S&S SM-BWR unit 8,7.0,8.0,0.21087087368193813,LR per doubling
-ss_smbwr,smr,S&S SM-BWR unit 8 -> S&S SM-BWR unit 9,8.0,9.0,-0.16446494443540494,LR per doubling
-ss_smbwr,smr,S&S SM-BWR unit 9 -> S&S SM-BWR unit 10,9.0,10.0,0.1565157978341567,LR per doubling
-ss_smbwr,smr,overall (first scored -> last),3.0,10.0,0.12582264886711014,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 5 -> S&S NC-SMR unit 6,5.0,6.0,0.0,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 6 -> S&S NC-SMR unit 7,6.0,7.0,0.3238907986266437,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 7 -> S&S NC-SMR unit 8,7.0,8.0,0.0,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 8 -> S&S NC-SMR unit 9,8.0,9.0,0.0,LR per doubling
+ss_ncsmr,smr,S&S NC-SMR unit 9 -> S&S NC-SMR unit 10,9.0,10.0,0.0,LR per doubling
+ss_ncsmr,smr,overall (first scored -> last),3.0,10.0,0.09163965341609936,LR per doubling
+ss_smbwr,smr,FOAK premium,1.0,3.0,1.1997635933806148,ratio
+ss_smbwr,smr,S&S SM-BWR unit 3 -> S&S SM-BWR unit 4,3.0,4.0,0.22436156016600028,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 4 -> S&S SM-BWR unit 5,4.0,5.0,0.0,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 5 -> S&S SM-BWR unit 6,5.0,6.0,0.195472214980977,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 6 -> S&S SM-BWR unit 7,6.0,7.0,0.0,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 7 -> S&S SM-BWR unit 8,7.0,8.0,0.2702087573150068,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 8 -> S&S SM-BWR unit 9,8.0,9.0,0.0,LR per doubling
+ss_smbwr,smr,S&S SM-BWR unit 9 -> S&S SM-BWR unit 10,9.0,10.0,0.0,LR per doubling
+ss_smbwr,smr,overall (first scored -> last),3.0,10.0,0.12065756755225066,LR per doubling
 vanatta_ipwr,smr,FOAK premium,1.0,24.0,1.0949554896142435,ratio
 vanatta_ipwr,smr,Vanatta iPWR 2050 learned cost ($6/MMBtu gas) -> Vanatta iPWR 2050 learned cost ($8-10/MMBtu gas),24.0,30.0,0.025583745909657174,LR per doubling
 vanatta_ipwr,smr,overall (first scored -> last),24.0,30.0,0.025583745909657174,LR per doubling

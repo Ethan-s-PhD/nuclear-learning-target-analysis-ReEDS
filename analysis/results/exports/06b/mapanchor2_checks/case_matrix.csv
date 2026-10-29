@@ -1,0 +1,13 @@
+case,block,sched,draw_index,mandate,learning,incentives,foreign,scen,tcx,plantchar_smr,fin,constr
+mb_eia_d224,fresh-anchor,eia,224,1,0,obbba_nonuclearitc,,eia_aeo_high_smr,0,nuclear-smr_mc_mb_eia_d224,mc_mb_eia_d224,mc_mb_eia_d224
+mb_eia_d159,fresh-anchor,eia,159,1,0,obbba_nonuclearitc,,eia_aeo_high_smr,0,nuclear-smr_mc_mb_eia_d159,mc_mb_eia_d159,mc_mb_eia_d159
+mb_aj_d1509,fresh-anchor,aj,1509,1,0,obbba_nonuclearitc,,abou_jaoude_smr,0,nuclear-smr_mc_mb_aj_d1509,mc_mb_aj_d1509,mc_mb_aj_d1509
+mb_aj_d9423,fresh-anchor,aj,9423,1,0,obbba_nonuclearitc,,abou_jaoude_smr,0,nuclear-smr_mc_mb_aj_d9423,mc_mb_aj_d9423,mc_mb_aj_d9423
+mb_iaea_d6197,fresh-anchor,iaea,6197,1,0,obbba_nonuclearitc,,iaea_high_smr,0,nuclear-smr_mc_mb_iaea_d6197,mc_mb_iaea_d6197,mc_mb_iaea_d6197
+mb_iaea_d728,fresh-anchor,iaea,728,1,0,obbba_nonuclearitc,,iaea_high_smr,0,nuclear-smr_mc_mb_iaea_d728,mc_mb_iaea_d728,mc_mb_iaea_d728
+mb_mck_d4030,fresh-anchor,mck,4030,1,0,obbba_nonuclearitc,,mckinsey_smr,0,nuclear-smr_mc_mb_mck_d4030,mc_mb_mck_d4030,mc_mb_mck_d4030
+mb_mck_d6150,fresh-anchor,mck,6150,1,0,obbba_nonuclearitc,,mckinsey_smr,0,nuclear-smr_mc_mb_mck_d6150,mc_mb_mck_d6150,mc_mb_mck_d6150
+mb_cop28_d1434,fresh-anchor,cop28,1434,1,0,obbba_nonuclearitc,,cop28_smr,0,nuclear-smr_mc_mb_cop28_d1434,mc_mb_cop28_d1434,mc_mb_cop28_d1434
+mb_cop28_d6434,fresh-anchor,cop28,6434,1,0,obbba_nonuclearitc,,cop28_smr,0,nuclear-smr_mc_mb_cop28_d6434,mc_mb_cop28_d6434,mc_mb_cop28_d6434
+mb_eo_d185,fresh-anchor,eo,185,1,0,obbba_nonuclearitc,,eo2025_smr,0,nuclear-smr_mc_mb_eo_d185,mc_mb_eo_d185,mc_mb_eo_d185
+mb_eo_d4487,fresh-anchor,eo,4487,1,0,obbba_nonuclearitc,,eo2025_smr,0,nuclear-smr_mc_mb_eo_d4487,mc_mb_eo_d4487,mc_mb_eo_d4487

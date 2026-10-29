@@ -1,0 +1,7 @@
+schedule,target,cost_samples,first_online_year,share_le_ceiling_from_first_year,share_never_le_ceiling,share_reach_ceiling_later,n_reach_later,median_last_year_above,p90_last_year_above,latest_last_year_above
+eia,EIA AEO High,10000,2038,0.1495,0.58,0.2705,2705,2038,2041,2041
+aj,ATB Moderate,10000,2031,0.0489,0.7754,0.1757,1757,2038,2038,2044
+iaea,IAEA High,10000,2031,0.0,0.7192,0.2808,2808,2033,2035,2041
+mck,McKinsey,10000,2031,0.0,0.754,0.246,2460,2033,2035,2041
+cop28,COP28,10000,2031,0.0,0.841,0.159,1590,2031,2033,2034
+eo,2025 EO,10000,2031,0.0,0.903,0.097,970,2031,2031,2033

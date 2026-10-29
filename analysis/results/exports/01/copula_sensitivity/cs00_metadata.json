@@ -1,0 +1,31 @@
+{
+  "notebook": "analysis/notebooks/01_monte_carlo_cost_engine.ipynb, section 14",
+  "port_source": "mc/copula_sensitivity.ipynb of the development tree (engine = this notebook's)",
+  "master_seed": 20260715,
+  "n_draws_per_schedule": 10000,
+  "streams": [
+    "world/eia_aeo_high",
+    "world/abou_jaoude",
+    "world/iaea_high",
+    "world/mckinsey",
+    "world/cop28",
+    "world/eo2025"
+  ],
+  "rho": {
+    "registered": -0.3,
+    "zero": 0.0,
+    "plus": 0.3
+  },
+  "qa1_bit_for_bit": true,
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "exports_sha256": {
+    "cs01_endpoint_2050_by_rho.csv": "844639f03f8dfa7b",
+    "cs02_fig2_fan_quantiles_rho0.csv": "0d4d67a15cc55118",
+    "cs02b_fig2_fan_change_summary.csv": "42e6f2cf6da36928",
+    "cs03_win_probabilities_by_rho.csv": "a9c2296505432560",
+    "cs04_marginal_qa.csv": "aab2f9585cd6b81a",
+    "cs05_reproduction_check.csv": "e8e359eef44a6763"
+  }
+}

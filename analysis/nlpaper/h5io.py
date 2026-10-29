@@ -2,7 +2,7 @@
 
 Two data modes (plan rule R2).
 
-* Archive mode: the unpacked ReEDS output archive (588 ``outputs.h5`` files) is
+* Archive mode: the unpacked ReEDS output archive (600 ``outputs.h5`` files) is
   present; ``paths.reeds_outputs()`` finds it. Only notebook 05 opens h5 files:
   it calls :func:`extract` with ``data/extract_spec.csv``.
 * Extracts mode: every later notebook reads the committed parquet files with
@@ -39,7 +39,7 @@ from . import paths
 # Casefile suffix -> output file prefix. Any batch not listed uses "<batch>_".
 PREFIX = {"smr100": "test1_", "step4": "step4_", "ratedesign": "rate_design_"}
 BATCHES = ["smr100", "step4", "itcfb", "itcfbm", "ratedesign", "ratedesign2",
-           "batch2", "batch3"]
+           "batch2", "batch3", "mapanchor2"]
 # Pilot runs of the smr100 batch: not in the casefile, stored under smr100/pilots/.
 PILOTS = {"smr100": ["smr100_eia_lo", "smr100_eia_mid", "smr100_eia_hi"]}
 _NON_CASE_COLS = {"Default Value", "Description"}

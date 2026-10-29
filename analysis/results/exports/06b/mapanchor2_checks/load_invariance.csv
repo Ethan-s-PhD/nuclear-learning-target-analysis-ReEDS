@@ -1,0 +1,13 @@
+case,vs,n_shared,max_rel_diff
+mb_eia_d224,smr100_eia_p50,1440,0.0
+mb_eia_d159,smr100_eia_p50,1440,0.0
+mb_aj_d1509,smr100_eia_p50,1440,0.0
+mb_aj_d9423,smr100_eia_p50,1440,0.0
+mb_iaea_d6197,smr100_eia_p50,1440,0.0
+mb_iaea_d728,smr100_eia_p50,1440,0.0
+mb_mck_d4030,smr100_eia_p50,1440,0.0
+mb_mck_d6150,smr100_eia_p50,1440,0.0
+mb_cop28_d1434,smr100_eia_p50,1440,0.0
+mb_cop28_d6434,smr100_eia_p50,1440,0.0
+mb_eo_d185,smr100_eia_p50,1440,0.0
+mb_eo_d4487,smr100_eia_p50,1440,0.0
