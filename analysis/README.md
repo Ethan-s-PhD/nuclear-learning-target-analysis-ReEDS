@@ -12,10 +12,10 @@ each notebook is the code of record for the items it lists in its header.
 | `notebooks/` | The analysis, as numbered notebooks (run order below). `00_run_all.ipynb` runs them all. |
 | `nlpaper/` | The only non-notebook code: repo-relative paths, thread and plot setup, the paper plot style, figure composition, the `outputs.h5` reader and parquet extractor, the requirement-map fitter, and a resolver for the numbers quoted in the text. `nlpaper/README.md` describes each module. |
 | `data/` | Frozen records that are inputs, not results: literature tables, the registration files that record which Monte Carlo draws became ReEDS cases, two small tables taken from a local ReEDS run, the extract specification, and the manifest (SHA-256) of the archived ReEDS outputs. Each subfolder has a README line per file. |
-| `results/extracts/` | Reduced, tidy parquet extracts of the 588 ReEDS output files (about 56 MB). Notebook 05 writes them; every later notebook reads them. |
+| `results/extracts/` | Reduced, tidy parquet extracts of the 600 ReEDS output files (about 58 MB), and the value panels of notebook 05b (`value_panels/`). Notebook 05 writes them; every later notebook reads them. |
 | `results/exports/<nb>/` | Intermediate tables and panel images each notebook writes, under the names the analysis has always used (`t09_required_itc.csv`, `m104_requirement_fans.csv`, `w01_...`, `b17_...`). Later notebooks read from here. |
-| `results/figures/main/`, `results/figures/si/` | The composed main-text figures (Fig 1–5) and Supplementary Figures (SF01–SF26). |
-| `results/tables/` | Table 1, Table 2 and the Supplementary Tables as CSV, plus `text_numbers.csv`, the numbers quoted in the text with their sources. |
+| `results/figures/main/`, `results/figures/si/` | The main-text figures (Fig. 1–5) and the Supplementary Figures, which notebook 16 writes at the paths the final SI cites (`SF01.png`, …, `SI_Fig16_…png`); `results/tables/figure_map.csv` lists the file of every figure. The `SFnn_<slug>.png` files are panels that the analysis notebooks write under the numbering of an earlier SI draft. |
+| `results/tables/` | Table 1, Table 2 and the Supplementary Tables as CSV, at the names the final SI cites (`ST<nn>…csv`, `SI_Table<nn>_…csv`), plus `text_numbers.csv`, the numbers quoted in the text with their sources, and `figure_map.csv`, the map from every paper item to its notebook, cells and files. |
 
 ## Two ways to run it
 
@@ -24,14 +24,15 @@ and run them. Notebook 05 finds no archive, checks the committed extracts agains
 (`results/extracts/manifest.csv`) and the extract specification (`data/extract_spec.csv`), and
 finishes at once. Everything downstream runs from the extracts.
 
-**From the ReEDS outputs (full reproduction).** Download the output archive (588 `outputs.h5` files,
-38.8 GB; the DOI is in the repository README), unpack it, and point `NL_REEDS_OUTPUTS` at the folder
-that holds the eight batch subfolders (PowerShell: `$env:NL_REEDS_OUTPUTS = "D:\path\to\nuclear-learning-reeds-outputs"`;
+**From the ReEDS outputs (full reproduction).** Download the output archive (600 `outputs.h5` files,
+39.6 GB; the DOI is in the repository README), unpack it, and point `NL_REEDS_OUTPUTS` at the folder
+that holds the nine batch subfolders (PowerShell: `$env:NL_REEDS_OUTPUTS = "D:\path\to\nuclear-learning-reeds-outputs"`;
 bash: `export NL_REEDS_OUTPUTS=/path/to/nuclear-learning-reeds-outputs`). When the variable is not set,
 notebook 05 also looks for the archive in a folder named `nuclear-learning-reeds-outputs` next to the
 repository folder. In archive mode notebook 05 checks that every archive file is present with the
 manifest's byte size and then rewrites each extract whose file or manifest row is missing or out of
-date; an extract that already matches the specification is skipped. To regenerate all extracts from
+date; an extract that already matches the specification is skipped. Notebook 05b works the same way for
+the value panels of notebook 19 (about 10 minutes in archive mode). To regenerate all extracts from
 the archive, delete `results/extracts/` first; the full extraction takes 20 to 40 minutes, limited
 by disk reads. The regenerated parquet files are byte-identical to the committed ones. The archive
 also holds `mc_perdraw.npz`, the output of notebook 01; copy it to `results/exports/01/` to skip
@@ -90,32 +91,41 @@ compiled libraries on `PATH` are the environment's own.
 
 ## Run order and what each notebook produces
 
-The numbers are the dependency order, except that 13a must run before 14 and 14 before 10
-(`00_run_all.ipynb` encodes this). Runtimes are for the reference machine with four threads; a
-clean-room run on the same laptop, with other work running, took up to three times longer for the
-long notebooks (03a 52 min, 03b 59 min, 13b 4.5–6.7 h, 14 32–57 min; about 9 h in total).
+The numbers are the dependency order, with four exceptions that `00_run_all.ipynb` encodes: 13a runs
+before 14 (14 reads its five-anchor bills), 13a–14 run before 10 as in every earlier run, 17–19 run after
+15, and 16 runs last. Runtimes are for the reference machine with four threads; a clean-room run on the
+same laptop, with other work running, took up to three times longer for the long notebooks (03a 52 min,
+03b 59 min, 13b 4.5–6.7 h, 14 32–57 min; about 9 h in total).
+
+Paper items use the numbering of the final main text and Supplementary Information ("Supp." below).
+Notebook 16 draws every Supplementary Figure and writes every table file; the column below names the items
+whose data each notebook exports.
 
 | Notebook | Produces | Reads from | Runtime |
 |---|---|---|---|
-| 01 Monte Carlo cost engine | the 10,000-draw ensemble per target trajectory (`mc_perdraw.npz`, also shipped in the archive), percentile tables, Fig 2b source, SF3, the ST1 table | ReEDS inputs | 0.5 min |
-| 02 ATB basis and literature | Fig 1 source, SF1, SF2, the ATB feasibility tables (SN1) | 01 | 2.5 min |
-| 03a NPV winner and mixed build | SF5, NPV win probabilities | 01, `data/reeds_inputs` | 17 min |
-| 03b Technology comparison and observation | SF4, SF6, SF7, the claims ledger (ST7, SN2), the optimism-bias sweep | 01, 03a | 80 min |
-| 04 Case selection | SF18, SF19, ST9, SN4; checks the registration records against the casefiles | 01, 03a | 1.5 min |
-| 05 Extract ReEDS outputs | `results/extracts/` | the archive (optional) | 20–40 min or 0.5 min |
+| 01 Monte Carlo cost engine | the 10,000-draw ensemble per target trajectory (`mc_perdraw.npz`, also shipped in the archive), percentile tables; data of Fig. 2b and Supp. Figs. 4 and 18; Supp. Tables 1 and 12 | ReEDS inputs | 0.5 min |
+| 02 ATB basis and literature | the Fig. 1 panel; data of Supp. Figs. 1–3; Supp. Note 1 and Supp. Table 2 | 01 | 2.5 min |
+| 03a NPV winner and mixed build | NPV win probabilities; data of Supp. Figs. 7 and 8 (Supp. Note 2) | 01, `data/reeds_inputs` | 17 min |
+| 03b Technology comparison and observation | data of Supp. Figs. 5, 6, 9 and 10; the claims table (Supp. Table 13, Supp. Note 2); the optimism-bias sweep | 01, 03a | 80 min |
+| 04 Case selection | Supp. Table 15; checks the registration records against the casefiles | 01, 03a | 1.5 min |
+| 05 Extract ReEDS outputs | `results/extracts/` | the archive (optional) | 10–40 min or 0.5 min |
+| 05b Extract value panels | `results/extracts/value_panels/` (hourly prices, outputs and price setters for notebook 19) | the archive (optional), 05 | about 10 min or seconds |
 | 06a Run tables, core batches | shadow prices by year, overbuild, trajectory gaps, delivery outcomes, calibration tables for smr100/step4/itcfb/itcfbm; run sanity checks | 05 | 1 min |
-| 06b Run tables, rate-design batches | the same for ratedesign/ratedesign2/batch2/batch3 | 05 | 2 min |
-| 07 Required support | Table 1, Fig 2a source, SF8–SF10, ST2, ST11, ST12, ST15, the `t`-tables every later notebook reads, the SN6 check | 05, 06a, 06b | 1 min |
-| 08 Market conditions | SF13, SF23, ST14 | 06a, 07 | 0.5 min |
-| 09 Credit feedback | SF11, SF12, ST3, SN7 | 05, 06a, 07 | 0.5 min |
-| 13a Bridge calibration | stages 1–2 of the detection analysis (base condition; ST16a) | 06a, 06b, 07, 01 | 2 min |
-| 13b Bridge market conditions | stage 3 and the six market conditions, SF24, ST16, SN9 | 13a, 06a, 06b, 07 | 3 h |
-| 14 Value of information | SF16, SF17, SF25, ST5, the verdict table (SN3), the common-window table Fig 4 reads | 07, 13a, 13b, 01 | 40 min |
-| 10 Requirement map | Fig 3, Fig 4, Table 2, SF20–SF22, ST6, ST10, ST13, SN5 | 06b, 07, 14, 01 | 6 min |
-| 11 Market transfer | Fig 5, SF14, ST4, SN8 | 05, 06b, 07, 10 | 1 min |
-| 12 Flat credit | SF15 | 06b, 11 | 1 min |
-| 15 New plant value | SF26, ST17 | 05, 10, 11 | 1 min |
-| 16 Paper figures and tables | `results/figures/main`, `results/figures/si` composites, `results/tables` | all of the above | 1 min |
+| 06b Run tables, rate-design batches | the same for ratedesign/ratedesign2/batch2/batch3/mapanchor2; data of Supp. Figs. 11 and 12 | 05 | 2 min |
+| 07 Required support | Table 1, the Fig. 2a panel; data of Supp. Fig. 11; Supp. Tables 3, 5, 17 and 18; the `t`-tables every later notebook reads | 05, 06a, 06b | 1 min |
+| 08 Market conditions | Supp. Table 19 and the data of the shape-survival figure it cites | 06a, 07 | 0.5 min |
+| 09 Credit feedback | data of Supp. Figs. 13 and 14; Supp. Table 6 | 05, 06a, 07 | 0.5 min |
+| 13a Bridge calibration | stages 1–2 of the detection analysis of an earlier SI draft; the final text cites no item from it | 06a, 06b, 07, 01 | 2 min |
+| 13b Bridge market conditions | stage 3 of the detection analysis and the six market conditions; the final text cites no item from it | 13a, 06a, 06b, 07 | 3 h |
+| 14 Value of information | the value-of-information analysis of an earlier SI draft; the final text cites no item from it | 07, 13a, 13b, 01 | 40 min |
+| 10 Requirement map | the Fig. 3 panel, the data of Fig. 4, Table 2; data of Supp. Figs. 20 and 21; Supp. Table 16; the verdicts of Supp. Note 3; Supp. Note 4 | 06b, 07, 01 | 5–11 min |
+| 11 Market transfer | the data of Fig. 5; Supp. Table 10 | 05, 06b, 07, 10 | 1 min |
+| 12 Flat credit | data of Supp. Fig. 12 | 06b, 11 | 1 min |
+| 15 New plant value | data of Supp. Fig. 15; Supp. Table 7 | 05, 10, 11 | 0.25 min |
+| 17 Referee value tests | valuation with foresight, the strike price, the capacity-weighted rate, market value by condition; data of Supp. Figs. 16, 17 and 19; Supp. Tables 9 and 11 | 05, 06a, 06b, 07, 10, 11, 15 | 1 min |
+| 18 Map tests | the variance decomposition of the support requirement (Supp. Table 4) | 01, 06a, 07, 10 | 0.5 min |
+| 19 Value mechanisms | why the market value of new SMRs falls; Supp. Table 8 | 05b, 06a, 07, 17 | 0.5 min |
+| 16 Paper figures and tables | `results/figures/main`, every Supplementary Figure in `results/figures/si`, `results/tables` | all of the above | 0.5 min |
 
 ## Conventions
 

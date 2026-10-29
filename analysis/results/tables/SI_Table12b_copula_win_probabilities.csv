@@ -1,0 +1,19 @@
+rho_label,rho,schedule,schedule_short,P(large wins),P(smr wins)
+registered,-0.3,eia_aeo_high,EIA AEO High,0.181,0.819
+registered,-0.3,abou_jaoude,ATB Moderate,0.146,0.854
+registered,-0.3,iaea_high,IAEA High,0.137,0.863
+registered,-0.3,mckinsey,McKinsey,0.133,0.867
+registered,-0.3,cop28,COP28,0.122,0.878
+registered,-0.3,eo2025,2025 EO,0.114,0.886
+zero,0.0,eia_aeo_high,EIA AEO High,0.147,0.853
+zero,0.0,abou_jaoude,ATB Moderate,0.113,0.887
+zero,0.0,iaea_high,IAEA High,0.109,0.891
+zero,0.0,mckinsey,McKinsey,0.101,0.899
+zero,0.0,cop28,COP28,0.095,0.905
+zero,0.0,eo2025,2025 EO,0.087,0.913
+plus,0.3,eia_aeo_high,EIA AEO High,0.108,0.892
+plus,0.3,abou_jaoude,ATB Moderate,0.077,0.923
+plus,0.3,iaea_high,IAEA High,0.072,0.928
+plus,0.3,mckinsey,McKinsey,0.069,0.931
+plus,0.3,cop28,COP28,0.066,0.934
+plus,0.3,eo2025,2025 EO,0.059,0.941

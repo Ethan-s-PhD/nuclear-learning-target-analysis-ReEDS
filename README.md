@@ -258,6 +258,7 @@ They returned the outputs as archives, and the author renamed each output file t
 | `cases_nuclearlearning_ratedesign2.csv` | 93 | requirement-map anchor worlds (learning off) and credit designs | `ratedesign2_` | 93 |
 | `cases_nuclearlearning_batch2.csv` | 89 | flat and staged credit designs across worlds | `batch2_` | 89 |
 | `cases_nuclearlearning_batch3.csv` | 151 | paired p25/p75 anchors across market worlds, a CO2-cap world, and flat 50% credits | `batch3_` | 149 |
+| `cases_nuclearlearning_mapanchor2.csv` | 12 | fresh-draw test of the requirement map (gate GM3): two new cost samples per schedule, learning off, set aside from the map fit | `mapanchor2_` | 12 |
 | `cases_utshakedown.csv` | 5 | installation smoke test (Utah only) | — | — |
 
 Notes on the table:
@@ -265,12 +266,13 @@ Notes on the table:
 - The batch3 casefile was launched as batch `sensitivity_analysis2` and delivered with the prefix `batch3_`.
 - Two batch3 cases never returned: `smr100_eo_p75_demhi` and `smr100_iaea_p75_demhi`.
 - One `batch2_` file (`bm_cop28_d9396_e2`) is a byte-identical copy of the batch3 re-run of that case.
+- NLR delivered the mapanchor2 runs under the batch label `map1`; the author renamed each file to the registered prefix `mapanchor2_` without changing its bytes (the manifest's `note` column records each rename).
 
 ## ReEDS outputs used in the paper
 
-The paper uses 588 ReEDS output files (38.8 GB).
+The paper uses 600 ReEDS output files (39.6 GB) from nine casefiles.
 The files are too large for Git, so they are archived on Zenodo: [doi:10.5281/zenodo.22968051](https://doi.org/10.5281/zenodo.22968051) (the record is uploaded and will be published with the paper; the DOI resolves once it is published).
-The archive layout is `<batch>/<prefix>_<case>_outputs.h5`, with one folder per casefile; on Zenodo the batch folders are packaged as 77 zip files of about 530 MB (`<batch>_partNNofMM.zip`, eight run files each, stored uncompressed) that unzip into that layout, and `zip_contents.csv` says which run is in which zip.
+The archive layout is `<batch>/<prefix>_<case>_outputs.h5`, with one folder per casefile; on Zenodo the batch folders are packaged as 79 zip files of about 530 MB (`<batch>_partNNofMM.zip`, eight run files each, stored uncompressed) that unzip into that layout, and `zip_contents.csv` says which run is in which zip.
 A manifest (`manifest.csv`) lists every file with its batch, casefile, case, size and SHA-256 hash; the same manifest is committed as `analysis/data/reeds_outputs_manifest.csv`.
 The archive also carries `mc_perdraw.npz`, the Monte Carlo cost ensemble that notebook 01 regenerates, so a reader can skip that step.
 The analysis does not need the archive, because `analysis/` also ships reduced extracts of the outputs it reads.
