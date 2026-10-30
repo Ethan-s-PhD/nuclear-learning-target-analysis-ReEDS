@@ -4,24 +4,26 @@ nuclear learning model needs.
 
 WHY THIS EXISTS
 ---------------
-PRIS is a status-and-history database: it has no forward view. It cannot give
-international builds through 2050. What it CAN give is:
+PRIS (the IAEA Power Reactor Information System) is a status-and-history
+database: it has no forward view. It cannot give international builds through
+2050. What it CAN give is:
   (a) the fleet vintage structure  -> a RETIREMENT schedule under a lifetime rule
   (b) the committed pipeline       -> near-term (approx 2025-2035) builds, bottom-up
   (c) completed unit durations     -> the empirical duration panel, by design family
 
-Gross builds through 2050 then come from the identity:
+Gross builds through 2050 then come from the identity below. IAEA RDS-1 is the
+IAEA's annual projection of nuclear capacity to 2050.
 
     gross_additions(t) = delta_net_capacity(t) [IAEA RDS-1]  +  retirements(t) [PRIS]
 
-DATA SOURCE (see pris_data_spec.md)
------------------------------------
+DATA SOURCE
+-----------
 The PRIS website disallows automated access (robots.txt) and has no free bulk
 export. Use RDS-2 ("Nuclear Power Reactors in the World"), the free annual IAEA
 PDF generated FROM PRIS, and extract its tables.
 
-Expected input schema (one row per reactor) - column names are normalized by
-`load_units()`, so minor variations are tolerated:
+Expected input schema (one row per reactor). `load_units()` normalizes the
+column names, so it accepts minor variations:
 
     country, reactor_name, reactor_type, model, capacity_net_mw,
     construction_start, grid_connection, commercial_operation,
@@ -38,11 +40,11 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # 1. Country -> model region mapping
 # ---------------------------------------------------------------------------
-# Follows the UN geoscheme groupings that IAEA RDS-1 regions are built on.
-# VALIDATED: aggregating PRIS 31-Dec-2023 operating capacity through this map
-# reproduces the model's 2024 regional milestones to within ~2.6 GW everywhere
-# (SAM matches exactly, confirming Mexico belongs to Latin America, not
-# Northern America). See `validate_region_mapping()`.
+# The map follows the UN geoscheme groupings that the IAEA RDS-1 regions use.
+# VALIDATED: the sum of PRIS 31-Dec-2023 operating capacity through this map
+# reproduces the model's 2024 regional milestones to within ~2.6 GW in each region.
+# SAM matches exactly, which confirms that Mexico belongs to Latin America, not
+# Northern America. See `validate_region_mapping()`.
 
 REGION_OF_COUNTRY = {
     # US and Canada are separate regions in this model (Northern America split)
@@ -165,15 +167,16 @@ def retirement_schedule(operating, years, lifetime_years=60.0, region=None,
                         vintage_field="grid_connection"):
     """GW retired per year, from fleet vintage + a licence-life rule.
 
-    lifetime_years is the SCENARIO KNOB: pair a shorter life with the IAEA Low
-    net path (no/low LTO) and a longer life with the High path (extensive LTO).
-    Applying one lifetime to both paths is incoherent — see spec.
+    lifetime_years is the SCENARIO INPUT. Pair a shorter life with the IAEA Low
+    net path (no/low LTO, long-term operation) and a longer life with the High path
+    (extensive LTO). One lifetime for both paths would be inconsistent.
 
     Calibration (2026-08-05): the notebooks pair ~65 yr with Low and ~70 yr with
-    High (life = 65 + 5u) — the uniform lives that reproduce IAEA RDS-1 2025's own
-    stated retirement assumptions against this fleet's vintages (low case: 156 GW
-    of the 2024 fleet retired by 2050; high case: LTO holds retirements to ~81 GW).
-    The earlier 60/80-yr bracket retired 233/4 GW — double the IAEA spread.
+    High (life = 65 + 5u, with u = 0 for Low and u = 1 for High). These uniform lives
+    reproduce the stated retirement assumptions of IAEA RDS-1 2025 for this fleet's
+    vintages (low case: 156 GW of the 2024 fleet retired by 2050; high case: LTO
+    holds retirements to ~81 GW). The earlier 60/80-yr bracket retired 233/4 GW,
+    double the IAEA spread.
     """
     df = operating if region is None else operating[operating["region"] == region]
     df = df.dropna(subset=[vintage_field, "capacity_net_mw"])
@@ -191,16 +194,16 @@ def retirement_schedule(operating, years, lifetime_years=60.0, region=None,
 def gross_additions(net_capacity_gw, retirements_gw):
     """gross(t) = max(0, delta_net(t) + retirements(t)).
 
-    This is the fix for the net-delta bias: a region like WEU whose net path
-    declines still BUILDS reactors — the builds are simply masked by retirements.
+    This identity removes the net-delta bias. A region like WEU whose net path
+    declines still BUILDS reactors, but retirements hide those builds in the net path.
     """
     dnet = pd.Series(net_capacity_gw, index=retirements_gw.index).diff().fillna(0.0)
     return (dnet + retirements_gw).clip(lower=0.0)
 
 
 def committed_pipeline(under_construction, years, lead_time_months=None):
-    """GW/yr completions from units already under construction (bottom-up, replaces
-    the interpolated RDS-1 path over its horizon — do NOT add both)."""
+    """GW/yr completions from units already under construction (bottom-up). The result
+    replaces the interpolated RDS-1 path over its horizon: do NOT add both."""
     df = under_construction.dropna(subset=["capacity_net_mw"]).copy()
     if "grid_connection" in df.columns and df["grid_connection"].notna().any():
         done = df["grid_connection"]
@@ -216,7 +219,7 @@ def committed_pipeline(under_construction, years, lead_time_months=None):
             continue
         yi = int(y)
         if yi < years.min():
-            yi = int(years.min())   # stale planned date / already-connected: lands at window start
+            yi = int(years.min())   # old planned date or already connected: counts at window start
         if yi in out.index:
             out.loc[yi] += gw
     return out
@@ -228,8 +231,8 @@ def committed_pipeline(under_construction, years, lead_time_months=None):
 FAMILY_PATTERNS = {
     "AP1000":  ["AP-1000", "AP1000", "CAP1000", "CAP-1000", "CAP1400", "CAP-1400"],
     "APR1400": ["APR-1400", "APR1400"],
-    # ACP-1000 is how PRIS records the exported Hualong One units (KANUPP-2/3, Karachi);
-    # the pattern is safe against ACPR-1000 (CPR family) and ACP100 (Linglong SMR)
+    # PRIS records the exported Hualong One units (KANUPP-2/3, Karachi) as ACP-1000.
+    # The pattern does not match ACPR-1000 (CPR family) or ACP100 (Linglong SMR)
     "HPR1000": ["HPR1000", "HPR-1000", "HRP1000", "HUALONG", "ACP-1000"],
     "EPR":     ["EPR", "EPR-1750"],
     "VVER1200": ["VVER-1200", "VVER V-491", "VVER V-509", "VVER V-510", "VVER V-523"],
@@ -252,10 +255,10 @@ def assign_family(df, patterns=FAMILY_PATTERNS):
 def duration_panel(df, endpoint="grid_connection"):
     """Construction duration in months, with within-family sequence index.
 
-    ENDPOINT NOTE: RDS-2/PRIS convention is construction start -> GRID CONNECTION
+    ENDPOINT NOTE: the RDS-2/PRIS convention is construction start -> GRID CONNECTION
     (RDS-2 Table 8 states this explicitly). The earlier AP1000 panel used
-    FNC -> COMMERCIAL OPERATION. Harmonize before combining: grid_connection is
-    the PRIS-consistent choice.
+    FNC (first nuclear concrete) -> COMMERCIAL OPERATION. Use one endpoint before you
+    combine panels: grid_connection is the PRIS-consistent choice.
     """
     d = df.dropna(subset=["construction_start", endpoint]).copy()
     d["family"] = assign_family(d)

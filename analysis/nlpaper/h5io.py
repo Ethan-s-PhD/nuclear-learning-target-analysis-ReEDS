@@ -1,29 +1,32 @@
-"""Read ReEDS ``outputs.h5`` files, write the reduced parquet extracts, load them back.
+"""Read ReEDS ``outputs.h5`` files, write the reduced parquet extracts, and load them back.
 
-Two data modes (plan rule R2).
+The module supports two data modes.
 
 * Archive mode: the unpacked ReEDS output archive (600 ``outputs.h5`` files) is
-  present; ``paths.reeds_outputs()`` finds it. Only notebook 05 opens h5 files:
-  it calls :func:`extract` with ``data/extract_spec.csv``.
+  present, and ``paths.reeds_outputs()`` finds it. Only notebook 05 opens h5
+  files. It calls :func:`extract` with ``data/extract_spec.csv``.
 * Extracts mode: every later notebook reads the committed parquet files with
-  :func:`load`, which never touches h5.
+  :func:`load`, which never opens an h5 file.
 
-Layout of an ``outputs.h5`` file (``reeds/io.py::write_output_to_h5``): one
-group per report parameter; inside it a ``columns`` dataset (byte strings) that
-gives the column order, and one dataset per column. Dimension columns hold byte
-strings; ``Value`` holds floats. :func:`read_key` reproduces the reader that
-every working-tree notebook used: byte-string columns decode to ``str``
-(numpy ``<U`` arrays, pandas ``object`` dtype), numeric columns keep their
-dtype, and the year columns ``t`` and ``allt`` are cast to ``int``.
+Layout of an ``outputs.h5`` file (``reeds/io.py::write_output_to_h5``): the file
+has one group per report parameter. Each group holds a ``columns`` dataset (byte
+strings) that gives the column order, and one dataset per column. Dimension
+columns hold byte strings, and ``Value`` holds floats. :func:`read_key`
+reproduces the reader that every notebook of the original analysis used:
 
-Tolerance. Key sets differ between runs. A run without an active nuclear
-mandate constraint has no ``nuclear_cap_price`` / ``nuclear_cap_price_raw``
-group: 284 of the 585 archive files checked on 2026-09-25 (the flat-credit
-``bx_*`` runs of batch2/batch3 including the batch-3 CO2-cap runs, the
-ratedesign2 ``ax_*`` runs, the rate_design runs, and the credit runs of itcfb
-and itcfbm). The CO2-cap runs also carry an extra ``co2_price`` group.
-:func:`read_key` raises KeyError for a missing group; :func:`extract` records
-such cases as missing (``n_missing`` in the manifest) instead of failing.
+- byte-string columns decode to ``str`` (numpy ``<U`` arrays, pandas ``object``
+  dtype);
+- numeric columns keep their dtype;
+- the year columns ``t`` and ``allt`` are cast to ``int``.
+
+Tolerance. The sets of keys differ between runs. A run without an active
+nuclear mandate constraint has no ``nuclear_cap_price`` / ``nuclear_cap_price_raw``
+group. A check on 2026-09-25 found 284 such files among the 585 archive files:
+the flat-credit ``bx_*`` runs of batch2/batch3 including the batch-3 CO2-cap
+runs, the ratedesign2 ``ax_*`` runs, the rate_design runs, and the credit runs
+of itcfb and itcfbm. The CO2-cap runs also carry an extra ``co2_price`` group.
+:func:`read_key` raises KeyError for a missing group. :func:`extract` records
+such cases as missing (``n_missing`` in the manifest) and does not stop.
 """
 
 from __future__ import annotations
@@ -81,11 +84,12 @@ def read_key(h5path, key: str, f=None) -> pd.DataFrame:
 
 
 def _read_prefiltered(f, key: str, tech_filter: str) -> pd.DataFrame:
-    """``read_key`` followed by the spec's ``tech_filter``, decoding only the kept rows.
+    """``read_key`` followed by the ``tech_filter`` of the spec, decoding only the kept rows.
 
-    Same rows, order, values and dtypes as ``read_key(...)`` filtered with
-    ``str.fullmatch`` (the index is reset); it only avoids decoding the byte
-    strings of rows the filter drops (``reqt_price`` has 1.2 million rows).
+    The result has the same rows, order, values and dtypes as ``read_key(...)``
+    filtered with ``str.fullmatch`` (the index is reset). The function only avoids
+    decoding the byte strings of the rows that the filter drops (``reqt_price``
+    has 1.2 million rows).
     """
     import re
 
@@ -139,10 +143,10 @@ def cases(batch: str, pilots: bool = False) -> list[str]:
 
 
 def run_file(batch: str, case: str) -> Path:
-    """Path of one run's ``outputs.h5`` inside the archive (the file may not exist).
+    """Path of the ``outputs.h5`` of one run inside the archive (the file may not exist).
 
-    Layout: ``<archive>/<batch>/<prefix><case>_outputs.h5``; the smr100 pilots
-    live in ``<archive>/smr100/pilots/``.
+    Layout: ``<archive>/<batch>/<prefix><case>_outputs.h5``. The smr100 pilots
+    are in ``<archive>/smr100/pilots/``.
     """
     root = paths.reeds_outputs()
     if root is None:
@@ -194,19 +198,24 @@ def spec_hash(row) -> str:
 
 
 def _apply(df: pd.DataFrame, row) -> pd.DataFrame:
-    """Filter and aggregate one run's frame as the spec row says.
+    """Filter and aggregate the frame of one run as the spec row says.
 
     tech_filter : blank, or a regex matched in full against the tech column
-                  ``i``; ``col=regex`` targets another column (e.g. ``*.1=nuclear.*``).
-    aggregate_to: blank (none); ``national`` = sum ``Value`` over the region
-                  column ``r``; ``sum:<col>[;<col>...]`` = sum over the named columns;
-                  ``mean:<col>[;<col>...]`` = mean of ``Value`` over the named
-                  columns (mean of the rows present: ReEDS drops zero rows);
-                  ``national_except:<regex>`` = rows whose ``i`` matches the regex in
-                  full keep every dimension, all other rows are summed over ``r``
-                  and carry ``r = "national"`` (so a sum over ``r`` of the extract
-                  still gives the national total of every technology).
-    dims_kept   : blank (all), or the dimension columns to keep; ``Value`` is
+                  ``i``. ``col=regex`` targets another column (for example
+                  ``*.1=nuclear.*``).
+    aggregate_to: one of these values:
+                  - blank (no aggregation);
+                  - ``national``: sum ``Value`` over the region column ``r``;
+                  - ``sum:<col>[;<col>...]``: sum over the named columns;
+                  - ``mean:<col>[;<col>...]``: mean of ``Value`` over the named
+                    columns (mean of the rows present, because ReEDS drops zero
+                    rows);
+                  - ``national_except:<regex>``: the rows whose ``i`` matches the
+                    regex in full keep every dimension. All other rows are summed
+                    over ``r`` and carry ``r = "national"``. A sum over ``r`` of
+                    the extract therefore still gives the national total of every
+                    technology.
+    dims_kept   : blank (all), or the dimension columns to keep. ``Value`` is
                   summed over every dropped dimension.
     """
     tf = str(row["tech_filter"]).strip()
@@ -263,14 +272,14 @@ def extract(spec: pd.DataFrame, batches=None, out=None, overwrite: bool = False,
             pilots: bool = False, verbose: bool = True) -> pd.DataFrame:
     """Write ``<out>/<batch>/<key>.parquet`` for every (batch, key) the spec names.
 
-    Each run file is opened once per batch; every key the spec wants from that
-    batch is read from it. A ``case`` column is prepended. Missing run files
-    (the two unreturned batch-3 runs) and missing groups (``nuclear_cap_price``
-    in the CO2-cap runs) are recorded, not fatal. ``out/manifest.csv`` gets one
-    row per written file: batch, key, n_cases, n_missing, n_rows, bytes,
-    spec_hash, pilot_cases (the pilot runs included, ';'-joined). With
-    overwrite=False, a (batch, key) whose parquet exists and whose manifest
-    hash matches the spec is skipped.
+    The function opens each run file once per batch and reads from it every key
+    that the spec wants from that batch. It prepends a ``case`` column. It
+    records missing run files (the two batch-3 runs that never returned) and
+    missing groups (``nuclear_cap_price`` in the CO2-cap runs), and it does not
+    stop for them. ``out/manifest.csv`` gets one row per written file: batch,
+    key, n_cases, n_missing, n_rows, bytes, spec_hash, pilot_cases (the pilot
+    runs included, ';'-joined). With overwrite=False, the function skips a
+    (batch, key) whose parquet exists and whose manifest hash matches the spec.
     """
     import h5py
 

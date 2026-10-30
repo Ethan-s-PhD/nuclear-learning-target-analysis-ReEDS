@@ -2,33 +2,35 @@
 Generate the national nuclear capacity mandate trajectories used by
 GSw_NuclearCapMandate (eq_nuclear_cap_mandate in reeds/core/setup/c_model.gms).
 
-SINGLE SOURCE OF TRUTH: this script reads US_SCHEDULES.csv (in this folder),
-which is exported by the Monte Carlo notebook (analysis/notebooks/01_monte_carlo_cost_engine.ipynb). Do not edit schedule values here or in the trajectory CSVs - edit
-the notebook's US_SCHEDULES definition and re-run both.
+ONE SOURCE FOR THE VALUES: this script reads US_SCHEDULES.csv (in this folder).
+The Monte Carlo notebook (analysis/notebooks/01_monte_carlo_cost_engine.ipynb) exports
+that file. Do not edit schedule values here or in the trajectory CSVs. Edit the
+notebook's US_SCHEDULES definition, then run both again.
 
-The schedule values are read as literal GW targets (e.g. the 2025 EO is
-literally 400 GW by 2050; the COP28 tripling pledge ~300 GW): the base-year
-"100" is the actual 97 GW 2024 fleet rounded up, so a flat -3 GW offset undoes
-that rounding rather than rescaling the stated targets multiplicatively.
+The script reads the schedule values as literal GW targets (e.g. the 2025 Executive Order (EO) is
+literally 400 GW by 2050; the COP28 (UN climate conference) tripling pledge ~300 GW). The base-year
+"100" is the actual 97 GW 2024 fleet rounded up. So a flat -3 GW offset removes
+that rounding, and the script does not rescale the stated targets multiplicatively.
 Output files are in MW of total national nuclear capacity (existing + new,
-net-path basis) with a GAMS-comment header, since b_inputs.gms $includes them
+net-path basis) with a GAMS-comment header, because b_inputs.gms $includes them
 directly into nuclear_cap_trajectory(allt).
 
-Each schedule is written on three bases:
+The script writes each schedule on three bases:
 - nuclear_cap_trajectory_{scen}.csv      -- total national nuclear capacity
   (existing + new); pair with GSw_NuclearCapMandateTechScen=nuclear.
-- nuclear_cap_trajectory_{scen}_smr.csv  -- SMR-ONLY ADDITIONS: cumulative
-  post-2030 gross builds, i.e. the schedule's net increments plus license-based
-  (80-yr) retirement backfill of the existing large fleet, from the same PRIS
-  unit data and identical arithmetic as GW_ADD in the Monte Carlo notebook (which
-  round-trip-check these files); pair with GSw_NuclearCapMandateTechScen=smr.
+- nuclear_cap_trajectory_{scen}_smr.csv  -- SMR-ONLY ADDITIONS (small modular reactors): cumulative
+  post-2030 gross builds. These are the schedule's net increments plus the
+  license-based (80-yr) replacement of retiring units of the existing large fleet.
+  They use the same PRIS (IAEA reactor database) unit data and the same arithmetic as GW_ADD in the
+  Monte Carlo notebook (which checks these files against its own values);
+  pair with GSw_NuclearCapMandateTechScen=smr.
 - nuclear_cap_trajectory_{scen}_large.csv -- LARGE-ONLY, FLEET-INCLUSIVE:
   the existing fleet's 80-yr-license path PLUS the same cumulative post-2030
   gross additions as the _smr basis; pair with
-  GSw_NuclearCapMandateTechScen=large. The additions basis cannot be reused
-  here because eq_nuclear_cap_mandate counts ALL vintages of the mandate
-  techs: the existing ~97 GW large fleet would absorb an additions-only floor
-  and force no builds for roughly the first decade.
+  GSw_NuclearCapMandateTechScen=large. This basis cannot use the additions file
+  because eq_nuclear_cap_mandate counts ALL vintages of the mandate techs.
+  The existing ~97 GW large fleet would then meet an additions-only floor by
+  itself, and the mandate would force no builds for roughly the first decade.
 
 Rerun with:  python inputs/nuclear_learning/_generate_cap_trajectories.py
 (the _smr variants need pandas; pris_loader.py and rds2_2025_units.csv sit in this folder)
@@ -39,7 +41,7 @@ import sys
 
 OFFSET_GW = 3.0   # schedule base year lists 100 for the actual 97 GW 2024 fleet
 US_GW_2024 = 100.0 - OFFSET_GW   # existing large fleet in the base year (PRIS basis)
-US_LICENSE_LIFE = 80.0   # license-based retirement of the existing fleet (as the notebooks)
+US_LICENSE_LIFE = 80.0   # license-based retirement of the existing fleet (as in the notebooks)
 ANCHOR = 2030            # no mandated additions at or before the anchor year
 
 
@@ -82,7 +84,7 @@ def main():
               f"(2050 = {idx[-1] - OFFSET_GW:.1f} GW national)")
 
         # Cumulative additions series (== cumsum(GW_ADD) in the notebooks):
-        # schedule net increments + retirement backfill, zero through the anchor year
+        # schedule net increments + retirement replacement, zero through the anchor year
         cap = [v - OFFSET_GW for v in idx]
         cum, cum_add, cum_ret = 0.0, [], []
         for j, y in enumerate(years):

@@ -1,4 +1,4 @@
-"""Per-notebook setup: thread limits, the house plot style and a version line.
+"""Setup of each notebook: thread limits, the plot style and a version line.
 
 Call it in the first code cell of every notebook, before numpy-heavy work and
 before anything imports numba::
@@ -9,16 +9,17 @@ before anything imports numba::
 ``nlpaper.setup`` is this module, made callable: ``nlpaper.setup(...)`` runs
 :func:`setup`, and ``nlpaper.setup.notebook_header(...)`` reaches the helper.
 
-Why the thread limit matters. The requirement-map fit (notebook 10) and the
-bridge-detection calibration run BLAS-backed least squares on small matrices.
-With many BLAS threads, the summation order inside those kernels changes, so
-the last digits of a result can change between machines. The paper's exports
+Why the thread limit matters. The fit of the requirement map (notebook 10) and
+the calibration of the detection analysis run least squares on small matrices
+with BLAS (Basic Linear Algebra Subprograms). With many BLAS threads, the
+summation order inside those kernels changes. The last digits of a result can
+therefore change between machines. The paper's exports
 were produced with 4 BLAS threads; ``setup(threads=4)`` reproduces that.
 
 Determinism. Every stochastic step in the notebooks draws from an explicit
 ``numpy.random.default_rng(seed)`` whose seed is written in the cell, so no
 result depends on ``PYTHONHASHSEED`` or on the order of a Python ``set``.
-``setup`` logs this, and ``seed_note`` lets a notebook add its own seed line.
+``setup`` logs this. ``seed_note`` lets a notebook add its own seed line.
 """
 
 from __future__ import annotations

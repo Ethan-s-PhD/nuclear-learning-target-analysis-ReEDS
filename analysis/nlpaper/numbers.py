@@ -1,14 +1,14 @@
 """Resolve the paper's text-number tokens against the analysis exports.
 
-The draft marks every number it quotes from an export with a token such as
+The draft marks every number that it quotes from an export with a token such as
 ``{m10c:eia:monetized:3pt:p05|p50|p95:2025$}``. Notebook 16 resolves every token
-with this module and writes ``results/tables/text_numbers.csv``; the check then
+with this module and writes ``results/tables/text_numbers.csv``. The check then
 compares each rendered string with the number printed in the paper.
 
 Token grammar
 -------------
-``{<src>:<seg>:<seg>:...}``. ``<src>`` names an export; the file map passed to
-:func:`resolve` maps it to a CSV path. The segments, in any order:
+``{<src>:<seg>:<seg>:...}``. ``<src>`` names an export. The file map passed to
+:func:`resolve` maps it to a CSV path. The segments, in any order, are:
 
 ==================  ==========================================================
 segment             meaning
@@ -17,7 +17,7 @@ schedule code       ``eia``, ``aj``, ``iaea``, ``mck``, ``cop28``, ``eo``: row f
 percentile spec     ``p05``, ``p25``, ``p50``, ``p75``, ``p95``; ``p05|p50|p95``
                     or ``<pct>`` = the three, rendered ``"a / b / c"``
 ``monetized``       basis ``monetized`` (default allowance 3 points)
-``headline``        basis ``face_haircut10`` with allowance 0 (the headline basis)
+``headline``        basis ``face_haircut10`` with allowance 0 (the reported basis)
 ``<n>pt``           delivery allowance of ``n`` rate points
 ``2025$``           the value is shown in 2025 dollars (see below)
 measure             ``per_kW``, ``first_cohort_share``, ``first_cohort_per_kW``,
@@ -25,30 +25,36 @@ measure             ``per_kW``, ``first_cohort_share``, ``first_cohort_per_kW``,
                     ``slope_destd``, ``slope_financed_range``,
                     ``slope_overnight_range``, ``scale_ratio``, ``share``
 qualifier           ``2031starts`` (only schedules whose first cohort year is
-                    2031), ``base`` / ``allworlds`` (b17 world set), ``P####``
+                    2031), ``base`` / ``allworlds`` (the set of market conditions in b17), ``P####``
                     (a paragraph tag; ignored)
 ==================  ==========================================================
 
 Sources and measures (the forms the draft uses):
 
-* ``m10c`` = ``m10c_bill_three_bases.csv`` (2024 $B and 2024 $/kW). Row filter
-  schedule + basis + allowance (default monetized, 3 points). No measure = the
-  bill columns ``p05..p95``. Money is always shown in 2025 dollars: the value
-  is multiplied by ``dollar_factor`` (``plotstyle.to2025(2024)`` = 1.026)
-  whether or not the token spells ``2025$``, because the paper reports every
-  money quantity in 2025 dollars. ``first_cohort_share`` and
-  ``first_cohort_per_kW`` default to ``p50``.
-* ``m102c`` (alias ``m102b``) = ``m102c_dollar_slopes.csv``; ranges are the
+* ``m10c`` = ``m10c_bill_three_bases.csv`` (2024 $B and 2024 $/kW). The row
+  filter is schedule + basis + allowance (default monetized, 3 points). With no
+  measure, the token reads the bill columns ``p05..p95``. Money is always shown
+  in 2025 dollars. The module multiplies the value by ``dollar_factor``
+  (``plotstyle.to2025(2024)`` = 1.026) whether or not the token spells
+  ``2025$``, because the paper reports every money quantity in 2025 dollars.
+  ``first_cohort_share`` and ``first_cohort_per_kW`` default to ``p50``.
+* ``m102c`` (alias ``m102b``) = ``m102c_dollar_slopes.csv``. The ranges are the
   minimum and maximum over the six schedule rows (the ``pooled`` row excluded).
-  Slopes are ratios, so no dollar conversion.
-* ``b17`` = ``b17_exceedance_noisy.csv`` at sigma 0.3, tau 0.1, mult 1.5;
+  Slopes are ratios, so the module applies no dollar conversion.
+* ``b17`` = ``b17_exceedance_noisy.csv`` at sigma 0.3, tau 0.1, mult 1.5.
   ``share`` = min-max of ``median_share_paid`` across schedules. ``allworlds``
-  reads the file map entry ``b17:allworlds`` (a list of the seven world files);
-  without it, every ``<stem>*.csv`` beside the ``b17`` file.
+  reads the file map entry ``b17:allworlds`` (a list of the seven files, one per
+  market condition). Without that entry, it reads every ``<stem>*.csv`` beside
+  the ``b17`` file.
 
-Rounding (the draft's rules): $B to the nearest 1 with one decimal below 10;
-$/kW to the nearest 10; shares to a whole percent; slopes to two decimals;
-thousands separated by commas; halves round up.
+Rounding (the rules of the draft):
+
+- $B to the nearest 1, with one decimal below 10;
+- $/kW to the nearest 10;
+- shares to a whole percent;
+- slopes to two decimals;
+- thousands separated by commas;
+- halves round up.
 """
 
 from __future__ import annotations
@@ -262,19 +268,20 @@ def _resolve(token: str, file_map: dict, dollar_factor: float = 1.026) -> dict:
 def resolve(token: str, file_map: dict, dollar_factor: float = 1.026):
     """Return ``(raw, rendered)`` for one token.
 
-    raw      : list of the export values the token reads (native dollar year).
-    rendered : the string the paper prints.
-    file_map : {source id: CSV path}; ids ``m10c``, ``m102c`` (``m102b`` falls
-               back to it), ``b17``, optionally ``b17:allworlds`` (list of paths).
+    raw      : list of the export values that the token reads (native dollar year).
+    rendered : the string that the paper prints.
+    file_map : {source id: CSV path}. The ids are ``m10c``, ``m102c`` (``m102b``
+               falls back to it), ``b17``, and optionally ``b17:allworlds`` (a list
+               of paths).
     """
     r = _resolve(token, file_map, dollar_factor)
     return r["raw"], r["rendered"]
 
 
 def render_all(tokens, file_map: dict, dollar_factor: float = 1.026) -> pd.DataFrame:
-    """Resolve many tokens: DataFrame with token, source_file, filter, raw, rendered.
+    """Resolve many tokens. Returns a DataFrame with token, source_file, filter, raw, rendered.
 
-    A token that fails to resolve gets rendered = None and the error in ``filter``.
+    A token that fails to resolve gets rendered = None, and ``filter`` holds the error.
     """
     out = []
     for t in tokens:

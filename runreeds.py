@@ -646,8 +646,8 @@ def setup_sequential(
             f"python {Path('reeds','resource_adequacy','diagnostic_plots.py')} "
             f"--reeds_path={reeds_path} --casedir={casedir} --t={cur_year} &\n")
 
-    ### Verify the endogenous nuclear learning loop end-to-end after the final year
-    ### (engine-written values vs GAMS-applied values vs the INV experience dump)
+    ### After the final year, verify the endogenous nuclear learning loop from end to end
+    ### (compare the engine's values, the values GAMS applied, and the INV experience dump)
     if int(caseSwitches['GSw_NuclearLearning']):
         OPATH.writelines(f"\npython {Path('reeds','core','solve','nuclear_learning.py')} check {casedir}\n")
         OPATH.writelines(writescripterrorcheck('nuclear_learning.py_check'))

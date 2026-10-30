@@ -360,8 +360,8 @@ def main(reeds_path, inputs_case):
     lookup['i'] = lookup.ragg.map(lambda x: x.rsplit('|',1)[0])
 
     ### Offshore Wind
-    # If offshore wind is turned off, create an empty dataframe with the same index as
-    # df_windons to concat (same pattern as distpv/CSP below)
+    # If offshore wind is off, create an empty dataframe with the index of df_windons
+    # for the concat (the same pattern as distpv/CSP below)
     if int(sw['GSw_OfsWind']) == 0:
         df_windofs = pd.DataFrame(index=df_windons.index)
     else:

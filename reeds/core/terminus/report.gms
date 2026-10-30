@@ -1198,16 +1198,17 @@ RE_gen_price_nat(t)$tmodel_new(t) = (1/cost_scale) * crf(t) * eq_national_gen.m(
 
 * ===========================================================================
 * Nuclear capacity mandate prices (GSw_NuclearCapMandate; eq_nuclear_cap_mandate
-* in c_model.gms). The floor marginal is the learning-consistent required
-* subsidy read as a national capacity rental price; in equality mode (=2) the
-* ceiling marginal is also reported and the net price is the sum (ub <= 0).
-* Raw marginals are reported alongside the converted prices so the ITC
-* translation can be audited.
-* VERIFY at the pilot logging audit: the deflation convention for a capacity
+* in c_model.gms). The floor marginal (the shadow price: the marginal system cost
+* of one more MW of mandated capacity) is the required subsidy under learning,
+* read as a national capacity rental price. In equality mode (=2) the file also
+* reports the ceiling marginal, and the net price is the sum (ub <= 0).
+* The file reports the raw marginals beside the converted prices, so that the
+* ITC translation can be audited.
+* TO VERIFY (audit of the pilot-run logs): the deflation convention for a capacity
 * constraint under sequential solves. Two patterns coexist in this file:
 *   rental basis:     (1/cost_scale) * (1/pvf_onm(t)) * .m   [reserve margin, co2_price]
 *   annualized basis: (1/cost_scale) * crf(t) * .m           [RE_gen_price_nat]
-* Default here is the rental basis; raw .m is reported for the audit.
+* The default here is the rental basis. The raw .m values support the audit.
 * ===========================================================================
 parameter
   nuclear_cap_price(t)        "--$/MW-yr-- converted marginal on the nuclear capacity mandate floor"

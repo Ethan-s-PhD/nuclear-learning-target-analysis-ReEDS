@@ -1,61 +1,67 @@
 """
 Generate the precomputed foreign nuclear experience trajectories and historical
-stock values used by the endogenous nuclear-learning module (nuclear_learning.py).
+stock values that the endogenous nuclear-learning module (nuclear_learning.py) uses.
 
-Reproduces the theta-weighted foreign experience stock of
-`mc_nuclear_smr_learning.ipynb` (Kim & Verdolini theta vector; IAEA RDS-1 2025
-Low/High regional milestones; gross builds via the retirement identity
-gross = max(0, delta_net + retirements) with the committed pipeline replacing
-the interpolated path through 2030 — its real visibility horizon; the latest
-RDS-2 construction starts are 2024, so with the 72-month lead it is
-structurally zero afterwards).
+The script reproduces the theta-weighted foreign experience stock of the Monte Carlo
+cost engine (analysis/notebooks/01_monte_carlo_cost_engine.ipynb). theta is the
+Kim & Verdolini cross-border transfer coefficient of each region. The inputs are the
+IAEA RDS-1 2025 (energy and nuclear power projections) Low/High regional milestones.
+Gross builds come from the retirement identity gross = max(0, delta_net + retirements).
+The committed pipeline replaces the interpolated path through 2030, its real visibility
+horizon: the latest RDS-2 (IAEA reactor list) construction starts are 2024, so with
+the 72-month lead the pipeline is structurally zero afterwards. u is the global
+deployment position (u = 0: IAEA Low projection; u = 1: IAEA High projection).
 
 Two modes:
 
 EXACT (preferred): pass --rds2 <path to rds2_2025_units.csv> (and optionally
     --pris-loader <dir containing pris_loader.py>, default: the rds2 file's dir).
-    Runs the notebook's own logic via pris_loader: PRIS fleet vintage ->
-    retirement schedule under L(u) = 65 + 5u years (calibrated 2026-08-05 to
-    IAEA RDS-1 2025's stated retirement assumptions: low case 156 GW of the
-    2024 fleet retired by 2050, high case ~81 GW under LTO), bottom-up
-    committed pipeline (construction start + 72 months) replacing 2025-2030,
-    retirement identity afterwards. Validated against the recomputed
-    diagnostics below (TARGET_POSTANCHOR_2050).
+    This mode runs the notebook's own logic through pris_loader:
+    - PRIS fleet vintage -> retirement schedule under L(u) = 65 + 5u years
+      (calibrated 2026-08-05 to the stated retirement assumptions of IAEA RDS-1 2025:
+      low case 156 GW of the 2024 fleet retired by 2050, high case ~81 GW under
+      LTO, long-term operation);
+    - the bottom-up committed pipeline (construction start + 72 months) replaces 2025-2030;
+    - the retirement identity applies afterwards.
+    The script validates the result against the recomputed diagnostics below
+    (TARGET_POSTANCHOR_2050).
 
-CALIBRATED FALLBACK (no --rds2): net-path additions plus (a) the notebook's
-    printed per-region committed-pipeline totals spread over 2025-2034
-    (replacing the net path there) and (b) a retirement-replacement residual
-    calibrated so the post-anchor 2050 gross-unit totals match the exact-mode
-    diagnostics at u = 0 / 0.5 / 1 (265 / 376 / 501 units, 2026-08-05 basis),
-    allocated across regions in proportion to their historical fleets (the
-    retiring stock) and spread uniformly over 2031-2050. This closes the ~35%
-    understatement of the plain net-path approximation while introducing no
-    numbers that are not in the notebook's executed output.
+CALIBRATED FALLBACK (no --rds2): net-path additions plus two corrections:
+    (a) the notebook's printed per-region committed-pipeline totals, spread over
+        2025-2034 (they replace the net path there);
+    (b) a retirement-replacement residual, calibrated so that the post-anchor 2050
+        gross-unit totals match the exact-mode diagnostics at u = 0 / 0.5 / 1
+        (265 / 376 / 501 units, 2026-08-05 basis). The residual is allocated across
+        regions in proportion to their historical fleets (the retiring stock) and
+        spread uniformly over 2031-2050.
+    The fallback closes the ~35% understatement of the plain net-path approximation.
+    It adds no numbers that are not in the notebook's executed output.
 
 Output (written next to this script, i.e. inputs/nuclear_learning/):
   foreign_experience_low.csv   (u = 0.0, IAEA Low envelope, ~65-yr fleet life)
   foreign_experience_mid.csv   (u = 0.5)
   foreign_experience_high.csv  (u = 1.0, IAEA High envelope, ~70-yr LTO life)
   historical_stock.csv         (H_US, H_KV from the notebook's PRIS extraction:
-                                units EVER grid-connected, printed in cell 4)
+                                units EVER grid-connected, as the notebook prints them)
 
-The trajectories store RAW cumulative theta-weighted foreign units by year,
-END-of-year basis; the engine derives the post-anchor stock and applies the
-one-year completion lag at the point of pricing (nuclear_learning.py reads
-cum(t-1) when pricing year t), so the trajectories are independent of both the
-anchor year and the lag convention.
+The trajectories store RAW cumulative theta-weighted foreign units by year, on an
+END-of-year basis. The engine derives the post-anchor stock and applies the
+one-year completion lag when it prices a year (nuclear_learning.py reads
+cum(t-1) to price year t). So the trajectories do not depend on the anchor year
+or on the lag convention.
 
 Rerun with:  python inputs/nuclear_learning/_generate_foreign_experience.py
              [--rds2 "D:/nuclear learning/rds2_2025_units.csv"]
 
-ARBITRARY-u MODE (itc_feedback spec section 5): pass --u <value> --tag <name> to emit a
-single foreign_experience_{tag}.csv at an arbitrary u in [0, 1]. Requires --rds2 (exact
-mode only - the fallback's residual calibration is defined only at u = 0/0.5/1). The
-validation target at off-grid u is the piecewise-linear interpolation of
-TARGET_POSTANCHOR_2050 over u = 0/0.5/1, checked at a looser 5% tolerance (the true
-retirement-identity curve is smooth and mildly convex in u, so the chord is close but
-not exact). historical_stock.csv is not rewritten in this mode. Used to generate the
-six foreign_experience_fb_{sched}_p50.csv files at the exact p50 draw u values:
+ARBITRARY-u MODE (added for the credit feedback runs): pass --u <value> --tag <name> to
+write a single foreign_experience_{tag}.csv at an arbitrary u in [0, 1]. This mode
+requires --rds2 (exact mode only), because the fallback's residual calibration is
+defined only at u = 0/0.5/1. The validation target at off-grid u is the
+piecewise-linear interpolation of TARGET_POSTANCHOR_2050 over u = 0/0.5/1, checked at
+a looser 5% tolerance. The true retirement-identity curve is smooth and mildly convex
+in u, so the straight-line interpolation is close but not exact. This mode does not
+rewrite historical_stock.csv. It generated the six foreign_experience_fb_{sched}_p50.csv
+files at the exact p50 (median) draw u values:
 
   python inputs/nuclear_learning/_generate_foreign_experience.py \
       --u <u_p50> --tag fb_{sched}_p50 --rds2 inputs/nuclear_learning/rds2_2025_units.csv
@@ -67,7 +73,7 @@ import numpy as np
 import pandas as pd
 
 # Non-US regional milestones (GW): 2024, 2030L, 2030H, 2040L, 2040H, 2050L, 2050H
-# (IAEA RDS-1 2025 + WNA/CNA), transcribed from mc_nuclear_smr_learning.ipynb.
+# (IAEA RDS-1 2025 + WNA/CNA), transcribed from notebook 01.
 REGION_MILESTONES = {
     "CA": (12.7, 12.7, 12.7, 18.8, 23.0, 30.0, 63.7),
     "SAM": (5.1, 5, 5, 8, 11, 8, 20),
@@ -91,7 +97,7 @@ THETA_KV = {
 # Historical units EVER grid-connected (RDS-2 2025 edition, data through 31 Dec 2024),
 # EXCLUDING under-construction units: 5 of them carry PLANNED grid dates (Angra-3 SAM,
 # Rajasthan-7 SA, Kursk 2-1/2-2 + Leningrad 2-3 EEU), which are not completed experience
-# (notebook fix 2026-08-05: SAM 8->7, EEU 97->94, SA 32->31).
+# (corrected in the notebook 2026-08-05: SAM 8->7, EEU 97->94, SA 32->31).
 HIST_UNITS = {
     "CA": 25, "SAM": 7, "WEU": 200, "EEU": 94, "AF": 2, "WA": 7,
     "SA": 31, "CEA": 152, "SEA": 0, "OC": 0, "US": 135,
@@ -99,17 +105,17 @@ HIST_UNITS = {
 
 # Committed-pipeline totals 2025-2030 (GW) per region, from the notebook's
 # executed output (bottom-up from the 62 under-construction units, construction
-# start + 72 months for the 57 units without planned grid dates; identical to
-# the old 2025-2034 totals - the pipeline is structurally zero after 2030).
+# start + 72 months for the 57 units without planned grid dates). The totals equal
+# the old 2025-2034 totals, because the pipeline is structurally zero after 2030.
 PIPELINE_GW_2025_2030 = {
     "SAM": 1.4, "WEU": 3.3, "EEU": 6.4, "AF": 4.4, "WA": 5.4, "SA": 8.7, "CEA": 35.0,
 }
 
 # Calibration targets: foreign post-anchor (>2030) gross units by 2050 vs u,
 # recomputed 2026-08-05 from rds2_2025_units.csv under the current conventions
-# (PIPE_END = 2030, L(u) = 65 + 5u). Monotone in u: the IAEA-calibrated
-# lifetime spread no longer lets Low-path retirement backfill overtake the
-# High path's net additions.
+# (PIPE_END = 2030, L(u) = 65 + 5u). The targets increase with u: with the
+# IAEA-calibrated lifetime spread, the Low-path retirement replacement no longer
+# exceeds the High path's net additions.
 TARGET_POSTANCHOR_2050 = {0.0: 264.8, 0.5: 375.8, 1.0: 501.5}
 
 UNIT_FOREIGN_GW = 1.0   # foreign large new build treated as ~1 GWe reactors
@@ -119,10 +125,10 @@ UNIT_FOREIGN_SMR_GW = 0.3   # foreign SMR unit size (domestic SMR convention)
 # reactors (SMRs) are estimated to account for 24% of the 676 GW(e) new capacity added by
 # 2050 in the high case and for 5% of the 320 GW(e) new capacity added in the low case" —
 # applied uniformly across regions/years, interpolated in u like the lifetime rule.
-# ANALYSIS GROUNDWORK ONLY: the engine (nuclear_learning.py) consumes the unsplit
-# foreign_units_cum column — international experience sits in the cross-firm channel,
-# which does not distinguish designs. The per-tech columns feed the notebooks' S14
-# own-routing sensitivity and the design-lineage methods work.
+# FOR ANALYSIS ONLY: the engine (nuclear_learning.py) uses the unsplit
+# foreign_units_cum column, because international experience is in the cross-firm
+# channel, and that channel does not distinguish designs. The per-tech columns feed the
+# routing sensitivity of notebook 01 and later methods work on design lineages.
 SMR_FRAC_LO, SMR_FRAC_HI = 0.05, 0.24
 
 
@@ -166,9 +172,9 @@ def trajectories_fallback(u):
     residual = TARGET_POSTANCHOR_2050[u] - base
     spread_mask = YEARS > ANCHOR
     if residual >= 0:
-        # Undercount = missing retirement-replacement builds. Allocate across
-        # regions in proportion to the retiring stock (historical fleet) and
-        # spread uniformly over 2031-2050.
+        # An undercount means missing retirement-replacement builds. Allocate them
+        # across regions in proportion to the retiring stock (historical fleet) and
+        # spread them uniformly over 2031-2050.
         hist_foreign = {r: HIST_UNITS[r] for r in REGION_MILESTONES}
         hist_total = sum(hist_foreign.values())
         for r in additions:
@@ -176,9 +182,9 @@ def trajectories_fallback(u):
             additions[r][spread_mask] += add_units_per_yr * UNIT_FOREIGN_GW
     else:
         # Overcount (High path): the uniform pipeline spread puts too much of the
-        # committed pipeline after 2030 (real completions are front-loaded) and the
-        # interpolated ramp over-runs the bottom-up build rate. Scale the
-        # post-anchor additions down proportionally to hit the notebook total.
+        # committed pipeline after 2030 (real completions come early), and the
+        # interpolated ramp exceeds the bottom-up build rate. Scale the post-anchor
+        # additions down proportionally to match the notebook total.
         scale = TARGET_POSTANCHOR_2050[u] / base
         for r in additions:
             additions[r][spread_mask] *= scale
@@ -190,7 +196,7 @@ def target_postanchor(u):
 
     Exact at the calibration grid u = 0/0.5/1; piecewise-linear interpolation of the
     grid values elsewhere (the retirement identity is smooth and mildly convex in u,
-    so the chord approximates it closely). Returns (target, tolerance_fraction)."""
+    so the straight-line interpolation is close to it). Returns (target, tolerance_fraction)."""
     if u in TARGET_POSTANCHOR_2050:
         return TARGET_POSTANCHOR_2050[u], 0.03
     us = sorted(TARGET_POSTANCHOR_2050)
@@ -198,7 +204,7 @@ def target_postanchor(u):
 
 
 def trajectories_exact(u, rds2_path, pris_loader_dir):
-    """The notebook's own logic (cell 4) via pris_loader + the RDS-2 unit table."""
+    """The notebook's own logic (notebook 01, Section 2), through pris_loader and the RDS-2 unit table."""
     sys.path.insert(0, pris_loader_dir)
     import pris_loader as pl
     units = pl.load_units(rds2_path)
@@ -277,9 +283,9 @@ def main():
         else:
             adds = trajectories_fallback(u)
         cum = theta_weighted_cum(adds)
-        # Tech split: the share is uniform across regions/years at fixed u, so the split
-        # cumulative stocks are scalar multiples of the unsplit one — SMR units convert at
-        # the 0.3-GW domestic unit size (units, not GW, drive learning).
+        # Tech split: at fixed u the share is uniform across regions and years, so the split
+        # cumulative stocks are scalar multiples of the unsplit stock. SMR units convert at
+        # the 0.3-GW domestic unit size, because unit counts, not GW, drive learning.
         f = smr_frac(u)
         df = pd.DataFrame({
             "t": YEARS,
@@ -294,8 +300,8 @@ def main():
               f"units by 2050 = {post:.1f}; raw post-anchor = {postanchor_units(adds):.0f} "
               f"vs target {target_postanchor(u)[0]:.0f})")
 
-    # historical_stock.csv holds u-independent constants; only the default full run
-    # rewrites it, so arbitrary-u invocations stay purely additive.
+    # historical_stock.csv holds constants that do not depend on u. Only the default
+    # full run rewrites it, so arbitrary-u runs only add files.
     if args.u is None:
         h_kv = sum(THETA_KV[r] * HIST_UNITS[r] for r in REGION_MILESTONES)
         pd.DataFrame({"key": ["H_US", "H_KV"], "value": [float(HIST_UNITS["US"]), round(h_kv, 4)]}) \

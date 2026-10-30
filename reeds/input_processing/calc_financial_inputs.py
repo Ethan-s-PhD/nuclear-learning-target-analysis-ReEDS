@@ -403,16 +403,16 @@ def calc_financial_inputs(inputs_case):
         .reset_index(drop=True)
     )
 
-    # Half-basis (Section 50(c)(3)) restoration for nuclear (itc_feedback spec section 3):
-    # techs whose incentives rows carry itc_frac > 0 with itc_energy_comm_bonus == 0 are
-    # excluded from e_df above (import_and_mod_incentives leaves a raw 0 untransformed),
-    # so GAMS defaults the factor to 0 and the m/2 depreciation-basis reduction vanishes
-    # from 2_financials.gms:25 - a more generous credit than the financials.py
-    # linearization that the required-ITC inversion used. For NUCLEAR techs only, emit
-    # explicit rows with the stored value 1.0 (no bonus, full half-basis reduction) for
-    # every model zone, which makes GAMS reproduce the Python mirror exactly. Techs that
-    # already have bonus rows in e_df are skipped (their existing path wins); non-nuclear
-    # technologies are untouched, so previous runs process byte-identically.
+    # Half-basis restoration for nuclear (Section 50(c)(3): the depreciation basis falls by
+    # half the ITC; added for the credit feedback runs). Techs whose incentives rows carry
+    # itc_frac > 0 with itc_energy_comm_bonus == 0 are excluded from e_df above
+    # (import_and_mod_incentives leaves a raw 0 untransformed). So GAMS defaults the factor
+    # to 0, and the m/2 depreciation-basis reduction drops out of 2_financials.gms:25. That
+    # gives a more generous credit than the financials.py linearization that the required-ITC
+    # inversion used. For NUCLEAR techs only, emit explicit rows with the stored value 1.0
+    # (no bonus, full half-basis reduction) for every model zone, so that GAMS reproduces the
+    # Python mirror exactly. Skip techs that already have bonus rows in e_df (their existing
+    # rows apply). Non-nuclear technologies do not change, so previous runs process byte-identically.
     nuclear_uniform_itc = incentive_df.loc[
         (incentive_df['itc_frac'] > 0)
         & (incentive_df['itc_energy_comm_bonus'] == 0)

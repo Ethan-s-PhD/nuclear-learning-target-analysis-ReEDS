@@ -1,18 +1,20 @@
 """Compose multi-panel paper figures from source PNGs, and small paper-figure helpers.
 
-Port of the working tree's ``paper_figures/paperlib.py``. The design rule is
-unchanged (Ethan, 2026-08-17): never re-plot an existing figure. A composed
-paper figure pastes the source PNGs that the analysis notebooks saved, at their
-native pixel size, and stamps panel letters.
+This module is a port of the paper-figure helper module of the original working
+analysis. The design rule is unchanged (the author, 2026-08-17): never re-plot an
+existing figure. A composed paper figure pastes the source PNGs that the
+analysis notebooks saved, at their native pixel size, and stamps panel letters.
 
-What changed in the port: no absolute paths (outputs go under
-``nlpaper.paths``); the Arial Bold panel-letter font comes from
-``plotstyle.resolve_font("Arial", "bold")`` instead of a Windows font path;
-``compose`` takes the output path (a bare file name lands in
-``paths.FIGS_MAIN``) and ``show=False`` skips the inline display. The
-per-folder path constants (MC_FIG, S3_EXP, ...) and the stale long schedule
-names (SCHED_NAME) were dropped; use ``paths.exports(nb)`` and
-``plotstyle.SCHED_SHORT`` / ``SCHED_LABEL``.
+The port changed these things:
+
+- No path is absolute. Outputs go under ``nlpaper.paths``.
+- The Arial Bold font of the panel letters comes from
+  ``plotstyle.resolve_font("Arial", "bold")`` instead of a Windows font path.
+- ``compose`` takes the output path. A bare file name lands in
+  ``paths.FIGS_MAIN``. ``show=False`` skips the inline display.
+- The path constants per folder (MC_FIG, S3_EXP, ...) and the old long
+  schedule names (SCHED_NAME) were dropped. Use ``paths.exports(nb)`` and
+  ``plotstyle.SCHED_SHORT`` / ``SCHED_LABEL`` instead.
 """
 
 from __future__ import annotations
@@ -62,7 +64,7 @@ def _display(path: Path) -> None:
 
 
 def show_panel(path):
-    """Display one source PNG at native resolution, with a freshness stamp."""
+    """Display one source PNG at native resolution, with the time of its last change."""
     path = _check(path)
     mtime = _dt.datetime.fromtimestamp(path.stat().st_mtime)
     print(f"{paths.rel(path)}  (generated {mtime:%Y-%m-%d %H:%M})")
@@ -81,36 +83,40 @@ def compose(rows, out, labels=True, letters=None, pad=None,
             bg=(255, 255, 255), center=False, letter_pt=None, show=True, out_dir=None):
     """Paste source PNGs into one multi-panel figure at native pixel size.
 
-    rows: list of rows; each row is a list of PNG paths laid out left to right.
-    Panels keep their own pixel dimensions (no resampling); rows are
-    top-aligned, and center=True centers rows narrower than the canvas
-    (use for ragged layouts like Fig3/Fig5 instead of leaving a corner blank).
-    The canvas is WHITE (the standard ground; source panels are saved on white
-    too); pass bg=(r, g, b) for a deliberate one-off.
-    Pixel geometry is derived from physical size at plotstyle.STD_DPI (source
-    panels are saved at that dpi): pad ~ 0.16 in; letters are 10 pt bold, the
-    same visual size as plotstyle.panel_letter stamps inside source figures.
-    letter_pt overrides that size (2026-09-24, Ethan E11): a main figure whose
-    canvas is wider than plotstyle.PAPER_WIDTH_IN is shrunk by the page, so it
-    passes plotstyle.fonts(width)["panel_letter"] and its letters print at the
-    same size as every other figure's.
+    rows: a list of rows. Each row is a list of PNG paths, laid out left to right.
+    Panels keep their own pixel dimensions (no resampling). Rows are
+    top-aligned. center=True centers the rows that are narrower than the canvas.
+    Use it for uneven layouts such as Fig3/Fig5, so that no corner stays blank.
+    The canvas is white, the standard background (the source panels are also
+    saved on white). Pass bg=(r, g, b) only for a deliberate exception.
+    The pixel geometry comes from the physical size at plotstyle.STD_DPI (the
+    source panels are saved at that dpi): pad ~ 0.16 in. The letters are 10 pt
+    bold, the same visual size as the plotstyle.panel_letter stamps inside the
+    source figures. letter_pt overrides that size (added 2026-09-24 at the
+    request of the author). The page shrinks a main figure whose canvas is wider
+    than plotstyle.PAPER_WIDTH_IN. Such a figure therefore passes
+    plotstyle.fonts(width)["panel_letter"], so that its letters print at the
+    same size as the letters of every other figure.
 
-    Panel letters (house rule: unique and continuous across the composed
-    page; a source that is internally lettered carries the final letters):
-    letters=None (default) stamps bare bold a, b, ... on every image in
-    reading order; letters="" (or labels=False, the legacy switch) disables
-    stamping entirely (all sources pre-lettered); a string or list with blank
-    entries skips those images (e.g. letters=["", "", "e"] letters only the
-    third image; letters="a" letters only the first). Never letter the same
-    panel at both levels.
+    Panel letters follow the lettering rule of the analysis: the letters are
+    unique and continuous across the composed page, and a source that has its
+    own letters carries the final letters.
+    - letters=None (default) stamps bare bold a, b, ... on every image in
+      reading order.
+    - letters="" (or labels=False, the old switch) disables all stamping (all
+      sources have their own letters).
+    - A string or list with blank entries skips those images. For example,
+      letters=["", "", "e"] letters only the third image, and letters="a"
+      letters only the first.
+    Never letter the same panel at both levels.
 
-    The letters are drawn in Arial Bold, found by
-    ``plotstyle.resolve_font("Arial", "bold")``; without Arial a substitute is
-    used and a warning names it.
+    The letters are drawn in Arial Bold, which
+    ``plotstyle.resolve_font("Arial", "bold")`` finds. Without Arial, the
+    function uses a substitute, and a warning names it.
 
-    out: output path; a bare file name is placed in ``out_dir`` (default
-    ``paths.FIGS_MAIN``). Saves, displays the result in a notebook (show=True),
-    and returns the path.
+    out: the output path. A bare file name is placed in ``out_dir`` (default
+    ``paths.FIGS_MAIN``). The function saves the figure, displays it in a
+    notebook (show=True), and returns the path.
     """
     from PIL import Image as PILImage
     from PIL import ImageDraw, ImageFont
@@ -155,9 +161,9 @@ def compose(rows, out, labels=True, letters=None, pad=None,
 
 
 def source_ref(*entries):
-    """Render a standard source block: where each panel comes from and how to change it.
+    """Render a standard source block: where each panel comes from, and how to change it.
 
-    Each entry: (png_path, generating_notebook, cell, inputs_description).
+    Each entry is (png_path, generating_notebook, cell, inputs_description).
     """
     lines = ["**Sources — edit the figure at its origin, not here:**", ""]
     for png, notebook, cell, inputs in entries:
@@ -181,7 +187,7 @@ CAPTIONS: dict[str, str] = {}
 
 
 def caption(tag: str, text: str):
-    """Register and print a draft manuscript caption."""
+    """Store and print a draft manuscript caption."""
     text = " ".join(text.split())
     CAPTIONS[tag] = text
     print(f"\n--- draft caption [{tag}] ---")
@@ -189,7 +195,7 @@ def caption(tag: str, text: str):
 
 
 def write_captions(name: str, out_dir=None) -> Path:
-    """Write every registered caption to ``<out_dir>/captions_<name>.txt`` (default TABLES)."""
+    """Write every stored caption to ``<out_dir>/captions_<name>.txt`` (default TABLES)."""
     out_dir = Path(out_dir or paths.TABLES)
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / f"captions_{name}.txt"
@@ -201,7 +207,7 @@ def write_captions(name: str, out_dir=None) -> Path:
 
 
 def table(csv_path, out_name=None, index_col=None, round_=None, out_dir=None):
-    """Load an exported CSV, optionally re-export a copy (default into TABLES), return the frame."""
+    """Load an exported CSV, optionally write a copy (default into TABLES), and return the frame."""
     import pandas as pd
 
     csv_path = _check(csv_path)

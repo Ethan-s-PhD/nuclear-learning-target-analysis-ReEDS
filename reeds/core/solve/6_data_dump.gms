@@ -394,13 +394,13 @@ execute_unload "outputs%ds%tc_phaseout_data%ds%emit_for_tc_phaseout_calc_%cur_ye
 ;
 
 
-* Endogenous nuclear learning: dump cumulative post-anchor nuclear investment
-* (experience) and the values GAMS actually applied this year. Read back by
-* reeds/core/solve/nuclear_learning.py (read_experience_mw / _read_applied).
-* The output directory is created by nuclear_learning.py, which runs before
-* this year's solve whenever cur_year >= GSw_NuclearLearning_AnchorYear.
-* Uses nuclear_learning_exptech/basetech (b_inputs.gms) rather than nuclear(i),
-* which is destructively re-filtered earlier in this file.
+* Endogenous nuclear learning: dump the cumulative post-anchor nuclear investment
+* (experience) and the values that GAMS applied this year.
+* reeds/core/solve/nuclear_learning.py reads them back (read_experience_mw / _read_applied).
+* nuclear_learning.py creates the output directory. It runs before this year's
+* solve whenever cur_year >= GSw_NuclearLearning_AnchorYear.
+* Uses nuclear_learning_exptech/basetech (b_inputs.gms), not nuclear(i),
+* because this file re-filters nuclear(i) destructively earlier.
 $ifthene.nucdump %GSw_NuclearLearning%==1
 $ifthene.nucdump2 %cur_year%>=%GSw_NuclearLearning_AnchorYear%
 
@@ -410,8 +410,8 @@ parameter
     nuc_ccmult_applied(i)   "--unitless-- ccmult actually used for the current solve year for nuclear-learning base techs"
 ;
 
-* Strictly post-anchor (yeart > anchor), through the current solve year,
-* matching the convention in nuclear_learning.py check item 5.
+* Strictly post-anchor (yeart > anchor), through the current solve year:
+* the same convention as check item 5 in nuclear_learning.py.
 nuc_inv_by_tech(i)$nuclear_learning_exptech(i) =
     sum{(v,r,t)$[valinv(i,v,r,t)
                $(yeart(t)>%GSw_NuclearLearning_AnchorYear%)

@@ -190,11 +190,11 @@ $endif.tcheck
 * These are calculated here because the ITC phaseout can influence these parameters,
 * and the timing of the phaseout is not known beforehand.
 * ===========================================================================
-* Endogenous nuclear learning: apply learned OCC and construction financing
-* (written by nuclear_learning.py for this solve year). This MUST precede
-* 2_financials.gms so that cost_cap_fin_mult picks up the learned ccmult.
-* Sequential mode only (see nuclear_learning.py guards). No override is
-* applied before the anchor year.
+* Endogenous nuclear learning: apply the learned OCC and construction financing
+* that nuclear_learning.py wrote for this solve year. This block MUST come before
+* 2_financials.gms, so that cost_cap_fin_mult uses the learned ccmult.
+* Sequential mode only (see the nuclear_learning.py guards). No override
+* applies before the anchor year.
 * ===========================================================================
 $ifthene.nuclearn %GSw_NuclearLearning%==1
 $ifthene.nucanchor %cur_year%>=%GSw_NuclearLearning_AnchorYear%

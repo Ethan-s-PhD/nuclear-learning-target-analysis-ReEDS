@@ -1483,9 +1483,9 @@ firstyear_battery = smin(i$battery(i),firstyear(i)) ;
 
 * ===========================================================================
 * National nuclear capacity mandate trajectory (GSw_NuclearCapMandate;
-* eq_nuclear_cap_mandate in c_model.gms). Scenario file selected by
-* GSw_NuclearCapMandateScen (the US deployment schedules of the
-* nuclear-learning MC notebook); empty file when the mandate is off.
+* eq_nuclear_cap_mandate in c_model.gms). GSw_NuclearCapMandateScen selects
+* the scenario file (a US deployment schedule of the Monte Carlo notebook of
+* the nuclear-learning analysis). The file is empty when the mandate is off.
 * ===========================================================================
 $onempty
 parameter nuclear_cap_trajectory(allt) "--MW-- national nuclear capacity mandate trajectory (existing + new, net-path basis)"
@@ -1503,9 +1503,9 @@ nuclear_cap_trajectory(allt) = nuclear_cap_trajectory(allt) * Sw_NuclearCapManda
 
 * Which technologies' capacity counts toward the mandate
 * (GSw_NuclearCapMandateTechScen; default 'nuclear' = the whole nuclear group,
-* preserving the original behavior). NOTE the trajectory must be on the same
-* basis as this set: total-capacity trajectories pair with the full group;
-* the {scen}_smr additions-basis trajectories pair with the smr-only set.
+* the original behavior). NOTE: the trajectory must be on the same basis as
+* this set. Total-capacity trajectories pair with the full group, and the
+* {scen}_smr additions-basis trajectories pair with the smr-only set.
 $onempty
 set nuclear_cap_mandate_i(i) "techs whose capacity counts toward the nuclear capacity mandate"
 /
@@ -6226,8 +6226,8 @@ emit_rate(etype,e,i,v,r,t)$[not valgen(i,v,r,t)] = 0 ;
 * ===========================================================================
 * Endogenous nuclear learning (GSw_NuclearLearning) -- sets and override params
 * ===========================================================================
-* nuclear_learning.py writes per-year learned overrides that 3_solve_oneyear.gms
-* re-reads (before the 2_financials.gms include) when GSw_NuclearLearning=1.
+* When GSw_NuclearLearning=1, nuclear_learning.py writes per-year learned overrides.
+* 3_solve_oneyear.gms reads them before it includes 2_financials.gms.
 set nuclear_learning_basetech(i) "base nuclear techs subject to endogenous learning" ;
 nuclear_learning_basetech(i)$nuclear(i) = yes ;
 

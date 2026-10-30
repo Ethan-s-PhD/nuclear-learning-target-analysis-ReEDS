@@ -1,11 +1,11 @@
 """nlpaper: the shared helper package of the nuclear-learning analysis notebooks.
 
 The notebooks under ``analysis/notebooks`` import this package for paths, the
-house plot style, figure composition, ReEDS output extracts, the requirement-map
+plot style, figure composition, ReEDS output extracts, the requirement-map
 fit, the PRIS loader and the text-number resolver.
 
 Submodules load lazily. ``import nlpaper`` therefore never imports matplotlib,
-numba, h5py or pyarrow; each dependency loads when a notebook first touches the
+numba, h5py or pyarrow. Each dependency loads when a notebook first uses the
 submodule that needs it.
 
 Typical first cell of a notebook::
@@ -25,7 +25,7 @@ __version__ = "1.0.0"
 
 
 def __getattr__(name):
-    # PEP 562 lazy submodule import. `nlpaper.setup` is a callable module, so
+    # Lazy import of submodules (PEP 562). `nlpaper.setup` is a callable module, so
     # both `nlpaper.setup(threads=4)` and `nlpaper.setup.notebook_header(...)` work.
     if name in __all__:
         return importlib.import_module(f"{__name__}.{name}")

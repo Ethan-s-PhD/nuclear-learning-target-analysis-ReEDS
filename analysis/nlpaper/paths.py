@@ -1,15 +1,15 @@
 """Every location the analysis reads or writes, relative to the repository root.
 
 The repository root ``REPO`` is the first ancestor of this file that contains
-``analysis/nlpaper``. No path in the analysis is absolute: a notebook asks this
-module for a folder and gets a path under ``REPO`` (or under the ReEDS output
-archive, which lives outside the repository).
+``analysis/nlpaper``. No path in the analysis is absolute. A notebook asks this
+module for a folder and gets a path under ``REPO``, or under the ReEDS output
+archive, which is outside the repository.
 
-ReEDS outputs (the 588 ``outputs.h5`` files, 38.8 GB) are not in the
+ReEDS outputs (the 600 ``outputs.h5`` files, 39.6 GB) are not in the
 repository. ``reeds_outputs()`` finds the unpacked archive through the
-environment variable ``NL_REEDS_OUTPUTS``; without it, the default is a sibling
-folder of the repository, ``<REPO>/../nuclear-learning-reeds-outputs``. When
-neither exists, the function returns None and the notebooks use the committed
+environment variable ``NL_REEDS_OUTPUTS``. Without the variable, the default is a
+sibling folder of the repository, ``<REPO>/../nuclear-learning-reeds-outputs``. If
+neither exists, the function returns None, and the notebooks use the committed
 parquet extracts under ``results/extracts`` instead.
 """
 
@@ -47,8 +47,9 @@ DEFAULT_OUTPUTS = REPO.parent / "nuclear-learning-reeds-outputs"
 def exports(nb: str) -> Path:
     """Folder for the intermediate exports of notebook ``nb`` (created on demand).
 
-    ``nb`` is the notebook's short name, e.g. ``"07_required_support"`` or ``"07"``;
-    use the same spelling everywhere a notebook reads another's exports.
+    ``nb`` is the short name of the notebook, for example ``"07_required_support"``
+    or ``"07"``. Use the same spelling everywhere a notebook reads the exports of
+    another notebook.
     """
     p = RESULTS / "exports" / nb
     p.mkdir(parents=True, exist_ok=True)
@@ -73,7 +74,7 @@ def casefile(batch: str) -> Path:
 def reeds_outputs(quiet: bool = False) -> Path | None:
     """Root of the unpacked ReEDS output archive, or None when it is absent.
 
-    The folder comes from the environment variable ``NL_REEDS_OUTPUTS``; the
+    The folder comes from the environment variable ``NL_REEDS_OUTPUTS``. The
     default is ``<REPO>/../nuclear-learning-reeds-outputs``. The archive holds
     ``<batch>/<prefix><case>_outputs.h5`` plus ``manifest.csv``.
     """
@@ -89,11 +90,11 @@ def reeds_outputs(quiet: bool = False) -> Path | None:
 
 
 def require(path, produced_by: str) -> Path:
-    """Return ``path`` if it exists; otherwise raise an error naming its producer.
+    """Return ``path`` if it exists. Otherwise raise an error that names its producer.
 
-    ``produced_by`` names the notebook (or archive) that writes the file, e.g.
-    ``"notebook 05_extract_reeds_outputs"``. The message tells the reader what
-    to run, instead of a bare FileNotFoundError.
+    ``produced_by`` names the notebook (or archive) that writes the file, for
+    example ``"notebook 05_extract_reeds_outputs"``. The message tells the reader
+    what to run, instead of a bare FileNotFoundError.
     """
     path = Path(path)
     if not path.exists():
