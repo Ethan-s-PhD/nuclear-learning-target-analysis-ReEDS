@@ -1,7 +1,7 @@
 {
   "notebook": "03b_tech_comparison_and_observation.ipynb (Section A)",
-  "generated_utc": "2026-10-30T21:20:34+00:00",
-  "fork_git_head": "30f3aedf18805d06e5e37e610bfaca216f5c4d4c",
+  "generated_utc": "2026-12-22T08:25:58+00:00",
+  "fork_git_head": "18bfd5d9c07af4e14c1fc5ea83e968a05933f3d1",
   "master_seed": 20260715,
   "stream_prefix": "tccomp/",
   "kappa_grid": {
@@ -102,7 +102,7 @@
     "a3_capacity_weighted.csv": "84aaac82d45670ef",
     "a3_capacity_weighted_summary.csv": "9fc133e7aa805e44",
     "adaptive_value.csv": "84d8b6fcb29af629",
-    "claims_ledger.csv": "81fec47c506d68b6",
+    "claims_table.csv": "81fec47c506d68b6",
     "dominance_tests.csv": "04d1888c10e2586e",
     "evpi_partial.csv": "673effb83ad7c85f",
     "evpi_total.csv": "a2a79eac486fb7c9",

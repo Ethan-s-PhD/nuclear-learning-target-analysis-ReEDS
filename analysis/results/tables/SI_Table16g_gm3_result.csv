@@ -1,4 +1,4 @@
-map,rule,n_cells,share_within_E7,pooled_MAE_pts,share_gate,mae_gate,share_ok,mae_ok,verdict,signed_mean_pts,p90_abs_pts,max_abs_pts,S_kw_rel_MAE
+map,rule,n_cells,share_within_E7,pooled_MAE_pts,share_threshold,mae_threshold,share_ok,mae_ok,result,signed_mean_pts,p90_abs_pts,max_abs_pts,S_kw_rel_MAE
 v2.9 (m10a),v2.8.1 (all rate cells),110,0.9727272727272728,0.6970594708696254,0.85,2.0,True,True,PASS,0.2335559130000877,1.6320917300706996,6.303656773569777,0.006516785139623575
 v2.8 (m9a),v2.8.1 (all rate cells),110,0.9727272727272728,0.8549048177450834,0.85,2.0,True,True,PASS,0.13705398806902677,1.8593799022661133,5.674706244294669,0.010333302933982134
 v2.7 (m8b),v2.8.1 (all rate cells),110,0.9727272727272728,1.0798177655436427,0.85,2.0,True,True,PASS,0.21083168375241476,2.60767384813635,6.553781181387119,0.0216155578833648

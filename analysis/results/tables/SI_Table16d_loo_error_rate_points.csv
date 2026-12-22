@@ -1,4 +1,4 @@
-Target trajectory,Cells,Solved cost samples,Mean absolute error (rate points),90th percentile absolute error (rate points),Maximum absolute error (rate points),Band at the 90th percentile (rate points),Share of cells the band covers,Band E7 (rate points),Fit gate GM1
+Target trajectory,Cells,Solved cost samples,Mean absolute error (rate points),90th percentile absolute error (rate points),Maximum absolute error (rate points),Band at the 90th percentile (rate points),Share of cells the band covers,Band E7 (rate points),Fit test GM1
 EIA AEO High,54,11,2.2559727961422373,5.62358410953798,8.37313353827133,6,0.9197979797979798,6,PASS
 ATB Moderate,110,11,1.735982057286997,3.643436571126133,7.478239613677751,4,0.9090909090909092,4,PASS
 IAEA High,106,11,0.7226885509954728,1.5197576704807758,2.9160469996192595,2,0.9327272727272728,2,PASS

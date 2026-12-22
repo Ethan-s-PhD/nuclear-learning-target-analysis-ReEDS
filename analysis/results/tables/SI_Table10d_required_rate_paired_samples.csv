@@ -1,4 +1,4 @@
-case,base_case,batch,schedule,pct,world,t,status,S_t_2004_per_MW,n_build_regions,fm_min,fm_min_region,ccmult,i_model_min,i_model_max,i_model_headline,i_model_headline_raw,itc_insufficient,base_status,rate_base_exact,rate_pred_base,S_kw_pred_base,zeroed_base,E7_pts,rate_pred_base_v28,E7_pts_v28,rate_pred_base_v27,E7_pts_v27,dual_2004_MWyr,paired_rate
+case,base_case,batch,schedule,pct,market_condition,t,status,S_t_2004_per_MW,n_build_regions,fm_min,fm_min_region,ccmult,i_model_min,i_model_max,i_model_reported,i_model_reported_raw,itc_insufficient,base_status,rate_base_exact,rate_pred_base,S_kw_pred_base,zeroed_base,E7_pts,rate_pred_base_v28,E7_pts_v28,rate_pred_base_v27,E7_pts_v27,shadow_price_2004_MWyr,paired_rate
 smr100_eia_p05,smr100_eia_p05,v1,eia,p05,base,2038,rate,1571121.0,11,1.319,TX_HOU,1.1589,0.343,0.451,0.451,0.4512,False,rate,0.451,,,,,,,,,106412.0156,True
 smr100_eia_p05,smr100_eia_p05,v1,eia,p05,base,2041,rate,722158.0,6,1.373,ID_S,1.1254,0.196,0.24,0.24,0.2403,False,rate,0.24,,,,,,,,,48911.7617,True
 smr100_eia_p05,smr100_eia_p05,v1,eia,p05,base,2044,rate,160982.0,1,1.685,NY_NYC,1.1254,0.045,0.045,0.045,0.045,False,rate,0.045,,,,,,,,,10903.2822,True

@@ -1,4 +1,4 @@
-Run kind,Case,Cost sample,Monetized credit rate,SMR capacity in 2050 (GW),Large-reactor capacity in 2050 (GW),Total nuclear capacity in 2050 (GW),Run set,Ladder rung
+Run kind,Case,Cost sample,Monetized credit rate,SMR capacity in 2050 (GW),Large-reactor capacity in 2050 (GW),Total nuclear capacity in 2050 (GW),Run set,Rate step
 flat credit reference,fbR_none,EIA AEO High,0.0,0.0,94.11,94.11,itcfb,flat
 flat credit reference,fbR_itc30,EIA AEO High,0.27,0.0,94.11,94.11,itcfb,flat
 flat credit reference,fbR_itc50,EIA AEO High,0.45,9.79,94.11,103.89,itcfb,flat

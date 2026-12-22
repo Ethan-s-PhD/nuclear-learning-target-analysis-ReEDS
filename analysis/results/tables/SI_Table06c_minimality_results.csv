@@ -1,0 +1,7 @@
+Arm,"Cost sample (target trajectory, median draw)",Largest delivering cut,Largest delivering cut (rate points),Smallest failing cut,Smallest failing cut (rate points),Delivered fraction at the smallest failing cut,"Delivered fraction, 5 points below the reported rate","Delivered fraction, 1 point below the reported rate"
+fbBm,ATB Moderate,m01,0.01,m05,0.05,0.917,0.917,1.566
+fbBm,McKinsey,m01,0.01,m05,0.05,0.852,0.852,1.346
+fbBm,2025 EO,m01,0.01,m05,0.05,0.954,0.954,1.148
+fbCm,ATB Moderate,m01,0.01,m05,0.05,0.706,0.706,1.397
+fbCm,McKinsey,m01,0.01,m05,0.05,0.328,0.328,1.851
+fbCm,2025 EO,m01,0.01,m05,0.05,0.888,0.888,1.171

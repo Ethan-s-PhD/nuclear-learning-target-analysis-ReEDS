@@ -1,4 +1,4 @@
-Market condition,Predicted direction,Median level ratio,Share of cases above 1,Verdict
+Market condition,Predicted direction,Median level ratio,Share of cases above 1,Result
 low gas price,>1,1.181,1.0,agrees
 high gas price,<1,0.725,0.0,agrees
 high electricity demand,<1,0.916,0.0,agrees

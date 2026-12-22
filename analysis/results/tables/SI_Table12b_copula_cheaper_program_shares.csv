@@ -1,4 +1,4 @@
-rho_label,rho,schedule,schedule_short,P(large wins),P(smr wins)
+rho_label,rho,schedule,schedule_short,"Share of samples, large reactor costs less","Share of samples, SMR costs less"
 registered,-0.3,eia_aeo_high,EIA AEO High,0.181,0.819
 registered,-0.3,abou_jaoude,ATB Moderate,0.146,0.854
 registered,-0.3,iaea_high,IAEA High,0.137,0.863

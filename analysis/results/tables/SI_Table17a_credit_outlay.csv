@@ -1,4 +1,4 @@
-case,t,i_model_headline,B_t_2024B_per_yr,PV_weight_years
+case,t,i_model_reported,B_t_2024B_per_yr,PV_weight_years
 smr100_eia_p05,2038,0.45,8.23,3
 smr100_eia_p05,2041,0.24,2.64,3
 smr100_eia_p05,2044,0.04,0.02,3

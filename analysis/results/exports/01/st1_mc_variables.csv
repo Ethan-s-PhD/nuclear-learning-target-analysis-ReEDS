@@ -10,5 +10,5 @@ Vendor count,m,"discrete uniform on {4, 5, 6, 7, 8}",independent,Abou-Jaoude's 4
 Experience-base convention,c,"fresh start (tiny base) or legacy fleet credited (full stock), probability 1/2 each",independent,structural (model-form) uncertainty; US large-reactor history counts for large only
 Channel substitution,rho_CES,"discrete uniform on {-1, 0, 1}",independent,structural bracket around the multiplicative baseline (rho = 0)
 Construction-duration position,lambda,"uniform, 0 (INL optimistic) to 1 (INL moderate)",independent,INL/RPT-25-84701 project-duration curves
-Construction-duration noise,z,one lognormal factor per world; sigma from the 21-unit panel residual,independent,realized dispersion of 2009-2024 Gen-III+ projects (PRIS/RDS-2)
-O&M costs (fixed and variable),"FOM, VOM",not drawn: mapped from the anchor-cost latent over the ATB advanced-to-conservative range,comonotone with the anchor cost,expensive-anchor worlds carry high O&M; never an independent sensitivity (ReEDS case exports)
+Construction-duration noise,z,one lognormal factor per cost sample; sigma from the 21-unit panel residual,independent,realized dispersion of 2009-2024 Gen-III+ projects (PRIS/RDS-2)
+O&M costs (fixed and variable),"FOM, VOM",not drawn: mapped from the anchor-cost latent over the ATB advanced-to-conservative range,comonotone with the anchor cost,expensive starting-cost samples carry high O&M; never an independent sensitivity (ReEDS case exports)

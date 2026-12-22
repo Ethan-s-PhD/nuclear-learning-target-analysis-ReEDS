@@ -1,7 +1,7 @@
 {
   "generated_by": "analysis/notebooks/01_monte_carlo_cost_engine.ipynb",
   "port_source": "mc_cost_trajectories.ipynb of the development tree (engine code copied verbatim)",
-  "fork_git_commit": "30f3aed",
+  "fork_git_commit": "18bfd5d",
   "master_seed": 20260715,
   "seed_policy": "np.random.SeedSequence((MASTER_SEED, crc32(stream_name))) per named stream; streams: world/{scen_token} per schedule (or world/common under CRN), qa3/qa6_autarky/qa8 for test draws",
   "architecture": "one independent MC per schedule, N_DRAWS draws each; no schedule weights; u independent over the full IAEA Low/High envelope, identical marginals in all six MCs (verified QA13)",
@@ -41,11 +41,10 @@
     "analysis/results/exports/01/mc_financed_capex_percentiles_by_schedule.csv": "2e43df65b76f436a",
     "analysis/results/exports/01/mc_occ_percentiles_by_schedule.csv": "330d6008a6b57368",
     "analysis/results/exports/01/routing_sensitivity.csv": "922bb896d31f7ab9",
-    "analysis/results/exports/01/st1_mc_variables.csv": "d13a78ea07fcabe9",
+    "analysis/results/exports/01/st1_mc_variables.csv": "c3aa24d9ee11c444",
     "analysis/results/exports/01/win_probabilities.csv": "6a43809a2cca9996",
     "analysis/results/exports/01/winner_ranking_invariance.csv": "8bddaa9dca6e8ad2",
     "analysis/results/exports/01/fincapex_fans_2x2.png": "a2c0de16c7b5a49c",
-    "analysis/results/exports/01/fragmentation_hist.png": "12cc3e88f9d6cc39",
-    "analysis/results/figures/si/SF03_financed_capital_cost_all_trajectories.png": "059fd12a9c9e0a11"
+    "analysis/results/exports/01/fragmentation_hist.png": "12cc3e88f9d6cc39"
   }
 }

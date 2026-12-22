@@ -1,2 +1,0 @@
-Chosen model,Dollar-to-rate conversion,Pooled mean absolute error (rate points),90th percentile error (rate points),Share within 4 rate points,Sample-year cells,Mean absolute error (2024 $/kW),Solved cost samples,Band E7 by target trajectory (rate points),Fit gate GM1,Fit gate GM2
-M5X(lam=0.1),own_ccmult,0.9291227429615038,2.3912967029882206,0.965,600,43.35669387784047,66,eia=6;aj=4;iaea=2;mck=2;cop28=2;eo=1,PASS,PASS
