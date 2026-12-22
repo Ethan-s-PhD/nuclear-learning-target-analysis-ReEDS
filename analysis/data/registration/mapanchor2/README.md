@@ -8,20 +8,21 @@ new-draw test is a test on cost samples that the map was not fitted to (the SI c
 out-of-sample test, GM3). The batch holds twelve anchor runs in such cost samples. An anchor run is a
 ReEDS run at one cost sample. ReEDS solved these runs after the map was fixed. Notebooks of the
 original working analysis wrote these files before the runs started. The files are copied here
-unchanged.
+with their contents unchanged. On 2026-12-22 the files got new names: `new_draw` replaced
+`fresh_anchor` in each name (for example, `m8a_new_draw_spec.csv` was `m8a_fresh_anchor_spec.csv`).
 
-- `m8a_fresh_anchor_spec.csv`: the 12 runs. Each row gives these fields:
+- `m8a_new_draw_spec.csv`: the 12 runs. Each row gives these fields:
   - the schedule and the pick (1 or 2);
   - the draw index;
   - the selection quantile (0.25 or 0.75 of the predicted post-2035 maximum rate among the unused
     draws);
   - the full drawn parameter row of the cost sample.
-- `m8b_fresh_anchor_predictions.csv`: the predicted required credit rate of each run in each build
+- `m8b_new_draw_predictions.csv`: the predicted required credit rate of each run in each build
   year on the v2.7 map, with its band. The band is the rate ± E7, where E7 is the error band of the
   schedule in rate points. This prediction was recorded before the casefile was written.
-- `m9a_fresh_anchor_predictions_v28.csv`: the same 110 sample-years, predicted again on the v2.8
+- `m9a_new_draw_predictions_v28.csv`: the same 110 sample-years, predicted again on the v2.8
   map, with the v2.7 values beside them.
-- `m10a_fresh_anchor_predictions_v29.csv`: the same 110 sample-years, predicted again on the v2.9
+- `m10a_new_draw_predictions_v29.csv`: the same 110 sample-years, predicted again on the v2.9
   map (the map that the paper uses). The file gives the map inputs per sample-year (overnight cost,
   construction years, fixed operation and maintenance cost (fixed O&M), construction-financing
   multiplier) and the v2.8 and v2.7 values
