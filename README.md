@@ -346,4 +346,4 @@ Neither NLR (formerly NREL) nor the Alliance for Sustainable Energy endorses thi
 Please cite both ReEDS and the paper.
 The paper citation will be added on publication.
 
-**Author:** Ethan Gallup, [affiliation], ORCID [0000-0001-8734-7856](https://orcid.org/0000-0001-8734-7856).
+**Author:** Ethan Gallup, University of Utah, ORCID [0000-0001-8734-7856](https://orcid.org/0000-0001-8734-7856).

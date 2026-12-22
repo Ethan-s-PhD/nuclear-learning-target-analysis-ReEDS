@@ -121,7 +121,8 @@ of the cost engine (notebooks 01 and 02):
 - the committed pipeline;
 - the panel of construction durations.
 
-The code is a verbatim copy of the module of the original working analysis.
+The module is a shim. It loads `inputs/nuclear_learning/pris_loader.py`, the loader that the ReEDS
+input generators also use, so the notebooks and the generators share one copy of the code.
 
 **`numbers`.** This module is the resolver of the numbers in the text. The draft marks each quoted
 number with a token such as `{m10c:eo:monetized:3pt:p05|p50|p95:2025$}`. `resolve(token, file_map)`
