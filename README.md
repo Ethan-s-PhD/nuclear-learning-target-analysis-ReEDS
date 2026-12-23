@@ -6,7 +6,7 @@ First, it adds an endogenous nuclear cost-learning engine.
 In this engine, nuclear capital costs fall as the model itself builds reactors.
 Second, it adds a nuclear capacity-mandate constraint.
 This constraint makes the model keep national nuclear capacity at or above a chosen deployment trajectory.
-The author used the fork for the paper *Current statutory support cannot deliver US nuclear policy targets* (working title).
+The author used the fork for the paper *Quantifying the financial support needed to meet US nuclear targets*.
 The `analysis/` folder reproduces the figures and tables of the paper from the ReEDS outputs.
 
 The file [`README_ReEDS.md`](README_ReEDS.md) keeps the upstream ReEDS README unchanged.
